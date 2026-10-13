@@ -8,8 +8,13 @@ const EXPECTED_FILES := [
 	"res://animations/monsters/mecha_knight/mecha_knight_skel_data.tres",
 	"res://animations/monsters/mecha_knight/xusheng.spatlas",
 	"res://animations/monsters/mecha_knight/xusheng.spjson",
+	"res://animations/monsters/mecha_knight/xusheng_voice.gd",
 	"res://scenes/creature_visuals/mecha_knight.tscn",
 ]
+const EXPECTED_VOICE_EVENTS := {
+	"charge": "voice_dash", "attack_cleave": "voice_heavy",
+	"attack_flame": "voice_chain", "wind_up": "voice_wine", "die": "voice_die",
+}
 
 
 func _initialize() -> void:
@@ -51,6 +56,15 @@ func _initialize() -> void:
 		push_error("Animation mismatch: %s" % str(anims))
 		quit(8)
 		return
+	for clip in EXPECTED_VOICE_EVENTS:
+		var found := false
+		for key in (parsed as Dictionary)["animations"][clip].get("events", []):
+			if String(key.get("name", "")) == EXPECTED_VOICE_EVENTS[clip]:
+				found = true
+		if not found:
+			push_error("Missing voice event %s in %s" % [EXPECTED_VOICE_EVENTS[clip], clip])
+			quit(8)
+			return
 	var scene = load("res://scenes/creature_visuals/mecha_knight.tscn")
 	if scene == null or not (scene is PackedScene):
 		push_error("Cannot load staged creature scene.")

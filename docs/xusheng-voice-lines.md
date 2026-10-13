@@ -17,5 +17,6 @@
 ## 接入状态与版权
 
 - 预览器气泡：`charge` 显示破军1，`attack_cleave` 显示“一击灭之”，其余动作不显示。气泡保留。
-- 游戏内：台词气泡走游戏原生意图系统（机甲骑士原有台词会照常触发）；自定义语音播放入游戏需要代码侧（DLL）支持，当前纯视觉 PCK 不含音频逻辑，语音文件暂不进包、不进 git（官方配音有版权风险，要商用/发布先确认授权或改用自录/AI 配音）。
-- 本地 FreeKill-release 里只有 `packages/test/audio/death/mouxusheng.mp3`（谋徐盛阵亡），没有界徐盛，不要在那棵树里找了。
+- 游戏内语音：`mod/override/.../xusheng_voice.gd` 随场景实例化，监听 Spine `animation_event` 信号，按事件名播放 `voice/` 下对应 mp3（事件点由 `scripts/build_cutout_spine.py` 写入骨架：charge 0.05s / cleave 0.77s / flame 0.75s / wind_up 0.9s / die 0.1s）。双 PCK 验证确认 5 个事件全部触发、无报错；**游戏内是否出声待实机确认**（走 SFX 总线）。
+- 游戏内台词气泡走原生意图系统（机甲骑士原有台词会照常触发）。
+- 音频文件不进 git（官方配音有版权风险，要商用/发布先确认授权或改用自录/AI 配音），但打包时从 `.local/xusheng_audio/` 取、随 PCK 安装到游戏（`mod/tools/stage_mod.ps1 -Import` 会自动拷入并导入）。本地 FreeKill-release 里只有 `packages/test/audio/death/mouxusheng.mp3`（谋徐盛阵亡），没有界徐盛。注意：Spine 动画里不要写空 `events` 数组——4.2 运行时遇到会直接崩溃（有事件才写键，见 build_cutout_spine.py）。

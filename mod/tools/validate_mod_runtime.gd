@@ -9,6 +9,9 @@ const ANIMS := ["charge", "attack_flame", "wind_up", "attack_cleave",
 const ANIM_MID := {"charge": 0.48, "attack_flame": 0.75, "wind_up": 0.9,
 	"attack_cleave": 0.77, "idle_loop": 0.6, "idle_loop_wound": 0.6,
 	"hurt": 0.15, "hurt_wound": 0.15, "die": 0.8}
+const VOICED := {"charge": ["voice_dash", 0.05], "attack_cleave": ["voice_heavy", 0.77],
+	"attack_flame": ["voice_chain", 0.75], "wind_up": ["voice_wine", 0.9],
+	"die": ["voice_die", 0.1]}
 
 
 func _initialize() -> void:
@@ -74,5 +77,44 @@ func _validate() -> void:
 			return
 		image.save_png((args[2] as String).path_join(anim + ".png"))
 		print("MOD_RUNTIME_ANIM_OK ", anim)
+	var scene = ResourceLoader.load("res://scenes/creature_visuals/mecha_knight.tscn")
+	if scene == null or not (scene is PackedScene):
+		push_error("MOD_RUNTIME_SCENE_MISSING")
+		quit(9)
+		return
+	var instance = (scene as PackedScene).instantiate()
+	host.add_child(instance)
+	for _warmup2 in range(5):
+		await process_frame
+	var voice = instance.get_node_or_null("Voice")
+	if voice == null or voice.get_script() == null:
+		push_error("MOD_RUNTIME_VOICE_MISSING")
+		quit(10)
+		return
+	var visuals2 = instance.get_node_or_null("%Visuals")
+	if visuals2 == null:
+		push_error("MOD_RUNTIME_SCENE_VISUALS_MISSING")
+		quit(11)
+		return
+	var fired := {}
+	visuals2.connect("animation_event",
+		func(_sprite: Object, _state: Object, _entry: Object, event: Object) -> void:
+			if event != null and event.get_data() != null:
+				fired[event.get_data().get_event_name()] = true)
+	for clip in VOICED:
+		fired.clear()
+		var entry = visuals2.get_animation_state().set_animation(clip, false, 0)
+		var event_time: float = VOICED[clip][1]
+		var waited := 0
+		while waited < 900 and (entry == null or entry.get_track_time() < event_time + 0.15):
+			await process_frame
+			waited += 1
+			if entry == null:
+				entry = visuals2.get_animation_state().get_current(0)
+		if not fired.has(VOICED[clip][0]):
+			push_error("MOD_RUNTIME_VOICE_EVENT_MISSING %s %s" % [clip, VOICED[clip][0]])
+			quit(12)
+			return
+		print("MOD_RUNTIME_VOICE_OK ", clip, " ", VOICED[clip][0])
 	print("MOD_RUNTIME_OK")
 	quit()

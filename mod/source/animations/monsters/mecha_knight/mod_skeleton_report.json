@@ -13,12 +13,17 @@
   "bones": 24,
   "slots": 22,
   "events": [
-    "flame_start",
-    "flame_end",
+    "activate_shield",
+    "deactivate_shield",
     "engine_start",
     "engine_stop",
-    "activate_shield",
-    "deactivate_shield"
+    "flame_end",
+    "flame_start",
+    "voice_chain",
+    "voice_dash",
+    "voice_die",
+    "voice_heavy",
+    "voice_wine"
   ],
   "mapping": {
     "idle_loop_wound": "copy of idle_loop",

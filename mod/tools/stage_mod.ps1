@@ -1,5 +1,6 @@
 param(
     [switch]$Install,
+    [switch]$Import,
     [string]$RepoRoot = (Split-Path (Split-Path $PSScriptRoot -Parent) -Parent),
     [string]$Godot = 'E:\Projects\STS NSFW\tools\godot-spine-4.2-4.5.1\editor\Godot_v4.5.1-stable_win64.exe',
     [string]$BuilderProject = 'E:\Projects\STS NSFW\tools\pck_builder',
@@ -27,6 +28,11 @@ if (Test-Path -LiteralPath $stage) { Remove-Item -LiteralPath $stage -Recurse -F
 New-Item -ItemType Directory -Path $stage | Out-Null
 New-Item -ItemType Directory -Path $release -Force | Out-Null
 
+Write-Host "[Refresh mod skeleton]"
+$buildMod = Start-Process -FilePath 'python' -ArgumentList ('"' + (Join-Path $RepoRoot 'scripts\build_mod_skeleton.py') + '"') `
+    -Wait -PassThru -NoNewWindow
+if ($buildMod.ExitCode -ne 0) { throw "build_mod_skeleton.py failed" }
+
 function Get-RemapPath([string]$importFile) {
     $match = Select-String -LiteralPath $importFile -Pattern '^path="(res://.+)"$' | Select-Object -First 1
     if (-not $match) { throw "No remap path in $importFile" }
@@ -42,6 +48,28 @@ function Copy-ResPath([string]$RepoPath, [string]$ResPath, [string]$DestPath) {
 }
 
 $importDir = Join-Path $mvp 'animations\monsters\mecha_knight'
+if ($Import) {
+    # Refresh import sources from canonical inputs, then run the editor
+    # import (spine editor DLL required; the repo only tracks the game DLL).
+    $modSource = Join-Path $mod 'source\animations\monsters\mecha_knight'
+    New-Item -ItemType Directory -Path $importDir -Force | Out-Null
+    foreach ($f in @('mecha_knight.spine-json', 'mecha_knight.atlas', 'parts_sheet.png', 'drink_b.png', 'chain.png')) {
+        Copy-Item -LiteralPath (Join-Path $modSource $f) -Destination (Join-Path $importDir $f) -Force
+    }
+    $voiceDir = Join-Path $importDir 'voice'
+    New-Item -ItemType Directory -Path $voiceDir -Force | Out-Null
+    foreach ($pair in @(@('dash_attack.mp3', 'dash_attack.mp3'), @('heavy_attack.mp3', 'heavy_attack.mp3'), @('die.mp3', 'die.mp3'), @('chain_male.mp3', 'chain_male.mp3'), @('wine_male.mp3', 'wine_male.mp3'))) {
+        Copy-Item -LiteralPath (Join-Path $RepoRoot ".local\xusheng_audio\$($pair[0])") -Destination (Join-Path $voiceDir $pair[1]) -Force
+    }
+    $gdext = Join-Path $mvp 'addons\spine_runtime\spine_godot_extension.gdextension'
+    $gdextText = [IO.File]::ReadAllText($gdext)
+    [IO.File]::WriteAllText($gdext, $gdextText.Replace('windows/libspine_godot.windows.template_release.x86_64.dll', 'windows/libspine_godot.windows.editor.x86_64.dll'), [Text.UTF8Encoding]::new($false))
+    try {
+        Invoke-Godot 'Editor import' $mvp @('--import', '--quit')
+    } finally {
+        [IO.File]::WriteAllText($gdext, $gdextText, [Text.UTF8Encoding]::new($false))
+    }
+}
 $atlasRemap = Get-RemapPath (Join-Path $importDir 'mecha_knight.atlas.import')
 $skelRemap = Get-RemapPath (Join-Path $importDir 'mecha_knight.spine-json.import')
 $stageMonster = Join-Path $stage 'animations\monsters\mecha_knight'
@@ -67,6 +95,19 @@ $stageScene = Join-Path $stage 'scenes\creature_visuals'
 New-Item -ItemType Directory -Path $stageScene -Force | Out-Null
 Copy-Item -LiteralPath (Join-Path $mod 'override\scenes\creature_visuals\mecha_knight.tscn') `
     -Destination $stageScene
+Copy-Item -LiteralPath (Join-Path $mod 'override\animations\monsters\mecha_knight\xusheng_voice.gd') `
+    -Destination $stageMonster -Force
+$stageVoice = Join-Path $stageMonster 'voice'
+New-Item -ItemType Directory -Path $stageVoice -Force | Out-Null
+foreach ($mp3 in @('dash_attack.mp3', 'heavy_attack.mp3', 'die.mp3', 'chain_male.mp3', 'wine_male.mp3')) {
+    $mp3Remap = Get-RemapPath (Join-Path $importDir "voice\$mp3.import")
+    $sampleDest = Join-Path (Join-Path $stage '.godot\imported') ([IO.Path]::GetFileName($mp3Remap))
+    Copy-ResPath $mvp $mp3Remap $sampleDest
+    Copy-Item -LiteralPath (Join-Path $importDir "voice\$mp3") `
+        -Destination (Join-Path $stageVoice $mp3) -Force
+    Copy-Item -LiteralPath (Join-Path $importDir "voice\$mp3.import") `
+        -Destination (Join-Path $stageVoice "$mp3.import") -Force
+}
 Copy-Item -LiteralPath (Join-Path $mod 'JieXushengMechaKnight.json') -Destination $release -Force
 
 Invoke-Godot 'Build PCK' $BuilderProject @('--script', 'res://build_pack.gd', '--', $stage, $outputPck)

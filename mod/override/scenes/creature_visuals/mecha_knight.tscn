@@ -1,7 +1,8 @@
-[gd_scene load_steps=3 format=3 uid="uid://xym7ijmm75mn"]
+[gd_scene load_steps=4 format=3 uid="uid://xym7ijmm75mn"]
 
 [ext_resource type="Script" uid="uid://cghtlla3sw0po" path="res://src/Core/Nodes/Combat/NCreatureVisuals.cs" id="1_0qwik"]
 [ext_resource type="SpineSkeletonDataResource" uid="uid://1hrr77dfoq3w" path="res://animations/monsters/mecha_knight/mecha_knight_skel_data.tres" id="5_ws8aa"]
+[ext_resource type="Script" path="res://animations/monsters/mecha_knight/xusheng_voice.gd" id="7_voice"]
 
 [node name="MechaKnight" type="Node2D"]
 script = ExtResource("1_0qwik")
@@ -33,3 +34,6 @@ position = Vector2(23, -355)
 [node name="IntentPos" type="Marker2D" parent="."]
 unique_name_in_owner = true
 position = Vector2(0, -750)
+
+[node name="Voice" type="Node" parent="."]
+script = ExtResource("7_voice")

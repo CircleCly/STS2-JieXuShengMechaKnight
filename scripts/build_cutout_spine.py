@@ -22,6 +22,8 @@ ORDER = ['cape', 'scarf', 'rear_thigh', 'rear_shin', 'rear_foot',
          'torso', 'head', 'weapon_upper_arm', 'free_upper_arm',
          'weapon_forearm', 'free_forearm', 'weapon', 'weapon_hand',
          'cup', 'wine_card', 'chain', 'free_hand']
+BASE_EVENTS = ['flame_start', 'flame_end', 'engine_start', 'engine_stop',
+               'activate_shield', 'deactivate_shield']
 
 
 def rig_transform(points, head_angle=90., cup_angle=-90., body_width=None):
@@ -177,14 +179,25 @@ def main():
                 tracks[name]['scale'].append({'time': time, 'x': round(pose[name][2]/setup[name][2], 7), 'y': round(pose[name][3]/setup[name][3], 7)})
         is_drink = clip_name == 'wind_up'
         is_flame = clip_name == 'attack_flame'
+        voice_events = {
+            'charge': [(0.05, 'voice_dash')],
+            'attack_cleave': [(0.77, 'voice_heavy')],
+            'attack_flame': [(0.75, 'voice_chain')],
+            'wind_up': [(0.9, 'voice_wine')],
+            'die': [(0.1, 'voice_die')],
+        }.get(clip_name, [])
         slots_anim = {
             'free_hand': {'attachment': [{'name': 'free_hand_closed' if clip_name in ('wind_up', 'attack_cleave', 'attack_flame') else 'free_hand_open'}]},
             'cup': {'alpha': ([{'value': 0, 'curve': 'stepped'}, {'time': .20, 'value': 1}, {'time': clip['duration'], 'value': 1}] if is_drink else [{'value': 0}, {'time': clip['duration'], 'value': 0}])},
             'wine_card': {'alpha': ([{'value': 1, 'curve': 'stepped'}, {'time': .20, 'value': 0}, {'time': clip['duration'], 'value': 0}] if is_drink else [{'value': 0}, {'time': clip['duration'], 'value': 0}])},
             'chain': {'alpha': ([{'value': 0, 'curve': 'stepped'}, {'time': .30, 'value': 1}, {'time': 1.0, 'value': 1}, {'time': 1.01, 'value': 0}, {'time': clip['duration'], 'value': 0}] if is_flame else [{'value': 0}, {'time': clip['duration'], 'value': 0}])}}
-        animations[clip_name] = {'bones': tracks, 'slots': slots_anim}
+        anim = {'bones': tracks, 'slots': slots_anim}
+        if voice_events:
+            anim['events'] = [{'time': t, 'name': n} for t, n in voice_events]
+        animations[clip_name] = anim
     result = {'skeleton': {'spine': '4.2.22', 'images': './', 'fps': 60, 'width': 900, 'height': 600}, 'bones': bones,
-              'slots': slots, 'skins': [{'name': 'default', 'attachments': attachments}], 'animations': animations}
+              'slots': slots, 'skins': [{'name': 'default', 'attachments': attachments}], 'animations': animations,
+              'events': {n: {} for n in BASE_EVENTS + ['voice_dash', 'voice_heavy', 'voice_chain', 'voice_wine', 'voice_die']}}
     content = json.dumps(result, ensure_ascii=False, separators=(',', ':'))
     for name in ['xusheng.json', 'xusheng.spjson']:
         (OUT/name).write_text(content, encoding='utf-8')

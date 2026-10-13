@@ -48,7 +48,7 @@ def main():
     slots.append({'name': 'engine_flame', 'bone': 'launch_flame_attach',
                   'color': 'ffffff00'})
 
-    data['events'] = {name: {} for name in BASE_EVENTS}
+    data['events'] = {**{name: {} for name in BASE_EVENTS}, **data.get('events', {})}
 
     DEST.mkdir(parents=True, exist_ok=True)
     (DEST / 'mecha_knight.spine-json').write_text(
@@ -56,7 +56,7 @@ def main():
     for fname in ['xusheng.atlas', 'parts_sheet.png', 'drink_b.png', 'chain.png']:
         shutil.copyfile(SRC / fname, DEST / fname.replace('xusheng.atlas', 'mecha_knight.atlas'))
     report = {'animations': sorted(anims), 'bones': len(bones), 'slots': len(slots),
-              'events': BASE_EVENTS,
+              'events': sorted(data.get('events', {})),
               'mapping': {'idle_loop_wound': 'copy of idle_loop',
                           'hurt_wound': 'copy of hurt',
                           'attack_flame/hurt/die/idle_loop': 'authored in poses.json (scripts/author_extra_poses.py)'}}
