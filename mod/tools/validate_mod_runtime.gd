@@ -9,7 +9,7 @@ const ANIMS := ["charge", "attack_flame", "wind_up", "attack_cleave",
 const ANIM_MID := {"charge": 0.48, "attack_flame": 0.75, "wind_up": 0.9,
 	"attack_cleave": 0.77, "idle_loop": 0.6, "idle_loop_wound": 0.6,
 	"hurt": 0.15, "hurt_wound": 0.15, "die": 0.8}
-const VOICED := {"charge": ["voice_dash", 0.05], "attack_cleave": ["voice_heavy", 0.45],
+const VOICED := {"charge": ["voice_dash", 0.05], "attack_cleave": ["voice_heavy", 0.72],
 	"attack_flame": ["voice_chain", 0.4], "wind_up": ["voice_wine", 0.9],
 	"die": ["voice_die", 0.1]}
 
@@ -116,5 +116,22 @@ func _validate() -> void:
 			quit(12)
 			return
 		print("MOD_RUNTIME_VOICE_OK ", clip, " ", VOICED[clip][0])
+	var speech = instance.get_node_or_null("Speech")
+	if speech == null or speech.get_script() == null:
+		push_error("MOD_RUNTIME_SPEECH_MISSING")
+		quit(13)
+		return
+	visuals2.get_animation_state().set_animation("charge", false, 0)
+	for _frame in range(40):
+		await process_frame
+	if not bool(speech.get("speech_active")):
+		push_error("MOD_RUNTIME_SPEECH_NOT_SHOWN")
+		quit(14)
+		return
+	if not String(speech.speech_quote.text).contains("犯大吴疆土者"):
+		push_error("MOD_RUNTIME_SPEECH_TEXT_MISMATCH")
+		quit(15)
+		return
+	print("MOD_RUNTIME_SPEECH_OK")
 	print("MOD_RUNTIME_OK")
 	quit()

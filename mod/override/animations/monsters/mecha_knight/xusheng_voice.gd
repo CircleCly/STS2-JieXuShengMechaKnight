@@ -48,7 +48,23 @@ func _on_spine_event(_sprite: Object, _state: Object, _entry: Object, event: Obj
 	var event_name: String = event.get_data().get_event_name()
 	if not _streams.has(event_name):
 		return
+	if event_name == "voice_die":
+		_play_transient(_streams[event_name])
+		return
 	var player := _players[_next_player]
 	_next_player = (_next_player + 1) % _players.size()
 	player.stream = _streams[event_name]
+	player.play()
+
+
+func _play_transient(stream: AudioStream) -> void:
+	# The corpse node is freed shortly after death; a scene-local player
+	# would cut the 7s line short. Park one-shot players on the tree root
+	# and free them when finished.
+	var player := AudioStreamPlayer.new()
+	if AudioServer.get_bus_index(&"SFX") != -1:
+		player.bus = &"SFX"
+	player.stream = stream
+	get_tree().root.add_child(player)
+	player.finished.connect(player.queue_free)
 	player.play()

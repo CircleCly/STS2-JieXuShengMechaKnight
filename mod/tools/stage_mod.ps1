@@ -61,6 +61,9 @@ if ($Import) {
     foreach ($pair in @(@('dash_attack.mp3', 'dash_attack.mp3'), @('heavy_attack.mp3', 'heavy_attack.mp3'), @('die.mp3', 'die.mp3'), @('chain_male.mp3', 'chain_male.mp3'), @('wine_male.mp3', 'wine_male.mp3'))) {
         Copy-Item -LiteralPath (Join-Path $RepoRoot ".local\xusheng_audio\$($pair[0])") -Destination (Join-Path $voiceDir $pair[1]) -Force
     }
+    $uiDir = Join-Path $importDir 'ui'
+    New-Item -ItemType Directory -Path $uiDir -Force | Out-Null
+    Copy-Item -LiteralPath (Join-Path $mvp 'assets\ui\speech_bubble3.png') -Destination (Join-Path $uiDir 'speech_bubble3.png') -Force
     $gdext = Join-Path $mvp 'addons\spine_runtime\spine_godot_extension.gdextension'
     $gdextText = [IO.File]::ReadAllText($gdext)
     [IO.File]::WriteAllText($gdext, $gdextText.Replace('windows/libspine_godot.windows.template_release.x86_64.dll', 'windows/libspine_godot.windows.editor.x86_64.dll'), [Text.UTF8Encoding]::new($false))
@@ -97,6 +100,21 @@ Copy-Item -LiteralPath (Join-Path $mod 'override\scenes\creature_visuals\mecha_k
     -Destination $stageScene
 Copy-Item -LiteralPath (Join-Path $mod 'override\animations\monsters\mecha_knight\xusheng_voice.gd') `
     -Destination $stageMonster -Force
+Copy-Item -LiteralPath (Join-Path $mod 'override\animations\monsters\mecha_knight\xusheng_speech.gd') `
+    -Destination $stageMonster -Force
+Copy-Item -LiteralPath (Join-Path $mod 'override\animations\monsters\mecha_knight\speech_bubble_fly_in.gd') `
+    -Destination $stageMonster -Force
+$stageUi = Join-Path $stageMonster 'ui'
+New-Item -ItemType Directory -Path $stageUi -Force | Out-Null
+Copy-Item -LiteralPath (Join-Path $mod 'override\animations\monsters\mecha_knight\ui\speech_bubble_hsv.gdshader') `
+    -Destination $stageUi -Force
+$uiPngRemap = Get-RemapPath (Join-Path $importDir 'ui\speech_bubble3.png.import')
+$uiCtexDest = Join-Path (Join-Path $stage '.godot\imported') ([IO.Path]::GetFileName($uiPngRemap))
+Copy-ResPath $mvp $uiPngRemap $uiCtexDest
+Copy-Item -LiteralPath (Join-Path $importDir 'ui\speech_bubble3.png') `
+    -Destination (Join-Path $stageUi 'speech_bubble3.png') -Force
+Copy-Item -LiteralPath (Join-Path $importDir 'ui\speech_bubble3.png.import') `
+    -Destination (Join-Path $stageUi 'speech_bubble3.png.import') -Force
 $stageVoice = Join-Path $stageMonster 'voice'
 New-Item -ItemType Directory -Path $stageVoice -Force | Out-Null
 foreach ($mp3 in @('dash_attack.mp3', 'heavy_attack.mp3', 'die.mp3', 'chain_male.mp3', 'wine_male.mp3')) {
