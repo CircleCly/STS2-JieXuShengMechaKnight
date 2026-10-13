@@ -1,1 +1,1 @@
-{"affects_gameplay":false,"author":"Local","description":"将机甲骑士外观替换为界徐盛（Spine 重绘，玩法不变）。v1：冲刺/喝酒/跳劈为新动画，其余动作用静态或复用姿势占位。","has_dll":false,"has_pck":true,"id":"JieXushengMechaKnight","name":"界徐盛替换机甲骑士","version":"0.1.0"}
+{"affects_gameplay":false,"author":"Local","description":"将机甲骑士外观替换为界徐盛（Spine 重绘，玩法不变）。v1：冲刺/喝酒/跳劈为新动画，其余动作用静态或复用姿势占位。","has_dll":true,"has_pck":true,"id":"JieXushengMechaKnight","name":"界徐盛替换机甲骑士","version":"0.1.0"}
