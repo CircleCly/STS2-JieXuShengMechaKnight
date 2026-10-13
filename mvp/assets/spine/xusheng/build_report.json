@@ -1,0 +1,253 @@
+{
+  "pipeline": "conventional separated cutout parts",
+  "selection": {
+    "charge": "B",
+    "wind_up": "B",
+    "attack_cleave": "A"
+  },
+  "parts": [
+    {
+      "part": "head",
+      "bone": "head",
+      "rect": [
+        62,
+        25,
+        203,
+        223
+      ],
+      "vertices": 389,
+      "triangles": 670
+    },
+    {
+      "part": "torso",
+      "bone": "pelvis",
+      "rect": [
+        324,
+        12,
+        274,
+        234
+      ],
+      "vertices": 464,
+      "triangles": 838
+    },
+    {
+      "part": "hip_armor",
+      "bone": "hip_armor",
+      "rect": [
+        606,
+        41,
+        322,
+        211
+      ],
+      "vertices": 454,
+      "triangles": 800
+    },
+    {
+      "part": "cape",
+      "bone": "cape",
+      "rect": [
+        918,
+        14,
+        344,
+        243
+      ],
+      "vertices": 532,
+      "triangles": 943
+    },
+    {
+      "part": "scarf",
+      "bone": "scarf",
+      "rect": [
+        1255,
+        50,
+        269,
+        171
+      ],
+      "vertices": 295,
+      "triangles": 465
+    },
+    {
+      "part": "weapon_upper_arm",
+      "bone": "weapon_upper_arm",
+      "rect": [
+        75,
+        267,
+        173,
+        231
+      ],
+      "vertices": 253,
+      "triangles": 438
+    },
+    {
+      "part": "weapon_forearm",
+      "bone": "weapon_forearm",
+      "rect": [
+        390,
+        271,
+        184,
+        223
+      ],
+      "vertices": 236,
+      "triangles": 410
+    },
+    {
+      "part": "weapon_hand",
+      "bone": "weapon_palm",
+      "rect": [
+        710,
+        313,
+        116,
+        145
+      ],
+      "vertices": 171,
+      "triangles": 290
+    },
+    {
+      "part": "free_upper_arm",
+      "bone": "free_upper_arm",
+      "rect": [
+        959,
+        268,
+        190,
+        221
+      ],
+      "vertices": 239,
+      "triangles": 411
+    },
+    {
+      "part": "free_forearm",
+      "bone": "free_forearm",
+      "rect": [
+        1304,
+        270,
+        140,
+        212
+      ],
+      "vertices": 204,
+      "triangles": 356
+    },
+    {
+      "part": "free_hand_open",
+      "bone": "free_hand",
+      "rect": [
+        43,
+        564,
+        188,
+        147
+      ],
+      "vertices": 231,
+      "triangles": 357
+    },
+    {
+      "part": "free_hand_closed",
+      "bone": "free_hand",
+      "rect": [
+        395,
+        559,
+        135,
+        144
+      ],
+      "vertices": 169,
+      "triangles": 282
+    },
+    {
+      "part": "leading_thigh",
+      "bone": "leading_thigh",
+      "rect": [
+        646,
+        502,
+        208,
+        233
+      ],
+      "vertices": 310,
+      "triangles": 552
+    },
+    {
+      "part": "rear_thigh",
+      "bone": "rear_thigh",
+      "rect": [
+        997,
+        507,
+        205,
+        242
+      ],
+      "vertices": 340,
+      "triangles": 604
+    },
+    {
+      "part": "leading_shin",
+      "bone": "leading_shin",
+      "rect": [
+        1329,
+        499,
+        127,
+        244
+      ],
+      "vertices": 256,
+      "triangles": 447
+    },
+    {
+      "part": "rear_shin",
+      "bone": "rear_shin",
+      "rect": [
+        83,
+        748,
+        133,
+        255
+      ],
+      "vertices": 279,
+      "triangles": 495
+    },
+    {
+      "part": "leading_foot",
+      "bone": "leading_foot",
+      "rect": [
+        316,
+        830,
+        228,
+        147
+      ],
+      "vertices": 249,
+      "triangles": 426
+    },
+    {
+      "part": "rear_foot",
+      "bone": "rear_foot",
+      "rect": [
+        645,
+        825,
+        204,
+        145
+      ],
+      "vertices": 236,
+      "triangles": 405
+    },
+    {
+      "part": "cup",
+      "bone": "cup",
+      "rect": [
+        1016,
+        812,
+        142,
+        175
+      ],
+      "vertices": 229,
+      "triangles": 385
+    },
+    {
+      "part": "weapon",
+      "bone": "weapon",
+      "rect": [
+        1373,
+        749,
+        58,
+        265
+      ],
+      "vertices": 151,
+      "triangles": 242
+    }
+  ],
+  "parts_sheet_sha256": "feea45256b3260ba8d6ccdce9985cb18c63e7a3c31ac4c0ddf2c20f02b373406",
+  "bones": 22,
+  "slots": 20
+}

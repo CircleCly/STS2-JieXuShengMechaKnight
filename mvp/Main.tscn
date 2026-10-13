@@ -1,0 +1,169 @@
+[gd_scene load_steps=15 format=3 uid="uid://bnxal1b0kuxh3"]
+
+[ext_resource type="Script" uid="uid://013m3ngyhuj4" path="res://main.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/reference/ref_img.png" id="2_guide"]
+[ext_resource type="Texture2D" path="res://assets/concepts/jie_xusheng_anatomy_pose_v1.png" id="14_pose_guide"]
+[ext_resource type="Texture2D" uid="uid://d3iwswru12w7d" path="res://assets/parts/cape.png" id="3_cape"]
+[ext_resource type="Texture2D" uid="uid://cn58d1pb0t13p" path="res://assets/parts/legs_v2/thigh.png" id="4_thigh"]
+[ext_resource type="Texture2D" uid="uid://o1s5t6vysqdy" path="res://assets/parts/legs_v2/shin_boot.png" id="5_shin_boot"]
+[ext_resource type="Texture2D" uid="uid://bsckhyjeyat34" path="res://assets/parts/legs_v2/pelvis.png" id="6_pelvis_v2"]
+[ext_resource type="Texture2D" uid="uid://hrec8vsx0nnw" path="res://assets/parts/torso.png" id="7_torso"]
+[ext_resource type="Texture2D" uid="uid://cs4prour63je6" path="res://assets/parts/head.png" id="8_head"]
+[ext_resource type="Texture2D" uid="uid://5wgx0qqbda8w" path="res://assets/parts/sword_upper_arm.png" id="9_sword_arm"]
+[ext_resource type="Texture2D" uid="uid://dhyxjcp6fwpb8" path="res://assets/parts/sword_forearm.png" id="10_sword_forearm"]
+[ext_resource type="Texture2D" uid="uid://dq304ubdc21ay" path="res://assets/parts/sword.png" id="11_sword"]
+[ext_resource type="Texture2D" path="res://assets/parts/free_upper_arm.png" id="12_free_upper_arm"]
+[ext_resource type="Texture2D" uid="uid://cdxg6qgv5srui" path="res://assets/parts/free_forearm.png" id="13_free_forearm"]
+
+[node name="JieXushengRigMVP" type="Node2D"]
+script = ExtResource("1_script")
+
+[node name="CharacterRoot" type="Node2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(330, 610)
+scale = Vector2(0.64, 0.64)
+
+[node name="ConceptGuide" type="Sprite2D" parent="CharacterRoot"]
+unique_name_in_owner = true
+modulate = Color(1, 1, 1, 0)
+z_index = -10
+position = Vector2(0, -320)
+scale = Vector2(0.45, 0.45)
+texture = ExtResource("2_guide")
+
+[node name="ApprovedPoseGuide" type="Sprite2D" parent="CharacterRoot"]
+unique_name_in_owner = true
+modulate = Color(1, 1, 1, 0)
+z_index = -11
+position = Vector2(0, -375)
+scale = Vector2(0.49, 0.49)
+texture = ExtResource("14_pose_guide")
+
+[node name="Cape" type="Node2D" parent="CharacterRoot"]
+unique_name_in_owner = true
+position = Vector2(0, -250)
+
+[node name="CapeArt" type="Sprite2D" parent="CharacterRoot/Cape"]
+z_index = -5
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("3_cape")
+
+[node name="FarHip" type="Node2D" parent="CharacterRoot"]
+position = Vector2(-27, -294)
+z_index = -4
+
+[node name="FarThighArt" type="Sprite2D" parent="CharacterRoot/FarHip"]
+position = Vector2(0, 71.16)
+scale = Vector2(0.12, 0.12)
+texture = ExtResource("4_thigh")
+flip_h = true
+
+[node name="FarKnee" type="Node2D" parent="CharacterRoot/FarHip"]
+position = Vector2(0, 142.32)
+
+[node name="FarShinBootArt" type="Sprite2D" parent="CharacterRoot/FarHip/FarKnee"]
+z_index = 0
+position = Vector2(0, 72.6)
+scale = Vector2(0.12, 0.12)
+texture = ExtResource("5_shin_boot")
+
+[node name="NearHip" type="Node2D" parent="CharacterRoot"]
+position = Vector2(19, -311)
+z_index = -1
+
+[node name="NearThighArt" type="Sprite2D" parent="CharacterRoot/NearHip"]
+position = Vector2(0, 77.09)
+scale = Vector2(0.13, 0.13)
+texture = ExtResource("4_thigh")
+
+[node name="NearKnee" type="Node2D" parent="CharacterRoot/NearHip"]
+position = Vector2(0, 154.18)
+
+[node name="NearShinBootArt" type="Sprite2D" parent="CharacterRoot/NearHip/NearKnee"]
+z_index = 0
+position = Vector2(0, 78.65)
+scale = Vector2(0.13, 0.13)
+texture = ExtResource("5_shin_boot")
+
+[node name="Pelvis" type="Sprite2D" parent="CharacterRoot"]
+z_index = 3
+position = Vector2(0, -326)
+scale = Vector2(0.15, 0.15)
+texture = ExtResource("6_pelvis_v2")
+
+[node name="Torso" type="Node2D" parent="CharacterRoot"]
+unique_name_in_owner = true
+position = Vector2(0, -445)
+
+[node name="TorsoArt" type="Sprite2D" parent="CharacterRoot/Torso"]
+z_index = 2
+scale = Vector2(0.31, 0.31)
+texture = ExtResource("7_torso")
+
+[node name="Head" type="Node2D" parent="CharacterRoot/Torso"]
+unique_name_in_owner = true
+position = Vector2(0, -115)
+
+[node name="HeadArt" type="Sprite2D" parent="CharacterRoot/Torso/Head"]
+z_index = 6
+position = Vector2(50.000004, -94.687515)
+scale = Vector2(0.16, 0.16)
+texture = ExtResource("8_head")
+
+[node name="SwordUpperArm" type="Node2D" parent="CharacterRoot"]
+unique_name_in_owner = true
+position = Vector2(-95, -535)
+
+[node name="SwordUpperArmArt" type="Sprite2D" parent="CharacterRoot/SwordUpperArm"]
+z_index = 4
+position = Vector2(-129.6, -81)
+scale = Vector2(0.18, 0.18)
+texture = ExtResource("9_sword_arm")
+centered = false
+
+[node name="SwordElbow" type="Node2D" parent="CharacterRoot/SwordUpperArm"]
+unique_name_in_owner = true
+position = Vector2(-70.2, 90)
+
+[node name="SwordForearmArt" type="Sprite2D" parent="CharacterRoot/SwordUpperArm/SwordElbow"]
+z_index = 5
+position = Vector2(-54, -34.2)
+scale = Vector2(0.18, 0.18)
+texture = ExtResource("10_sword_forearm")
+centered = false
+
+[node name="SwordWrist" type="Node2D" parent="CharacterRoot/SwordUpperArm/SwordElbow"]
+position = Vector2(117, 190.8)
+
+[node name="Sword" type="Node2D" parent="CharacterRoot/SwordUpperArm/SwordElbow/SwordWrist"]
+unique_name_in_owner = true
+
+[node name="SwordArt" type="Sprite2D" parent="CharacterRoot/SwordUpperArm/SwordElbow/SwordWrist/Sword"]
+z_index = 7
+position = Vector2(171.63751, -59.86251)
+rotation = 0.49515277
+scale = Vector2(0.25753918, -0.28027406)
+texture = ExtResource("11_sword")
+centered = false
+
+[node name="FreeUpperArm" type="Node2D" parent="CharacterRoot"]
+unique_name_in_owner = true
+position = Vector2(95, -535)
+
+[node name="FreeUpperArmArt" type="Sprite2D" parent="CharacterRoot/FreeUpperArm"]
+z_index = 4
+position = Vector2(-129.6, -81)
+scale = Vector2(0.18, 0.18)
+texture = ExtResource("12_free_upper_arm")
+centered = false
+
+[node name="FreeElbow" type="Node2D" parent="CharacterRoot/FreeUpperArm"]
+unique_name_in_owner = true
+position = Vector2(-63, 90)
+
+[node name="FreeForearmArt" type="Sprite2D" parent="CharacterRoot/FreeUpperArm/FreeElbow"]
+z_index = 5
+position = Vector2(74.25003, -23.75003)
+scale = Vector2(0.18, 0.18)
+texture = ExtResource("13_free_forearm")
+centered = false

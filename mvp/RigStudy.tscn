@@ -1,0 +1,62 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Texture2D" path="res://assets/concepts/jie_xusheng_anatomy_pose_v1.png" id="1_pose"]
+[ext_resource type="Script" path="res://rig_overlay.gd" id="2_overlay"]
+
+[node name="RigStudy" type="Node2D"]
+
+[node name="ApprovedPose" type="Sprite2D" parent="."]
+position = Vector2(480, 360)
+scale = Vector2(0.45, 0.45)
+texture = ExtResource("1_pose")
+
+[node name="JointOverlay" type="Node2D" parent="."]
+z_index = 2
+position = Vector2(249.6, 14.4)
+scale = Vector2(0.45, 0.45)
+script = ExtResource("2_overlay")
+
+[node name="NeckPivot" type="Marker2D" parent="JointOverlay"]
+position = Vector2(438, 248)
+
+[node name="ChestPivot" type="Marker2D" parent="JointOverlay"]
+position = Vector2(431, 424)
+
+[node name="ShoulderLeft" type="Marker2D" parent="JointOverlay"]
+position = Vector2(224, 342)
+
+[node name="ElbowLeft" type="Marker2D" parent="JointOverlay"]
+position = Vector2(140, 592)
+
+[node name="WristLeft" type="Marker2D" parent="JointOverlay"]
+position = Vector2(112, 736)
+
+[node name="ShoulderRight" type="Marker2D" parent="JointOverlay"]
+position = Vector2(632, 345)
+
+[node name="ElbowRight" type="Marker2D" parent="JointOverlay"]
+position = Vector2(678, 568)
+
+[node name="WristRight" type="Marker2D" parent="JointOverlay"]
+position = Vector2(628, 724)
+
+[node name="PelvisRoot" type="Marker2D" parent="JointOverlay"]
+position = Vector2(426, 680)
+
+[node name="HipLeft" type="Marker2D" parent="JointOverlay"]
+position = Vector2(365, 706)
+
+[node name="KneeLeft" type="Marker2D" parent="JointOverlay"]
+position = Vector2(306, 1036)
+
+[node name="AnkleLeft" type="Marker2D" parent="JointOverlay"]
+position = Vector2(282, 1305)
+
+[node name="HipRight" type="Marker2D" parent="JointOverlay"]
+position = Vector2(475, 709)
+
+[node name="KneeRight" type="Marker2D" parent="JointOverlay"]
+position = Vector2(535, 1034)
+
+[node name="AnkleRight" type="Marker2D" parent="JointOverlay"]
+position = Vector2(625, 1308)

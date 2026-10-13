@@ -1,0 +1,288 @@
+{
+  "sheet": "parts_sheet.png",
+  "source_roles": [
+    {
+      "name": "head",
+      "bone": "head",
+      "anchor": [
+        116,
+        115
+      ],
+      "end": [
+        116,
+        45
+      ],
+      "cross_scale": 0.46,
+      "grid_cell": 0
+    },
+    {
+      "name": "torso",
+      "bone": "pelvis",
+      "anchor": [
+        451,
+        305
+      ],
+      "end": [
+        453,
+        35
+      ],
+      "cross_scale": 1,
+      "grid_cell": 1
+    },
+    {
+      "name": "hip_armor",
+      "bone": "hip_armor",
+      "anchor": [
+        770,
+        160
+      ],
+      "end": [
+        770,
+        -100
+      ],
+      "cross_scale": 0.73,
+      "grid_cell": 2
+    },
+    {
+      "name": "cape",
+      "bone": "cape",
+      "anchor": [
+        935,
+        33
+      ],
+      "end": [
+        1250,
+        190
+      ],
+      "cross_scale": 0.92,
+      "grid_cell": 3
+    },
+    {
+      "name": "scarf",
+      "bone": "scarf",
+      "anchor": [
+        1266,
+        70
+      ],
+      "end": [
+        1509,
+        188
+      ],
+      "cross_scale": 0.65,
+      "grid_cell": 4
+    },
+    {
+      "name": "weapon_upper_arm",
+      "bone": "weapon_upper_arm",
+      "anchor": [
+        212,
+        280
+      ],
+      "end": [
+        105,
+        468
+      ],
+      "cross_scale": 0.38,
+      "grid_cell": 5
+    },
+    {
+      "name": "weapon_forearm",
+      "bone": "weapon_forearm",
+      "anchor": [
+        428,
+        292
+      ],
+      "end": [
+        542,
+        466
+      ],
+      "cross_scale": 0.34,
+      "grid_cell": 6
+    },
+    {
+      "name": "weapon_hand",
+      "bone": "weapon_palm",
+      "anchor": [
+        769,
+        414
+      ],
+      "end": [
+        769,
+        474
+      ],
+      "cross_scale": 0.34,
+      "grid_cell": 7
+    },
+    {
+      "name": "free_upper_arm",
+      "bone": "free_upper_arm",
+      "anchor": [
+        1100,
+        281
+      ],
+      "end": [
+        987,
+        462
+      ],
+      "cross_scale": 0.38,
+      "grid_cell": 8
+    },
+    {
+      "name": "free_forearm",
+      "bone": "free_forearm",
+      "anchor": [
+        1360,
+        287
+      ],
+      "end": [
+        1404,
+        460
+      ],
+      "cross_scale": 0.34,
+      "grid_cell": 9
+    },
+    {
+      "name": "free_hand_open",
+      "bone": "free_hand",
+      "anchor": [
+        163,
+        630
+      ],
+      "end": [
+        113,
+        680
+      ],
+      "cross_scale": 0.32,
+      "grid_cell": 10
+    },
+    {
+      "name": "free_hand_closed",
+      "bone": "free_hand",
+      "anchor": [
+        466,
+        654
+      ],
+      "end": [
+        466,
+        714
+      ],
+      "cross_scale": 0.34,
+      "grid_cell": 11
+    },
+    {
+      "name": "leading_thigh",
+      "bone": "leading_thigh",
+      "anchor": [
+        767,
+        526
+      ],
+      "end": [
+        683,
+        710
+      ],
+      "cross_scale": 0.39,
+      "grid_cell": 12
+    },
+    {
+      "name": "rear_thigh",
+      "bone": "rear_thigh",
+      "anchor": [
+        1065,
+        525
+      ],
+      "end": [
+        1157,
+        727
+      ],
+      "cross_scale": 0.39,
+      "grid_cell": 13
+    },
+    {
+      "name": "leading_shin",
+      "bone": "leading_shin",
+      "anchor": [
+        1390,
+        527
+      ],
+      "end": [
+        1394,
+        717
+      ],
+      "cross_scale": 0.42,
+      "grid_cell": 14
+    },
+    {
+      "name": "rear_shin",
+      "bone": "rear_shin",
+      "anchor": [
+        128,
+        782
+      ],
+      "end": [
+        164,
+        975
+      ],
+      "cross_scale": 0.42,
+      "grid_cell": 15
+    },
+    {
+      "name": "leading_foot",
+      "bone": "leading_foot",
+      "anchor": [
+        491,
+        863
+      ],
+      "end": [
+        333,
+        947
+      ],
+      "cross_scale": 0.4,
+      "grid_cell": 16
+    },
+    {
+      "name": "rear_foot",
+      "bone": "rear_foot",
+      "anchor": [
+        790,
+        861
+      ],
+      "end": [
+        662,
+        944
+      ],
+      "cross_scale": 0.4,
+      "grid_cell": 17
+    },
+    {
+      "name": "cup",
+      "bone": "cup",
+      "anchor": [
+        1085,
+        823
+      ],
+      "end": [
+        1085,
+        974
+      ],
+      "cross_scale": 0.43,
+      "grid_cell": 18
+    },
+    {
+      "name": "weapon",
+      "bone": "weapon",
+      "anchor": [
+        1404,
+        795
+      ],
+      "end": [
+        1377,
+        1008
+      ],
+      "cross_scale": 1.35,
+      "grid_cell": 19
+    }
+  ],
+  "prompt": "Use case stylized-concept. Create a production-ready TRANSPARENT layered character asset sheet for a Spine 2D cutout skeletal rig. References are the user APPROVED action storyboards: Charge B, Drink B and Jump Cleave A. Match the exact same Jie Xusheng man, face, red headscarf gold crest, green clothing including GREEN trousers, black chainmail and gold armour and green cape. Preserve reference proportions and detailed painted game-art style. Anatomy and clean joint articulation are crucial.\nCanvas a large landscape grid of EXACTLY 5 columns by 4 rows, 20 equal cells, each with ONE isolated separate body part. TRUE transparent background outside parts, no colored backdrop, no checkerboard painted in, no text, no numbers, no dividers, no guides. Every piece completely inside its cell with transparent margins and NO overlap into adjacent cells. Consistent drawing scale per family: upper arms equally sized, forearms equally sized, thighs equally sized, shins equally sized, boots equally sized. Rigging-friendly straight relaxed segments, proximal joint at upper center, distal joint at lower center, joint ends visibly rounded and fully painted under armour overlaps. Single parts only, never an assembled figure. Torso, pelvis and limbs MUST NOT duplicate each other.\nRead cell order left to right top to bottom:\nROW1: 1 detached full head with stern face black beard gold crest, facing SCREEN LEFT 3/4, short tied red headband but NO long tails; 2 complete torso from neck to waist, black chainmail gold breastplate green undergarment, NO head, arms, hip plates or legs; 3 pelvis and waist armour only, lion belt and red cords green groin cloth and hip plates, NO upper torso and NO complete thighs; 4 single full green cape with gold trim, draping diagonally toward lower screen right, NO body; 5 two long red headscarf fabric tails connected at one attachment knot at upper center, blowing screen right, NO head.\nROW2: 6 weapon upper arm, green sleeve and gold arm guard, shoulder at upper center and elbow at lower center, NO forearm or hand, omit big shoulder pauldron already on torso; 7 weapon forearm with black and gold bracer from elbow upper center to wrist lower center, NO hand; 8 one closed weapon hand natural fingers wrapping an EMPTY imaginary sword grip, wrist at upper center, NO sword or forearm; 9 free upper arm green sleeve gold guard shoulder to elbow straight downward, NO forearm or hand, omit shoulder pauldron; 10 free forearm black gold bracer elbow to wrist straight downward NO hand.\nROW3: 11 one open free hand with anatomically correct FIVE fingers, wrist upper center, NO arm; 12 one closed free hand fingers curled to grasp a cup or support sword grip, wrist upper center, NO arm or prop; 13 one foreground thigh GREEN cloth and limited gold knee-cap fringe from hip top to knee bottom, NO shin or boot and NO pelvis; 14 one rear thigh same GREEN cloth same length from hip top to knee bottom, NO shin boot or pelvis; 15 one foreground shin lower leg black chainmail and gold shin guard, knee top to ankle bottom, NO boot or thigh.\nROW4: 16 one rear shin same length matching lower leg guard, knee top ankle bottom, NO boot; 17 one foreground gold and black boot with toe pointing SCREEN LEFT, ankle pivot near upper center, NO shin or extra leg; 18 one rear matching gold and black boot same size toe points SCREEN LEFT, NO shin or extra leg; 19 the large bronze wine goblet from Drink B alone, cup upright empty side view facing left, NO hands; 20 Guding blade alone, long black/gold engraved SINGLE-edged dao with ring pommel and wrapped black grip, guard and complete silver cutting edge, oriented VERTICALLY DOWNWARD, grip near TOP and blade tip near BOTTOM, NO hand. Sword retains identical reference design.\nAvoid any extra limbs, six fingers, mixed front-facing and back-facing pieces, body parts still joined together, big shoulder pauldrons on arms, duplicate torsos, brown trousers. All skin hand and face art consistent with same man. All pieces have sufficient hidden joint overlap so elbows knees and shoulders can flex without gaps. Transparent margins of at least 10 percent per cell.",
+  "generator": "built-in image_gen",
+  "date": "2026-10-12"
+}

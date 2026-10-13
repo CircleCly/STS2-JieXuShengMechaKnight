@@ -1,0 +1,26 @@
+# Local game files and extracted proprietary assets
+.local/
+.work/
+game_extract/
+extracted/
+/ref_img.png
+*.pck
+*.exe
+*.dll
+
+# Godot editor/import cache
+.godot/
+/mvp/preview.wav*
+/mvp/preview[0-9]*.png*
+/mvp/preview.png*
+/mvp/debug*
+/mvp/idle.wav*
+
+# Blender and editor temporary files
+*.blend1
+*.tmp
+__pycache__/
+*.bak
+.DS_Store
+Thumbs.db
+Desktop.ini
