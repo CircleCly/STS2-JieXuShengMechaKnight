@@ -2,17 +2,17 @@
 
 经典形象台词（来源：BWiki 移动版/OL 台词页；本地 FreeKill-release 只有标将包，没有界徐盛资源）。
 
-| 游戏动作 | Spine 动画 | 台词（气泡） | 语音文件 |
+| 游戏动作 | Spine 动画 | 台词（气泡） | 语音文件（定稿） |
 | --- | --- | --- | --- |
-| 冲刺第一刀 | `charge` | 犯大吴疆土者，盛必击而破之！ | `.local/xusheng_audio/pojun1.mp3`（破军1） |
-| 跳劈强力一击 | `attack_cleave` | 区区数百魏军，看我一击灭之（整活，沿用） | `.local/xusheng_audio/pojun2.mp3`（破军2“若敢来犯，必叫你大败而归！”配第二刀，待定） |
+| 冲刺第一刀 | `charge` | 犯大吴疆土者，盛必击而破之！ | `.local/xusheng_audio/dash_attack.mp3`（即破军1） |
+| 跳劈强力一击 | `attack_cleave` | 区区数百魏军，看我一击灭之（整活，沿用） | `.local/xusheng_audio/heavy_attack.mp3`（5.2s 定稿） |
 | 蓄力喝酒 | `wind_up` | 无（保留气泡位空） | `.local/xusheng_audio/wine_male.mp3`（军争包酒·男声） |
 | 铁索 | `attack_flame` | 无 | `.local/xusheng_audio/chain_male.mp3`（军争包铁索连环·男声） |
 | 受击 | `hurt` | 无 | 无 |
 | 阵亡 | `die` | 盛只恨，不能再为主公，破敌制胜了。 | `.local/xusheng_audio/die.mp3` |
 | 待机 | `idle_loop` | 无 | 无 |
 
-音频来源：破军/阵亡三条来自 BWiki 试听直链（patchwiki mp3），已下载到 `.local/xusheng_audio/`（pojun1/pojun2/die，经校验为有效 MP3）；酒与铁索连环男女声来自本地 `FreeKill-release/packages/maneuvering/audio/card/{male,female}/{analeptic,iron_chain}.mp3`（开源项目自带卡牌语音，本体男声用 male 版），已拷到 `.local/xusheng_audio/`（chain_male/wine_male，另存 female 版备用）。
+音频来源：破军/阵亡三条来自 BWiki 试听直链（patchwiki mp3），已下载到 `.local/xusheng_audio/`（pojun1/pojun2/die，经校验为有效 MP3，`dash_attack.mp3` 与 pojun1 同文件、`die.mp3` 与阵亡同文件，以动作为名的三个文件为定稿）；酒与铁索连环男女声来自本地 `FreeKill-release/packages/maneuvering/audio/card/{male,female}/{analeptic,iron_chain}.mp3`（开源项目自带卡牌语音，本体男声用 male 版），已拷到 `.local/xusheng_audio/`（chain_male/wine_male，另存 female 版备用）。
 
 ## 接入状态与版权
 
