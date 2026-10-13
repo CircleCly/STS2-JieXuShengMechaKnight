@@ -2,9 +2,9 @@
 extends Node2D
 
 const DATA_PATH := "res://assets/spine/xusheng/poses.json"
-const CLIP_NAMES := ["charge", "wind_up", "attack_cleave"]
+const CLIP_NAMES := ["charge", "attack_flame", "wind_up", "attack_cleave", "idle_loop", "hurt", "die"]
 
-@export_enum("冲刺 B", "喝酒 B", "跳劈 A") var selected_clip := 0:
+@export_enum("冲刺 B", "铁索掷链", "喝酒 B", "跳劈 A", "待机", "受击", "倒地") var selected_clip := 0:
 	set(value):
 		if selected_clip == value: return
 		selected_clip = value
