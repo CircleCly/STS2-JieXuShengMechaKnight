@@ -1,0 +1,21 @@
+# 界徐盛台词与语音映射
+
+经典形象台词（来源：BWiki 移动版/OL 台词页；本地 FreeKill-release 只有标将包，没有界徐盛资源）。
+
+| 游戏动作 | Spine 动画 | 台词（气泡） | 语音文件 |
+| --- | --- | --- | --- |
+| 冲刺第一刀 | `charge` | 犯大吴疆土者，盛必击而破之！ | `.local/xusheng_audio/pojun1.mp3`（破军1） |
+| 跳劈强力一击 | `attack_cleave` | 区区数百魏军，看我一击灭之（整活，沿用） | `.local/xusheng_audio/pojun2.mp3`（破军2“若敢来犯，必叫你大败而归！”配第二刀，待定） |
+| 蓄力喝酒 | `wind_up` | 无（保留气泡位空） | 无 |
+| 铁索 | `attack_flame` | 无 | 无 |
+| 受击 | `hurt` | 无 | 无 |
+| 阵亡 | `die` | 盛只恨，不能再为主公，破敌制胜了。 | `.local/xusheng_audio/die.mp3` |
+| 待机 | `idle_loop` | 无 | 无 |
+
+音频来源：BWiki 试听直链（patchwiki mp3），已下载到 `.local/xusheng_audio/`（pojun1/pojun2/die，经校验为有效 MP3）。
+
+## 接入状态与版权
+
+- 预览器气泡：`charge` 显示破军1，`attack_cleave` 显示“一击灭之”，其余动作不显示。气泡保留。
+- 游戏内：台词气泡走游戏原生意图系统（机甲骑士原有台词会照常触发）；自定义语音播放入游戏需要代码侧（DLL）支持，当前纯视觉 PCK 不含音频逻辑，语音文件暂不进包、不进 git（官方配音有版权风险，要商用/发布先确认授权或改用自录/AI 配音）。
+- 本地 FreeKill-release 里只有 `packages/test/audio/death/mouxusheng.mp3`（谋徐盛阵亡），没有界徐盛，不要在那棵树里找了。

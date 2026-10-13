@@ -21,7 +21,7 @@ ORDER = ['cape', 'scarf', 'rear_thigh', 'rear_shin', 'rear_foot',
          'leading_thigh', 'leading_shin', 'leading_foot', 'hip_armor',
          'torso', 'head', 'weapon_upper_arm', 'free_upper_arm',
          'weapon_forearm', 'free_forearm', 'weapon', 'weapon_hand',
-         'cup', 'wine_card', 'free_hand']
+         'cup', 'wine_card', 'chain', 'free_hand']
 
 
 def rig_transform(points, head_angle=90., cup_angle=-90., body_width=None):
@@ -149,11 +149,16 @@ def main():
     atlas += ['', 'drink_b.png', 'size: 1224,1285', 'format: RGBA8888', 'filter: Linear,Linear', 'repeat: none',
               'wine_card', '  rotate: false', '  xy: 197,100', '  size: 33,51', '  orig: 33,51', '  offset: 0,0', '  index: -1', '']
     attachments['wine_card'] = {'wine_card': {'type': 'region', 'path': 'wine_card', 'width': 28, 'height': 43, 'rotation': 90}}
+    # The iron-chain card for attack_flame lives on its own page so the
+    # concept reference art stays untouched.
+    atlas += ['', 'chain.png', 'size: 93,130', 'format: RGBA8888', 'filter: Linear,Linear', 'repeat: none',
+              'iron_chain', '  rotate: false', '  xy: 0,0', '  size: 93,130', '  orig: 93,130', '  offset: 0,0', '  index: -1', '']
+    attachments['chain'] = {'iron_chain': {'type': 'region', 'path': 'iron_chain', 'width': 40, 'height': 56, 'rotation': 90}}
     slots = []
     for name in ORDER:
-        bone = next(d['bone'] for d in binding['source_roles'] if d['name'] == name) if name not in ('free_hand', 'wine_card') else ('free_hand' if name == 'free_hand' else 'cup')
-        slots.append({'name': name, 'bone': bone, 'attachment': 'free_hand_open' if name == 'free_hand' else name,
-                      'color': 'ffffff00' if name in ('cup', 'wine_card') else 'ffffffff'})
+        bone = next(d['bone'] for d in binding['source_roles'] if d['name'] == name) if name not in ('free_hand', 'wine_card', 'chain') else ('free_hand' if name == 'free_hand' else 'cup')
+        slots.append({'name': name, 'bone': bone, 'attachment': 'free_hand_open' if name == 'free_hand' else ('iron_chain' if name == 'chain' else name),
+                      'color': 'ffffff00' if name in ('cup', 'wine_card', 'chain') else 'ffffffff'})
     animations = {}
     for clip_name, clip in poses['clips'].items():
         times = sorted(set([round(t, 6) for t in np.arange(0, clip['duration'], 1/60)] + [f['time'] for f in clip['frames']] + [clip['duration']]))
@@ -171,12 +176,13 @@ def main():
                 tracks[name]['rotate'].append({'time': time, 'value': round(angle, 6)})
                 tracks[name]['scale'].append({'time': time, 'x': round(pose[name][2]/setup[name][2], 7), 'y': round(pose[name][3]/setup[name][3], 7)})
         is_drink = clip_name == 'wind_up'
+        is_flame = clip_name == 'attack_flame'
         slots_anim = {
-            'free_hand': {'attachment': [{'name': 'free_hand_closed' if clip_name in ('wind_up', 'attack_cleave') else 'free_hand_open'}]},
+            'free_hand': {'attachment': [{'name': 'free_hand_closed' if clip_name in ('wind_up', 'attack_cleave', 'attack_flame') else 'free_hand_open'}]},
             'cup': {'alpha': ([{'value': 0, 'curve': 'stepped'}, {'time': .20, 'value': 1}, {'time': clip['duration'], 'value': 1}] if is_drink else [{'value': 0}, {'time': clip['duration'], 'value': 0}])},
-            'wine_card': {'alpha': ([{'value': 1, 'curve': 'stepped'}, {'time': .20, 'value': 0}, {'time': clip['duration'], 'value': 0}] if is_drink else [{'value': 0}, {'time': clip['duration'], 'value': 0}])}}
+            'wine_card': {'alpha': ([{'value': 1, 'curve': 'stepped'}, {'time': .20, 'value': 0}, {'time': clip['duration'], 'value': 0}] if is_drink else [{'value': 0}, {'time': clip['duration'], 'value': 0}])},
+            'chain': {'alpha': ([{'value': 0, 'curve': 'stepped'}, {'time': .30, 'value': 1}, {'time': 1.0, 'value': 1}, {'time': 1.01, 'value': 0}, {'time': clip['duration'], 'value': 0}] if is_flame else [{'value': 0}, {'time': clip['duration'], 'value': 0}])}}
         animations[clip_name] = {'bones': tracks, 'slots': slots_anim}
-    animations['idle_loop'] = {'slots': {'cup': {'alpha': [{'value': 0}, {'time': 1.2, 'value': 0}]}, 'wine_card': {'alpha': [{'value': 0}, {'time': 1.2, 'value': 0}]}}}
     result = {'skeleton': {'spine': '4.2.22', 'images': './', 'fps': 60, 'width': 900, 'height': 600}, 'bones': bones,
               'slots': slots, 'skins': [{'name': 'default', 'attachments': attachments}], 'animations': animations}
     content = json.dumps(result, ensure_ascii=False, separators=(',', ':'))

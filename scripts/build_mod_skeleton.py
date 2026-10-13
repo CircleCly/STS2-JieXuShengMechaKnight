@@ -32,11 +32,8 @@ def main():
     anims = data['animations']
     assert set(['charge', 'wind_up', 'attack_cleave', 'idle_loop']) <= set(anims), anims.keys()
 
-    anims['attack_flame'] = copy.deepcopy(anims['charge'])
     anims['idle_loop_wound'] = copy.deepcopy(anims['idle_loop'])
-    anims['hurt'] = copy.deepcopy(anims['idle_loop'])
-    anims['hurt_wound'] = copy.deepcopy(anims['idle_loop'])
-    anims['die'] = copy.deepcopy(anims['idle_loop'])
+    anims['hurt_wound'] = copy.deepcopy(anims['hurt'])
     assert set(anims) == set(BASE_ANIMS), sorted(anims)
 
     bones = data['bones']
@@ -56,12 +53,13 @@ def main():
     DEST.mkdir(parents=True, exist_ok=True)
     (DEST / 'mecha_knight.spine-json').write_text(
         json.dumps(data, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
-    for fname in ['xusheng.atlas', 'parts_sheet.png', 'drink_b.png']:
+    for fname in ['xusheng.atlas', 'parts_sheet.png', 'drink_b.png', 'chain.png']:
         shutil.copyfile(SRC / fname, DEST / fname.replace('xusheng.atlas', 'mecha_knight.atlas'))
     report = {'animations': sorted(anims), 'bones': len(bones), 'slots': len(slots),
               'events': BASE_EVENTS,
-              'mapping': {'attack_flame': 'copy of charge',
-                          'idle_loop_wound/hurt/hurt_wound/die': 'copies of idle_loop (static v1)'}}
+              'mapping': {'idle_loop_wound': 'copy of idle_loop',
+                          'hurt_wound': 'copy of hurt',
+                          'attack_flame/hurt/die/idle_loop': 'authored in poses.json (scripts/author_extra_poses.py)'}}
     (DEST / 'mod_skeleton_report.json').write_text(
         json.dumps(report, ensure_ascii=False, indent=2), encoding='utf-8')
     print(f'Mod skeleton: {len(anims)} anims, {len(bones)} bones, {len(slots)} slots.')

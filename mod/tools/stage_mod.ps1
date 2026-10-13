@@ -52,7 +52,7 @@ Copy-Item -LiteralPath (Join-Path $mod 'override\animations\monsters\mecha_knigh
     -Destination $stageMonster -Force
 # The Spine runtime resolves atlas page textures relative to the atlas
 # source path, so the source PNGs must ship at their import-time res:// paths.
-foreach ($png in @('parts_sheet.png', 'drink_b.png')) {
+foreach ($png in @('parts_sheet.png', 'drink_b.png', 'chain.png')) {
     $pngRemap = Get-RemapPath (Join-Path $importDir "$png.import")
     $ctexDest = Join-Path (Join-Path $stage '.godot\imported') ([IO.Path]::GetFileName($pngRemap))
     Copy-ResPath $mvp $pngRemap $ctexDest

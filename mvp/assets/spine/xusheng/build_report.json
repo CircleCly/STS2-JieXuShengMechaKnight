@@ -3,7 +3,8 @@
   "selection": {
     "charge": "B",
     "wind_up": "B",
-    "attack_cleave": "A"
+    "attack_cleave": "A",
+    "idle_loop": "breath"
   },
   "parts": [
     {
@@ -249,5 +250,5 @@
   ],
   "parts_sheet_sha256": "feea45256b3260ba8d6ccdce9985cb18c63e7a3c31ac4c0ddf2c20f02b373406",
   "bones": 22,
-  "slots": 20
+  "slots": 21
 }

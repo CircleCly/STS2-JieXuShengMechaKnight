@@ -11,7 +11,7 @@
     "wind_up"
   ],
   "bones": 24,
-  "slots": 21,
+  "slots": 22,
   "events": [
     "flame_start",
     "flame_end",
@@ -21,7 +21,8 @@
     "deactivate_shield"
   ],
   "mapping": {
-    "attack_flame": "copy of charge",
-    "idle_loop_wound/hurt/hurt_wound/die": "copies of idle_loop (static v1)"
+    "idle_loop_wound": "copy of idle_loop",
+    "hurt_wound": "copy of hurt",
+    "attack_flame/hurt/die/idle_loop": "authored in poses.json (scripts/author_extra_poses.py)"
   }
 }

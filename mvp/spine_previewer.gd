@@ -1,7 +1,7 @@
 extends Node2D
 
 const DIRECTORY := "res://assets/spine/xusheng/"
-const CLIPS := ["charge", "wind_up", "attack_cleave"]
+const CLIPS := ["charge", "attack_flame", "wind_up", "attack_cleave", "idle_loop", "hurt", "die"]
 const BONE_POINTS := {
 	"pelvis": "pelvis", "chest": "neck", "head": "head",
 	"weapon_upper_arm": "ws", "weapon_forearm": "we", "weapon_hand": "ww",

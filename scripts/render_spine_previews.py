@@ -21,7 +21,7 @@ def main():
         startup = subprocess.STARTUPINFO()
         startup.dwFlags |= subprocess.STARTF_USESHOWWINDOW
         startup.wShowWindow = 0
-    for clip, filename in [('charge', 'charge_b'), ('wind_up', 'drink_b'), ('attack_cleave', 'jump_cleave_a')]:
+    for clip, filename in [('charge', 'charge_b'), ('attack_flame', 'flame_chain'), ('wind_up', 'drink_b'), ('attack_cleave', 'jump_cleave_a')]:
         avi = scratch/(filename+'.avi')
         with (scratch/(filename+'.log')).open('w', encoding='utf-8') as log:
             subprocess.run([str(args.godot), '--path', str(ROOT/'mvp'), '--fixed-fps', '30',

@@ -6,6 +6,9 @@ extends SceneTree
 # names on a SpineSprite to prove the override resolves and nothing errors.
 const ANIMS := ["charge", "attack_flame", "wind_up", "attack_cleave",
 	"idle_loop", "idle_loop_wound", "hurt", "hurt_wound", "die"]
+const ANIM_MID := {"charge": 0.48, "attack_flame": 0.75, "wind_up": 0.9,
+	"attack_cleave": 0.77, "idle_loop": 0.6, "idle_loop_wound": 0.6,
+	"hurt": 0.15, "hurt_wound": 0.15, "die": 0.8}
 
 
 func _initialize() -> void:
@@ -60,7 +63,9 @@ func _validate() -> void:
 			push_error("MOD_RUNTIME_ANIM_MISSING " + anim)
 			quit(7)
 			return
-		for _frame in range(20):
+		entry.set_track_time(float(ANIM_MID[anim]))
+		spine.update_skeleton(0.0)
+		for _frame in range(5):
 			await process_frame
 		var image = capture.get_texture().get_image()
 		if image == null:
