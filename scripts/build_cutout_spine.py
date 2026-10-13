@@ -181,8 +181,8 @@ def main():
         is_flame = clip_name == 'attack_flame'
         voice_events = {
             'charge': [(0.05, 'voice_dash')],
-            'attack_cleave': [(0.77, 'voice_heavy')],
-            'attack_flame': [(0.75, 'voice_chain')],
+            'attack_cleave': [(0.45, 'voice_heavy')],
+            'attack_flame': [(0.4, 'voice_chain')],
             'wind_up': [(0.9, 'voice_wine')],
             'die': [(0.1, 'voice_die')],
         }.get(clip_name, [])

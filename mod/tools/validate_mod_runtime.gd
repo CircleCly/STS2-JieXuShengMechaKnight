@@ -9,8 +9,8 @@ const ANIMS := ["charge", "attack_flame", "wind_up", "attack_cleave",
 const ANIM_MID := {"charge": 0.48, "attack_flame": 0.75, "wind_up": 0.9,
 	"attack_cleave": 0.77, "idle_loop": 0.6, "idle_loop_wound": 0.6,
 	"hurt": 0.15, "hurt_wound": 0.15, "die": 0.8}
-const VOICED := {"charge": ["voice_dash", 0.05], "attack_cleave": ["voice_heavy", 0.77],
-	"attack_flame": ["voice_chain", 0.75], "wind_up": ["voice_wine", 0.9],
+const VOICED := {"charge": ["voice_dash", 0.05], "attack_cleave": ["voice_heavy", 0.45],
+	"attack_flame": ["voice_chain", 0.4], "wind_up": ["voice_wine", 0.9],
 	"die": ["voice_die", 0.1]}
 
 
