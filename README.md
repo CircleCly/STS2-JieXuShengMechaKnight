@@ -30,6 +30,10 @@ powershell -NoProfile -ExecutionPolicy Bypass -File mod/tools/stage_mod.ps1 -Ins
 
 首次在新机器上跑需要先把 `mod/source/` 拷到 `mvp/animations/monsters/mecha_knight/` 并用带 Spine 编辑器 DLL 的流程做一次 `--import`（仓库默认只带游戏运行时 DLL，见 `scripts/install_spine_runtime.ps1`）。
 
+## SkinChanger 兼容说明
+
+不要把 `mod/JieXushengMechaKnight.json` 的 `has_dll` 改回 false。SkinChanger 会把纯视觉 PCK 识别为皮肤提供者：`has_dll:false` 且包 <64MB 时只走按资源重建覆盖包的通道，实测机甲骑士的图鉴展示会在 `MegaSkeleton.GetData()` 空引用（本包的逐资源重建链不断）；`has_dll:true`（即使不附带 DLL 文件，只会多一条找不到程序集的 WARN）会让提供者进入 FullRuntime，直接复用整个 PCK（与 daniao 等 mod 相同的待遇），走原生挂载，本地双 PCK 验证过的行为原样生效。切到 SkinChanger 侧选中本皮肤时才生效，未选中时显示原版。
+
 ## 本地解包
 
 解包内容属于游戏资源，只保存在 `.local/`，不会提交到 Git。默认路径适用于当前工作机；其他机器可通过参数传入游戏 PCK 路径。
