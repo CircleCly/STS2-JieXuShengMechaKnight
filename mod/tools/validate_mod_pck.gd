@@ -71,7 +71,7 @@ func _initialize() -> void:
 		quit(9)
 		return
 	var instance = (scene as PackedScene).instantiate()
-	for unique in ["%Visuals", "%Bounds", "%CenterPos", "%IntentPos"]:
+	for unique in ["%Visuals", "%Bounds", "%CenterPos", "%IntentPos", "%TalkPos", "Voice", "Speech"]:
 		if not instance.has_node(unique):
 			push_error("Scene missing unique node: " + unique)
 			quit(10)

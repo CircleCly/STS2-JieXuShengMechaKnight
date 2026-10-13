@@ -128,6 +128,17 @@ foreach ($mp3 in @('dash_attack.mp3', 'heavy_attack.mp3', 'die.mp3', 'chain_male
 }
 Copy-Item -LiteralPath (Join-Path $mod 'JieXushengMechaKnight.json') -Destination $release -Force
 
+Write-Host "[Build mod DLL]"
+$dllArgs = @('build', (Join-Path $RepoRoot 'JieXushengMechaKnight.Mod\JieXushengMechaKnight.Mod.csproj'), '-c', 'Release', '--nologo', '-v', 'q') | ForEach-Object {
+    if ($_ -match '[\s]') { "`"$_`"" } else { $_ }
+}
+$buildDll = Start-Process -FilePath 'dotnet' -ArgumentList ($dllArgs -join ' ') `
+    -Wait -PassThru -NoNewWindow
+if ($buildDll.ExitCode -ne 0) { throw "Mod DLL build failed" }
+$dllSource = Join-Path $RepoRoot 'JieXushengMechaKnight.Mod\bin\Release\net9.0\JieXushengMechaKnight.dll'
+if (-not (Test-Path -LiteralPath $dllSource)) { throw "Mod DLL not found: $dllSource" }
+Copy-Item -LiteralPath $dllSource -Destination $release -Force
+
 Invoke-Godot 'Build PCK' $BuilderProject @('--script', 'res://build_pack.gd', '--', $stage, $outputPck)
 Invoke-Godot 'Validate PCK' $mvp @('--script', (Join-Path $mod 'tools\validate_mod_pck.gd'), '--', $outputPck)
 
@@ -139,9 +150,14 @@ if ($Install) {
     Copy-Item -LiteralPath $outputPck -Destination (Join-Path $LiveDir 'JieXushengMechaKnight.pck') -Force
     Copy-Item -LiteralPath (Join-Path $release 'JieXushengMechaKnight.json') `
         -Destination (Join-Path $LiveDir 'JieXushengMechaKnight.json') -Force
+    Copy-Item -LiteralPath (Join-Path $release 'JieXushengMechaKnight.dll') `
+        -Destination (Join-Path $LiveDir 'JieXushengMechaKnight.dll') -Force
     $a = (Get-FileHash -LiteralPath $outputPck -Algorithm SHA256).Hash
     $b = (Get-FileHash -LiteralPath (Join-Path $LiveDir 'JieXushengMechaKnight.pck') -Algorithm SHA256).Hash
     if ($a -ne $b) { throw 'Installed PCK hash mismatch' }
+    $da = (Get-FileHash -LiteralPath (Join-Path $release 'JieXushengMechaKnight.dll') -Algorithm SHA256).Hash
+    $db = (Get-FileHash -LiteralPath (Join-Path $LiveDir 'JieXushengMechaKnight.dll') -Algorithm SHA256).Hash
+    if ($da -ne $db) { throw 'Installed DLL hash mismatch' }
     Write-Host "MOD_INSTALLED sha256=$b"
 }
 Write-Host "MOD_STAGE_OK install=$Install pck=$outputPck"

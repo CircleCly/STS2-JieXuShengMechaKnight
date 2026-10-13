@@ -36,6 +36,10 @@ position = Vector2(23, -115)
 unique_name_in_owner = true
 position = Vector2(0, -510)
 
+[node name="TalkPos" type="Marker2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(-60, -400)
+
 [node name="Voice" type="Node" parent="."]
 script = ExtResource("7_voice")
 
