@@ -9,6 +9,9 @@ extracted/
 *.dll
 *.mp3
 *.wav
+# .NET build outputs
+[Bb]in/
+[Oo]bj/
 
 # Godot editor/import cache
 .godot/
