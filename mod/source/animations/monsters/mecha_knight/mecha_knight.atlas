@@ -1,0 +1,158 @@
+parts_sheet.png
+size: 1536,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+head
+  rotate: false
+  xy: 62,25
+  size: 203,223
+  orig: 203,223
+  offset: 0,0
+  index: -1
+torso
+  rotate: false
+  xy: 324,12
+  size: 274,234
+  orig: 274,234
+  offset: 0,0
+  index: -1
+hip_armor
+  rotate: false
+  xy: 606,41
+  size: 322,211
+  orig: 322,211
+  offset: 0,0
+  index: -1
+cape
+  rotate: false
+  xy: 918,14
+  size: 344,243
+  orig: 344,243
+  offset: 0,0
+  index: -1
+scarf
+  rotate: false
+  xy: 1255,50
+  size: 269,171
+  orig: 269,171
+  offset: 0,0
+  index: -1
+weapon_upper_arm
+  rotate: false
+  xy: 75,267
+  size: 173,231
+  orig: 173,231
+  offset: 0,0
+  index: -1
+weapon_forearm
+  rotate: false
+  xy: 390,271
+  size: 184,223
+  orig: 184,223
+  offset: 0,0
+  index: -1
+weapon_hand
+  rotate: false
+  xy: 710,313
+  size: 116,145
+  orig: 116,145
+  offset: 0,0
+  index: -1
+free_upper_arm
+  rotate: false
+  xy: 959,268
+  size: 190,221
+  orig: 190,221
+  offset: 0,0
+  index: -1
+free_forearm
+  rotate: false
+  xy: 1304,270
+  size: 140,212
+  orig: 140,212
+  offset: 0,0
+  index: -1
+free_hand_open
+  rotate: false
+  xy: 43,564
+  size: 188,147
+  orig: 188,147
+  offset: 0,0
+  index: -1
+free_hand_closed
+  rotate: false
+  xy: 395,559
+  size: 135,144
+  orig: 135,144
+  offset: 0,0
+  index: -1
+leading_thigh
+  rotate: false
+  xy: 646,502
+  size: 208,233
+  orig: 208,233
+  offset: 0,0
+  index: -1
+rear_thigh
+  rotate: false
+  xy: 997,507
+  size: 205,242
+  orig: 205,242
+  offset: 0,0
+  index: -1
+leading_shin
+  rotate: false
+  xy: 1329,499
+  size: 127,244
+  orig: 127,244
+  offset: 0,0
+  index: -1
+rear_shin
+  rotate: false
+  xy: 83,748
+  size: 133,255
+  orig: 133,255
+  offset: 0,0
+  index: -1
+leading_foot
+  rotate: false
+  xy: 316,830
+  size: 228,147
+  orig: 228,147
+  offset: 0,0
+  index: -1
+rear_foot
+  rotate: false
+  xy: 645,825
+  size: 204,145
+  orig: 204,145
+  offset: 0,0
+  index: -1
+cup
+  rotate: false
+  xy: 1016,812
+  size: 142,175
+  orig: 142,175
+  offset: 0,0
+  index: -1
+weapon
+  rotate: false
+  xy: 1373,749
+  size: 58,265
+  orig: 58,265
+  offset: 0,0
+  index: -1
+
+drink_b.png
+size: 1224,1285
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+wine_card
+  rotate: false
+  xy: 197,100
+  size: 33,51
+  orig: 33,51
+  offset: 0,0
+  index: -1

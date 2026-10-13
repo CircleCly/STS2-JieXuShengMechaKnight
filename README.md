@@ -10,11 +10,25 @@
 - [x] 制作透明分件和 Godot 骨骼挂点 MVP，验证静态组装。
 - [x] 搭建 Godot 动作预览器 MVP，按机甲骑士四招循环制作界徐盛动作草案，并将武器换为古锭刀。
 - [x] 按选定的冲刺 B、喝酒 B、跳劈 A 制作 Spine 4.2 JSON/atlas 和 Godot 原画对照预览。
-- [ ] 补齐游戏所需动画、事件和挂点，完成游戏内替换验证。
+- [x] 补齐 9 个游戏动画名、挂点骨骼/槽位和事件，打包 mod PCK 并通过双 PCK 运行时验证。
+- [ ] 进游戏实机验证站位缩放、气泡位置和四招循环表现。
 
 ## 当前 MVP
 
-Godot 默认场景为 `mvp/SpinePreviewer.tscn`，播放实际 Spine 4.2 骨骼，并与选定概念图并排显示。[Spine 资产和关节点编辑说明](mvp/assets/spine/xusheng/README.md)、[三招预览视频](mvp/assets/spine/xusheng/previews/index.html)。已通过运行时关键姿势坐标检查，尚未进行游戏内替换验证。
+Godot 默认场景为 `mvp/SpinePreviewer.tscn`，播放实际 Spine 4.2 骨骼，并与选定概念图并排显示。[Spine 资产和关节点编辑说明](mvp/assets/spine/xusheng/README.md)、[三招预览视频](mvp/assets/spine/xusheng/previews/index.html)。已通过运行时关键姿势坐标检查。
+
+## Mod 安装包
+
+`mod/` 目录按本机已验证的 Spine 纯视觉 mod 流程组织：`mod/source/` 为兼容性骨骼源（9 动画/24 骨骼/21 槽位/6 事件，由 `scripts/build_mod_skeleton.py` 从 MVP 资产生成），`mod/override/` 为同 uid 场景与骨架覆盖，`mod/tools/stage_mod.ps1` 负责导入、打包与安装。
+
+```powershell
+# 打包 + 自检（_stage_ 与双 PCK 运行时验证）
+powershell -NoProfile -ExecutionPolicy Bypass -File mod/tools/stage_mod.ps1
+# 安装到游戏 mods 目录（需先完全退出游戏）
+powershell -NoProfile -ExecutionPolicy Bypass -File mod/tools/stage_mod.ps1 -Install
+```
+
+首次在新机器上跑需要先把 `mod/source/` 拷到 `mvp/animations/monsters/mecha_knight/` 并用带 Spine 编辑器 DLL 的流程做一次 `--import`（仓库默认只带游戏运行时 DLL，见 `scripts/install_spine_runtime.ps1`）。
 
 ## 本地解包
 

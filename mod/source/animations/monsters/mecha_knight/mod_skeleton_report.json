@@ -1,0 +1,27 @@
+{
+  "animations": [
+    "attack_cleave",
+    "attack_flame",
+    "charge",
+    "die",
+    "hurt",
+    "hurt_wound",
+    "idle_loop",
+    "idle_loop_wound",
+    "wind_up"
+  ],
+  "bones": 24,
+  "slots": 21,
+  "events": [
+    "flame_start",
+    "flame_end",
+    "engine_start",
+    "engine_stop",
+    "activate_shield",
+    "deactivate_shield"
+  ],
+  "mapping": {
+    "attack_flame": "copy of charge",
+    "idle_loop_wound/hurt/hurt_wound/die": "copies of idle_loop (static v1)"
+  }
+}

@@ -1,0 +1,16 @@
+[remap]
+
+importer="spine.atlas"
+type="SpineAtlasResource"
+uid="uid://bf4gg8ito3f5"
+path="res://.godot/imported/xusheng.atlas-8f4f5f1979bc8ca6f9b3355dee42e14f.spatlas"
+
+[deps]
+
+source_file="res://assets/spine/xusheng/xusheng.atlas"
+dest_files=["res://.godot/imported/xusheng.atlas-8f4f5f1979bc8ca6f9b3355dee42e14f.spatlas"]
+
+[params]
+
+normal_map_prefix="n"
+specular_map_prefix="s"

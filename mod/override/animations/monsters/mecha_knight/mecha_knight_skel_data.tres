@@ -1,0 +1,36 @@
+[gd_resource type="SpineSkeletonDataResource" load_steps=9 format=3 uid="uid://1hrr77dfoq3w"]
+
+[ext_resource type="SpineAtlasResource" path="res://animations/monsters/mecha_knight/xusheng.spatlas" id="1_xs"]
+[ext_resource type="SpineSkeletonFileResource" path="res://animations/monsters/mecha_knight/xusheng.spjson" id="2_xs"]
+
+[sub_resource type="SpineAnimationMix" id="SpineAnimationMix_pdpis"]
+from = "hurt"
+to = "hurt"
+
+[sub_resource type="SpineAnimationMix" id="SpineAnimationMix_j15qa"]
+from = "hurt_wound"
+to = "hurt_wound"
+
+[sub_resource type="SpineAnimationMix" id="SpineAnimationMix_ucq7n"]
+from = "idle_loop"
+to = "hurt"
+mix = 0.02
+
+[sub_resource type="SpineAnimationMix" id="SpineAnimationMix_afqgv"]
+from = "idle_loop_wound"
+to = "hurt"
+mix = 0.02
+
+[sub_resource type="SpineAnimationMix" id="SpineAnimationMix_idugx"]
+from = "hurt"
+to = "die"
+
+[sub_resource type="SpineAnimationMix" id="SpineAnimationMix_k5po3"]
+from = "hurt_wound"
+to = "die"
+
+[resource]
+atlas_res = ExtResource("1_xs")
+skeleton_file_res = ExtResource("2_xs")
+default_mix = 0.05
+animation_mixes = [SubResource("SpineAnimationMix_pdpis"), SubResource("SpineAnimationMix_j15qa"), SubResource("SpineAnimationMix_ucq7n"), SubResource("SpineAnimationMix_afqgv"), SubResource("SpineAnimationMix_idugx"), SubResource("SpineAnimationMix_k5po3")]

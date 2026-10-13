@@ -15,6 +15,9 @@ extracted/
 /mvp/preview.png*
 /mvp/debug*
 /mvp/idle.wav*
+/mvp/animations/
+build/
+release/
 
 # Blender and editor temporary files
 *.blend1
