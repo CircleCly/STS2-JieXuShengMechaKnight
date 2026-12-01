@@ -1,172 +1,379 @@
-parts_sheet.png
-size: 1536,1024
+idle_sheet_a.png
+size: 1254,1254
 format: RGBA8888
 filter: Linear,Linear
 repeat: none
-head
+idle_loop_01
   rotate: false
-  xy: 62,25
-  size: 203,223
-  orig: 203,223
+  xy: 4,11
+  size: 623,581
+  orig: 623,581
   offset: 0,0
   index: -1
-torso
+idle_loop_02
   rotate: false
-  xy: 324,12
-  size: 274,234
-  orig: 274,234
+  xy: 627,11
+  size: 616,581
+  orig: 616,581
   offset: 0,0
   index: -1
-hip_armor
+idle_loop_03
   rotate: false
-  xy: 606,41
-  size: 322,211
-  orig: 322,211
+  xy: 8,627
+  size: 619,584
+  orig: 619,584
   offset: 0,0
   index: -1
-cape
+idle_loop_04
   rotate: false
-  xy: 918,14
-  size: 344,243
-  orig: 344,243
-  offset: 0,0
-  index: -1
-scarf
-  rotate: false
-  xy: 1255,50
-  size: 269,171
-  orig: 269,171
-  offset: 0,0
-  index: -1
-weapon_upper_arm
-  rotate: false
-  xy: 75,267
-  size: 173,231
-  orig: 173,231
-  offset: 0,0
-  index: -1
-weapon_forearm
-  rotate: false
-  xy: 390,271
-  size: 184,223
-  orig: 184,223
-  offset: 0,0
-  index: -1
-weapon_hand
-  rotate: false
-  xy: 710,313
-  size: 116,145
-  orig: 116,145
-  offset: 0,0
-  index: -1
-free_upper_arm
-  rotate: false
-  xy: 959,268
-  size: 190,221
-  orig: 190,221
-  offset: 0,0
-  index: -1
-free_forearm
-  rotate: false
-  xy: 1304,270
-  size: 140,212
-  orig: 140,212
-  offset: 0,0
-  index: -1
-free_hand_open
-  rotate: false
-  xy: 43,564
-  size: 188,147
-  orig: 188,147
-  offset: 0,0
-  index: -1
-free_hand_closed
-  rotate: false
-  xy: 395,559
-  size: 135,144
-  orig: 135,144
-  offset: 0,0
-  index: -1
-leading_thigh
-  rotate: false
-  xy: 646,502
-  size: 208,233
-  orig: 208,233
-  offset: 0,0
-  index: -1
-rear_thigh
-  rotate: false
-  xy: 997,507
-  size: 205,242
-  orig: 205,242
-  offset: 0,0
-  index: -1
-leading_shin
-  rotate: false
-  xy: 1329,499
-  size: 127,244
-  orig: 127,244
-  offset: 0,0
-  index: -1
-rear_shin
-  rotate: false
-  xy: 83,748
-  size: 133,255
-  orig: 133,255
-  offset: 0,0
-  index: -1
-leading_foot
-  rotate: false
-  xy: 316,830
-  size: 228,147
-  orig: 228,147
-  offset: 0,0
-  index: -1
-rear_foot
-  rotate: false
-  xy: 645,825
-  size: 204,145
-  orig: 204,145
-  offset: 0,0
-  index: -1
-cup
-  rotate: false
-  xy: 1016,812
-  size: 142,175
-  orig: 142,175
-  offset: 0,0
-  index: -1
-weapon
-  rotate: false
-  xy: 1373,749
-  size: 58,265
-  orig: 58,265
+  xy: 627,627
+  size: 595,584
+  orig: 595,584
   offset: 0,0
   index: -1
 
-drink_b.png
+charge_sheet_a.png
+size: 1024,1536
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+charge_01
+  rotate: false
+  xy: 43,182
+  size: 469,440
+  orig: 469,440
+  offset: 0,0
+  index: -1
+charge_02
+  rotate: false
+  xy: 524,184
+  size: 489,467
+  orig: 489,467
+  offset: 0,0
+  index: -1
+charge_03
+  rotate: false
+  xy: 11,933
+  size: 501,373
+  orig: 501,373
+  offset: 0,0
+  index: -1
+
+charge_frame_04.png
+size: 1024,1536
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+charge_04
+  rotate: false
+  xy: 8,225
+  size: 1001,1057
+  orig: 1001,1057
+  offset: 0,0
+  index: -1
+
+chain_sheet_a.png
 size: 1224,1285
 format: RGBA8888
 filter: Linear,Linear
 repeat: none
-wine_card
+attack_flame_01
   rotate: false
-  xy: 197,100
-  size: 33,51
-  orig: 33,51
+  xy: 94,40
+  size: 518,591
+  orig: 518,591
+  offset: 0,0
+  index: -1
+attack_flame_02
+  rotate: false
+  xy: 630,69
+  size: 582,565
+  orig: 582,565
+  offset: 0,0
+  index: -1
+attack_flame_03
+  rotate: false
+  xy: 10,689
+  size: 602,534
+  orig: 602,534
+  offset: 0,0
+  index: -1
+attack_flame_04
+  rotate: false
+  xy: 719,667
+  size: 499,557
+  orig: 499,557
   offset: 0,0
   index: -1
 
-
-chain.png
-size: 93,130
+wine_v1_sheet_a.png
+size: 1224,1285
 format: RGBA8888
 filter: Linear,Linear
 repeat: none
-iron_chain
+wind_up_01
   rotate: false
-  xy: 0,0
-  size: 93,130
-  orig: 93,130
+  xy: 25,16
+  size: 599,600
+  orig: 599,600
+  offset: 0,0
+  index: -1
+wind_up_02
+  rotate: false
+  xy: 676,16
+  size: 519,599
+  orig: 519,599
+  offset: 0,0
+  index: -1
+wind_up_03
+  rotate: false
+  xy: 102,632
+  size: 522,610
+  orig: 522,610
+  offset: 0,0
+  index: -1
+wind_up_04
+  rotate: false
+  xy: 669,632
+  size: 533,610
+  orig: 533,610
+  offset: 0,0
+  index: -1
+
+wine_v1_sheet_b.png
+size: 1024,1536
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+wind_up_05
+  rotate: false
+  xy: 15,35
+  size: 504,663
+  orig: 504,663
+  offset: 0,0
+  index: -1
+wind_up_06
+  rotate: false
+  xy: 528,36
+  size: 496,662
+  orig: 496,662
+  offset: 0,0
+  index: -1
+wind_up_07
+  rotate: false
+  xy: 16,796
+  size: 503,670
+  orig: 503,670
+  offset: 0,0
+  index: -1
+wind_up_08
+  rotate: false
+  xy: 528,800
+  size: 496,666
+  orig: 496,666
+  offset: 0,0
+  index: -1
+
+wine_v1_sheet_c.png
+size: 1024,1536
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+wind_up_09
+  rotate: false
+  xy: 42,42
+  size: 503,674
+  orig: 503,674
+  offset: 0,0
+  index: -1
+wind_up_10
+  rotate: false
+  xy: 531,43
+  size: 493,672
+  orig: 493,672
+  offset: 0,0
+  index: -1
+wind_up_11
+  rotate: false
+  xy: 42,782
+  size: 505,686
+  orig: 505,686
+  offset: 0,0
+  index: -1
+wind_up_12
+  rotate: false
+  xy: 530,782
+  size: 494,686
+  orig: 494,686
+  offset: 0,0
+  index: -1
+
+cleave_sheet_a.png
+size: 1536,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+attack_cleave_01
+  rotate: false
+  xy: 67,124
+  size: 695,369
+  orig: 695,369
+  offset: 0,0
+  index: -1
+attack_cleave_02
+  rotate: false
+  xy: 880,7
+  size: 520,492
+  orig: 520,492
+  offset: 0,0
+  index: -1
+attack_cleave_03
+  rotate: false
+  xy: 113,512
+  size: 655,475
+  orig: 655,475
+  offset: 0,0
+  index: -1
+attack_cleave_04
+  rotate: false
+  xy: 768,610
+  size: 715,383
+  orig: 715,383
+  offset: 0,0
+  index: -1
+
+hurt_sheet_a.png
+size: 1536,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hurt_01
+  rotate: false
+  xy: 19,52
+  size: 749,439
+  orig: 749,439
+  offset: 0,0
+  index: -1
+hurt_02
+  rotate: false
+  xy: 785,46
+  size: 720,445
+  orig: 720,445
+  offset: 0,0
+  index: -1
+hurt_03
+  rotate: false
+  xy: 12,533
+  size: 748,431
+  orig: 748,431
+  offset: 0,0
+  index: -1
+hurt_04
+  rotate: false
+  xy: 775,539
+  size: 750,437
+  orig: 750,437
+  offset: 0,0
+  index: -1
+
+hurt_wound_sheet_a.png
+size: 1536,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+hurt_wound_01
+  rotate: false
+  xy: 10,6
+  size: 758,486
+  orig: 758,486
+  offset: 0,0
+  index: -1
+hurt_wound_02
+  rotate: false
+  xy: 774,22
+  size: 751,468
+  orig: 751,468
+  offset: 0,0
+  index: -1
+hurt_wound_03
+  rotate: false
+  xy: 20,584
+  size: 748,391
+  orig: 748,391
+  offset: 0,0
+  index: -1
+hurt_wound_04
+  rotate: false
+  xy: 770,512
+  size: 748,485
+  orig: 748,485
+  offset: 0,0
+  index: -1
+
+die_sheet_a.png
+size: 1536,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+die_01
+  rotate: false
+  xy: 12,11
+  size: 756,501
+  orig: 756,501
+  offset: 0,0
+  index: -1
+die_02
+  rotate: false
+  xy: 925,97
+  size: 599,415
+  orig: 599,415
+  offset: 0,0
+  index: -1
+die_03
+  rotate: false
+  xy: 11,512
+  size: 757,462
+  orig: 757,462
+  offset: 0,0
+  index: -1
+die_04
+  rotate: false
+  xy: 772,512
+  size: 757,473
+  orig: 757,473
+  offset: 0,0
+  index: -1
+
+idle_wound_sheet_a.png
+size: 1536,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+idle_loop_wound_01
+  rotate: false
+  xy: 13,22
+  size: 755,469
+  orig: 755,469
+  offset: 0,0
+  index: -1
+idle_loop_wound_02
+  rotate: false
+  xy: 783,6
+  size: 742,487
+  orig: 742,487
+  offset: 0,0
+  index: -1
+idle_loop_wound_03
+  rotate: false
+  xy: 13,512
+  size: 755,490
+  orig: 755,490
+  offset: 0,0
+  index: -1
+idle_loop_wound_04
+  rotate: false
+  xy: 771,533
+  size: 756,473
+  orig: 756,473
   offset: 0,0
   index: -1

@@ -1,0 +1,101 @@
+sheet_a.png
+size: 1224,1285
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+frame_01
+  rotate: false
+  xy: 25,16
+  size: 599,600
+  orig: 599,600
+  offset: 0,0
+  index: -1
+frame_02
+  rotate: false
+  xy: 676,16
+  size: 519,599
+  orig: 519,599
+  offset: 0,0
+  index: -1
+frame_03
+  rotate: false
+  xy: 102,632
+  size: 522,610
+  orig: 522,610
+  offset: 0,0
+  index: -1
+frame_04
+  rotate: false
+  xy: 669,632
+  size: 533,610
+  orig: 533,610
+  offset: 0,0
+  index: -1
+
+sheet_b.png
+size: 1024,1536
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+frame_05
+  rotate: false
+  xy: 15,35
+  size: 504,663
+  orig: 504,663
+  offset: 0,0
+  index: -1
+frame_06
+  rotate: false
+  xy: 528,36
+  size: 496,662
+  orig: 496,662
+  offset: 0,0
+  index: -1
+frame_07
+  rotate: false
+  xy: 16,796
+  size: 503,670
+  orig: 503,670
+  offset: 0,0
+  index: -1
+frame_08
+  rotate: false
+  xy: 528,800
+  size: 496,666
+  orig: 496,666
+  offset: 0,0
+  index: -1
+
+sheet_c.png
+size: 1024,1536
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+frame_09
+  rotate: false
+  xy: 42,42
+  size: 503,674
+  orig: 503,674
+  offset: 0,0
+  index: -1
+frame_10
+  rotate: false
+  xy: 531,43
+  size: 493,672
+  orig: 493,672
+  offset: 0,0
+  index: -1
+frame_11
+  rotate: false
+  xy: 42,782
+  size: 505,686
+  orig: 505,686
+  offset: 0,0
+  index: -1
+frame_12
+  rotate: false
+  xy: 530,782
+  size: 494,686
+  orig: 494,686
+  offset: 0,0
+  index: -1

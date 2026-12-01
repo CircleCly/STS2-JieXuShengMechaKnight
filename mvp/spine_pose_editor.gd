@@ -2,14 +2,14 @@
 extends Node2D
 
 const DATA_PATH := "res://assets/spine/xusheng/poses.json"
-const CLIP_NAMES := ["charge", "attack_flame", "wind_up", "attack_cleave", "idle_loop", "hurt", "die"]
+const CLIP_NAMES := ["charge", "attack_flame", "wind_up", "attack_cleave", "idle_loop", "hurt", "die", "hurt_wound", "idle_loop_wound"]
 
-@export_enum("冲刺 B", "铁索掷链", "喝酒 B", "跳劈 A", "待机", "受击", "倒地") var selected_clip := 0:
+@export_enum("冲刺", "铁索连环", "喝酒", "跳劈", "待机", "受击", "倒地", "重创受击", "重创待机") var selected_clip := 0:
 	set(value):
 		if selected_clip == value: return
 		selected_clip = value
 		if is_inside_tree(): call_deferred("_rebuild")
-@export_range(1, 5, 1) var pose_number := 1:
+@export_range(1, 12, 1) var pose_number := 1:
 	set(value):
 		if pose_number == value: return
 		pose_number = value
@@ -42,7 +42,7 @@ func _rebuild() -> void:
 	definition = clip.frames[pose_number-1]
 	var rect: Array = definition.rect
 	texture = AtlasTexture.new()
-	texture.atlas = load("res://assets/concepts/actions_v1/"+clip.sheet)
+	texture.atlas = load(definition.get("reference", "res://assets/concepts/actions_v1/"+clip.sheet))
 	texture.region = Rect2(rect[0], rect[1], rect[2], rect[3])
 	for marker in get_children():
 		if marker is Marker2D:

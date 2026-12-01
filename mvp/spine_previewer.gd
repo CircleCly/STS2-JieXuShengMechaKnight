@@ -1,7 +1,8 @@
 extends Node2D
 
 const DIRECTORY := "res://assets/spine/xusheng/"
-const CLIPS := ["charge", "attack_flame", "wind_up", "attack_cleave", "idle_loop", "hurt", "die"]
+const CLIPS := ["charge", "attack_flame", "wind_up", "attack_cleave", "idle_loop", "hurt", "die", "hurt_wound", "idle_loop_wound"]
+const CLIP_LABELS := ["冲刺", "铁索连环", "喝酒", "跳劈", "待机", "受击", "阵亡", "重创受击", "重创待机"]
 const BONE_POINTS := {
 	"pelvis": "pelvis", "chest": "neck", "head": "head",
 	"weapon_upper_arm": "ws", "weapon_forearm": "we", "weapon_hand": "ww",
@@ -26,6 +27,9 @@ var playing := true
 var repeat := false
 var show_bones := false
 var simulate_lunge := true
+var show_speech := true
+var lunge_box: CheckBox
+var reference_textures := {}
 var scrubber: HSlider
 var status: Label
 var pose_buttons: HBoxContainer
@@ -54,7 +58,7 @@ func _ready() -> void:
 	sprite = SpineSprite.new()
 	sprite.name = "JieXushengSpine"
 	sprite.skeleton_data_res = data
-	sprite.update_mode = 2
+	sprite.update_mode = SpineConstant.UpdateMode_Manual
 	sprite.position = SPINE_ORIGIN
 	sprite.scale = Vector2.ONE * ZOOM
 	add_child(sprite)
@@ -78,6 +82,12 @@ func _ready() -> void:
 	for arg in OS.get_cmdline_user_args():
 		if arg == "bones":
 			show_bones = true
+		if arg == "no-lunge":
+			simulate_lunge = false
+			lunge_box.set_pressed_no_signal(false)
+		if arg == "no-speech":
+			show_speech = false
+			speech.hide()
 		if arg.begins_with("clip="):
 			start_clip = arg.trim_prefix("clip=")
 		if arg.begins_with("time="):
@@ -98,15 +108,15 @@ func _build_controls() -> void:
 	column.size = Vector2(1540, 140)
 	layer.add_child(column)
 	var title := Label.new()
-	title.text = "界徐盛 · Spine 4.2 · 冲刺 B / 喝酒 B / 跳劈 A"
+	title.text = "界徐盛 · Spine 4.2 动作对照"
 	title.add_theme_font_size_override("font_size", 25)
 	column.add_child(title)
 	var row := HBoxContainer.new()
 	column.add_child(row)
-	for clip in CLIPS:
+	for i in range(CLIPS.size()):
 		var button := Button.new()
-		button.text = poses.clips[clip].label
-		button.pressed.connect(_play.bind(clip))
+		button.text = CLIP_LABELS[i]
+		button.pressed.connect(_play.bind(CLIPS[i]))
 		row.add_child(button)
 	play_button = Button.new()
 	play_button.text = "暂停 / 播放"
@@ -124,7 +134,7 @@ func _build_controls() -> void:
 	overlay_box.text = "叠加原图"
 	overlay_box.toggled.connect(func(value: bool): overlay.visible = value)
 	row.add_child(overlay_box)
-	var lunge_box := CheckBox.new()
+	lunge_box = CheckBox.new()
 	lunge_box.text = "模拟游戏位移"
 	lunge_box.button_pressed = true
 	lunge_box.tooltip_text = "原版位移由父节点代码做 tween，Spine 本体保持原地；此开关在预览器里模拟那一层"
@@ -149,7 +159,8 @@ func _play(clip: String) -> void:
 	sprite.get_animation_state().clear_tracks()
 	sprite.get_skeleton().set_to_setup_pose()
 	entry = sprite.get_animation_state().set_animation(clip_name, false, 0)
-	speech.show_clip(clip_name)
+	if show_speech:
+		speech.show_clip(clip_name)
 	scrubber.max_value = poses.clips[clip].duration
 	for child in pose_buttons.get_children():
 		pose_buttons.remove_child(child)
@@ -213,9 +224,9 @@ func _game_offset_px() -> Vector2:
 	if clip_name == "charge":
 		if elapsed < 0.48:
 			return Vector2(-380.0 * _smooth01(elapsed / 0.48), 0)
-		if elapsed < 0.78:
+		if elapsed < 0.56:
 			return Vector2(-380.0, 0)
-		return Vector2(-380.0 * (1.0 - _smooth01((elapsed - 0.78) / 0.30)), 0)
+		return Vector2(-380.0 * (1.0 - _smooth01((elapsed - 0.56) / 0.52)), 0)
 	if clip_name == "attack_cleave":
 		if elapsed < 0.52:
 			return Vector2(-120.0 * _smooth01(elapsed / 0.52), 0)
@@ -241,11 +252,14 @@ func _update_reference() -> void:
 	var frame: Dictionary = frames[index]
 	var rect: Array = frame.rect
 	var texture := AtlasTexture.new()
-	texture.atlas = load("res://assets/concepts/actions_v1/" + clip.sheet)
+	var path := String(frame.get("reference", "res://assets/concepts/actions_v1/" + clip.sheet))
+	if not reference_textures.has(path):
+		reference_textures[path] = load(path)
+	texture.atlas = reference_textures[path]
 	texture.region = Rect2(rect[0], rect[1], rect[2], rect[3])
 	reference.texture = texture
 	overlay.texture = texture
-	var scale_factor: float = clip.scale * ZOOM
+	var scale_factor: float = frame.get("scale", clip.scale) * ZOOM
 	var offset := Vector2(float(rect[0]) - float(frame.points.pelvis[0]), float(rect[1]) - float(frame.ground)) * scale_factor
 	offset.x += float(frame.get("motion", 0.0)) * ZOOM
 	reference.position = REF_ORIGIN + offset
@@ -263,17 +277,18 @@ func _draw() -> void:
 	var spine_root := _spine_root()
 	draw_line(Vector2(spine_root.x-390, spine_root.y), Vector2(spine_root.x+370, spine_root.y), Color("e5c77d"), 1)
 	var font := ThemeDB.fallback_font
-	draw_string(font, Vector2(35, 190), "CONCEPT / 原始概念图", HORIZONTAL_ALIGNMENT_LEFT, -1, 22, Color("c5cfda"))
+	var reference_title := "FLIPBOOK STUDY / 动作参考" if poses.clips[clip_name].frames[0].has("reference") else "CONCEPT / 原始概念图"
+	draw_string(font, Vector2(35, 190), reference_title, HORIZONTAL_ALIGNMENT_LEFT, -1, 22, Color("c5cfda"))
 	draw_string(font, Vector2(840, 190), "SPINE / 加权网格骨骼动画", HORIZONTAL_ALIGNMENT_LEFT, -1, 22, Color("e5c77d"))
 	if show_bones and sprite != null:
-		for name in BONE_POINTS:
-			var bone = sprite.get_skeleton().find_bone(name)
+		for bone_name in BONE_POINTS:
+			var bone = sprite.get_skeleton().find_bone(bone_name)
 			var point := spine_root + Vector2(bone.get_world_x(), bone.get_world_y()) * ZOOM
 			draw_circle(point, 4, Color("42efe0"))
-			draw_string(font, point+Vector2(5, -5), BONE_POINTS[name], HORIZONTAL_ALIGNMENT_LEFT, -1, 12, Color("42efe0"))
+			draw_string(font, point+Vector2(5, -5), BONE_POINTS[bone_name], HORIZONTAL_ALIGNMENT_LEFT, -1, 12, Color("42efe0"))
 			var reference_point := point - spine_root + REF_ORIGIN
 			draw_circle(reference_point, 4, Color("ff70c0"))
-			draw_string(font, reference_point+Vector2(5, -5), BONE_POINTS[name], HORIZONTAL_ALIGNMENT_LEFT, -1, 12, Color("ff70c0"))
+			draw_string(font, reference_point+Vector2(5, -5), BONE_POINTS[bone_name], HORIZONTAL_ALIGNMENT_LEFT, -1, 12, Color("ff70c0"))
 
 
 func _draw_joint_overlay() -> void:
@@ -281,12 +296,12 @@ func _draw_joint_overlay() -> void:
 		return
 	var font := ThemeDB.fallback_font
 	var spine_root := _spine_root()
-	for name in BONE_POINTS:
-		var bone = sprite.get_skeleton().find_bone(name)
+	for bone_name in BONE_POINTS:
+		var bone = sprite.get_skeleton().find_bone(bone_name)
 		var point := spine_root + Vector2(bone.get_world_x(), bone.get_world_y()) * ZOOM
-		for position in [point, point - spine_root + REF_ORIGIN]:
-			joint_overlay.draw_circle(position, 4, Color("ff70c0"))
-			joint_overlay.draw_string(font, position+Vector2(5, -5), BONE_POINTS[name], HORIZONTAL_ALIGNMENT_LEFT, -1, 14, Color("ff70c0"))
+		for marker_position in [point, point - spine_root + REF_ORIGIN]:
+			joint_overlay.draw_circle(marker_position, 4, Color("ff70c0"))
+			joint_overlay.draw_string(font, marker_position+Vector2(5, -5), BONE_POINTS[bone_name], HORIZONTAL_ALIGNMENT_LEFT, -1, 14, Color("ff70c0"))
 
 
 func _audit_key_poses() -> void:
@@ -304,13 +319,31 @@ func _audit_key_poses() -> void:
 				return
 			var largest := 0.0
 			var details: Dictionary = {}
-			for name in BONE_POINTS:
-				var raw: Array = frame.get("cup", frame.points.fw) if name == "cup" else frame.points[BONE_POINTS[name]]
-				var expected := Vector2((float(raw[0])-float(frame.points.pelvis[0]))*float(definition.scale)+float(frame.get("motion", 0)), (float(frame.ground)-float(raw[1]))*float(definition.scale))
-				var bone = sprite.get_skeleton().find_bone(name)
+			for bone_name in BONE_POINTS:
+				if definition.get("fixed_legs", false) and bone_name in ["leading_shin", "rear_shin", "leading_foot", "rear_foot"]:
+					continue
+				if definition.has("support_grip_at") and float(frame.time) > float(definition.support_grip_at) and bone_name == "free_hand":
+					continue
+				var raw: Array = frame.get("cup", frame.points.fw) if bone_name == "cup" else frame.points[BONE_POINTS[bone_name]]
+				if bone_name == "weapon_palm":
+					raw = frame.points.get("palm", raw)
+				var scale_factor := float(frame.get("scale", definition.scale))
+				var expected := Vector2((float(raw[0])-float(frame.points.pelvis[0]))*scale_factor+float(frame.get("motion", 0)), (float(frame.ground)-float(raw[1]))*scale_factor)
+				var bone = sprite.get_skeleton().find_bone(bone_name)
 				var actual := Vector2(bone.get_world_x(), -bone.get_world_y())
-				details[name] = {"expected": [expected.x, expected.y], "actual": [actual.x, actual.y]}
+				details[bone_name] = {"expected": [expected.x, expected.y], "actual": [actual.x, actual.y]}
 				largest = maxf(largest, expected.distance_to(actual))
+			if definition.get("fixed_legs", false):
+				for side in ["l", "r"]:
+					var prefix := "leading" if side == "l" else "rear"
+					var lengths: Array = poses.leg_lengths[side]
+					var hip := _world_bone(prefix + "_thigh")
+					var knee := _world_bone(prefix + "_shin")
+					var ankle := _world_bone(prefix + "_foot")
+					var actual_lengths := [hip.distance_to(knee), knee.distance_to(ankle)]
+					details[prefix + "_leg_lengths"] = {"expected": lengths, "actual": actual_lengths}
+					for j in range(2):
+						largest = maxf(largest, absf(float(lengths[j])-float(actual_lengths[j])))
 			max_error = maxf(max_error, largest)
 			results.append({"clip": clip, "pose": i+1, "max_joint_error_px": largest, "joints": details})
 	var report := {"runtime": "Spine 4.2", "poses": results, "max_joint_error_px": max_error}
@@ -318,3 +351,8 @@ func _audit_key_poses() -> void:
 	file.store_string(JSON.stringify(report, "\t"))
 	print("SPINE KEY-POSE AUDIT: ", JSON.stringify(report))
 	get_tree().quit(0 if max_error < 0.02 else 1)
+
+
+func _world_bone(bone_name: String) -> Vector2:
+	var bone = sprite.get_skeleton().find_bone(bone_name)
+	return Vector2(bone.get_world_x(), bone.get_world_y())

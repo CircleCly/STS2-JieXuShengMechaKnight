@@ -1,4 +1,5 @@
 {
+  "source": "mvp/assets/flipbook/full_set/jie_xusheng.spjson",
   "animations": [
     "attack_cleave",
     "attack_flame",
@@ -10,24 +11,39 @@
     "idle_loop_wound",
     "wind_up"
   ],
-  "bones": 24,
-  "slots": 22,
+  "bones": [
+    "root",
+    "head",
+    "launch_flame_attach",
+    "flame_thrower_attach"
+  ],
+  "slots": [
+    "actor",
+    "engine_flame"
+  ],
   "events": [
     "activate_shield",
     "deactivate_shield",
     "engine_start",
     "engine_stop",
     "flame_end",
-    "flame_start",
-    "voice_chain",
-    "voice_dash",
-    "voice_die",
-    "voice_heavy",
-    "voice_wine"
+    "flame_start"
   ],
-  "mapping": {
-    "idle_loop_wound": "copy of idle_loop",
-    "hurt_wound": "copy of hurt",
-    "attack_flame/hurt/die/idle_loop": "authored in poses.json (scripts/author_extra_poses.py)"
-  }
+  "pages": [
+    "idle_sheet_a.png",
+    "charge_sheet_a.png",
+    "charge_frame_04.png",
+    "chain_sheet_a.png",
+    "wine_v1_sheet_a.png",
+    "wine_v1_sheet_b.png",
+    "wine_v1_sheet_c.png",
+    "cleave_sheet_a.png",
+    "hurt_sheet_a.png",
+    "hurt_wound_sheet_a.png",
+    "die_sheet_a.png",
+    "idle_wound_sheet_a.png"
+  ],
+  "full_frame_art": true,
+  "bone_animation_tracks": 0,
+  "mesh_deform_tracks": 0
 }

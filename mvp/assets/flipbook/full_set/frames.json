@@ -1,0 +1,800 @@
+{
+  "clips": {
+    "idle_loop": {
+      "label": "待机",
+      "duration": 1.2,
+      "loop": true,
+      "frames": [
+        {
+          "frame": 1,
+          "attachment": "idle_loop_01",
+          "sheet": "sheet_a.png",
+          "rect": [
+            4,
+            11,
+            623,
+            581
+          ],
+          "foot_span": 351.0,
+          "uniform_height_correction": 1.0025817555938037,
+          "lift": 0,
+          "time": 0.0,
+          "duration": 0.3
+        },
+        {
+          "frame": 2,
+          "attachment": "idle_loop_02",
+          "sheet": "sheet_a.png",
+          "rect": [
+            627,
+            11,
+            616,
+            581
+          ],
+          "foot_span": 355.0,
+          "uniform_height_correction": 1.0025817555938037,
+          "lift": 0,
+          "time": 0.3,
+          "duration": 0.3
+        },
+        {
+          "frame": 3,
+          "attachment": "idle_loop_03",
+          "sheet": "sheet_a.png",
+          "rect": [
+            8,
+            627,
+            619,
+            584
+          ],
+          "foot_span": 358.0,
+          "uniform_height_correction": 0.997431506849315,
+          "lift": 0,
+          "time": 0.6,
+          "duration": 0.3
+        },
+        {
+          "frame": 4,
+          "attachment": "idle_loop_04",
+          "sheet": "sheet_a.png",
+          "rect": [
+            627,
+            627,
+            595,
+            584
+          ],
+          "foot_span": 359.0,
+          "uniform_height_correction": 0.997431506849315,
+          "lift": 0,
+          "time": 0.9,
+          "duration": 0.3
+        }
+      ],
+      "notes": "Complete painted frames; static silhouette mesh used only to crop cell spill. No bone or deform keys."
+    },
+    "charge": {
+      "label": "冲刺 B",
+      "duration": 0.72,
+      "loop": false,
+      "frames": [
+        {
+          "frame": 1,
+          "attachment": "charge_01",
+          "sheet": "sheet_a.png",
+          "rect": [
+            43,
+            182,
+            469,
+            440
+          ],
+          "foot_span": 467.0,
+          "uniform_height_correction": 1.0306818181818183,
+          "lift": 0,
+          "time": 0.0,
+          "duration": 0.18
+        },
+        {
+          "frame": 2,
+          "attachment": "charge_02",
+          "sheet": "sheet_a.png",
+          "rect": [
+            524,
+            184,
+            489,
+            467
+          ],
+          "foot_span": 50.0,
+          "uniform_height_correction": 0.9710920770877944,
+          "lift": 32,
+          "time": 0.18,
+          "duration": 0.12
+        },
+        {
+          "frame": 3,
+          "attachment": "charge_03",
+          "sheet": "sheet_a.png",
+          "rect": [
+            11,
+            933,
+            501,
+            373
+          ],
+          "foot_span": 248.0,
+          "uniform_height_correction": 1.2158176943699732,
+          "lift": 12,
+          "time": 0.3,
+          "duration": 0.18
+        },
+        {
+          "frame": 4,
+          "attachment": "charge_04",
+          "sheet": "frame_04.png",
+          "rect": [
+            8,
+            225,
+            1001,
+            1057
+          ],
+          "foot_span": 942.0,
+          "uniform_height_correction": 0.42904446546830655,
+          "lift": 0,
+          "time": 0.48,
+          "duration": 0.24
+        }
+      ],
+      "notes": "Complete painted frames; static silhouette mesh used only to crop cell spill. No bone or deform keys."
+    },
+    "attack_flame": {
+      "label": "铁索连环",
+      "duration": 1.25,
+      "loop": false,
+      "frames": [
+        {
+          "frame": 1,
+          "attachment": "attack_flame_01",
+          "sheet": "sheet_a.png",
+          "rect": [
+            94,
+            40,
+            518,
+            591
+          ],
+          "foot_span": 451.0,
+          "uniform_height_correction": 0.949238578680203,
+          "lift": 0,
+          "time": 0.0,
+          "duration": 0.22
+        },
+        {
+          "frame": 2,
+          "attachment": "attack_flame_02",
+          "sheet": "sheet_a.png",
+          "rect": [
+            630,
+            69,
+            582,
+            565
+          ],
+          "foot_span": 534.0,
+          "uniform_height_correction": 0.9929203539823008,
+          "lift": 0,
+          "time": 0.22,
+          "duration": 0.26
+        },
+        {
+          "frame": 3,
+          "attachment": "attack_flame_03",
+          "sheet": "sheet_a.png",
+          "rect": [
+            10,
+            689,
+            602,
+            534
+          ],
+          "foot_span": 125.0,
+          "uniform_height_correction": 1.050561797752809,
+          "lift": 0,
+          "time": 0.48,
+          "duration": 0.32
+        },
+        {
+          "frame": 4,
+          "attachment": "attack_flame_04",
+          "sheet": "sheet_a.png",
+          "rect": [
+            719,
+            667,
+            499,
+            557
+          ],
+          "foot_span": 383.0,
+          "uniform_height_correction": 1.007181328545781,
+          "lift": 0,
+          "time": 0.8,
+          "duration": 0.45
+        }
+      ],
+      "notes": "Complete painted frames; static silhouette mesh used only to crop cell spill. No bone or deform keys."
+    },
+    "wind_up": {
+      "label": "喝酒 B",
+      "duration": 1.54,
+      "loop": false,
+      "frames": [
+        {
+          "frame": 1,
+          "attachment": "wind_up_01",
+          "sheet": "sheet_a.png",
+          "rect": [
+            25,
+            16,
+            599,
+            600
+          ],
+          "foot_span": 365.0,
+          "uniform_height_correction": 1.1075,
+          "lift": 0,
+          "time": 0.0,
+          "duration": 0.18
+        },
+        {
+          "frame": 2,
+          "attachment": "wind_up_02",
+          "sheet": "sheet_a.png",
+          "rect": [
+            676,
+            16,
+            519,
+            599
+          ],
+          "foot_span": 369.0,
+          "uniform_height_correction": 1.1093489148580968,
+          "lift": 0,
+          "time": 0.18,
+          "duration": 0.09
+        },
+        {
+          "frame": 3,
+          "attachment": "wind_up_03",
+          "sheet": "sheet_a.png",
+          "rect": [
+            102,
+            632,
+            522,
+            610
+          ],
+          "foot_span": 379.0,
+          "uniform_height_correction": 1.089344262295082,
+          "lift": 0,
+          "time": 0.27,
+          "duration": 0.09
+        },
+        {
+          "frame": 4,
+          "attachment": "wind_up_04",
+          "sheet": "sheet_a.png",
+          "rect": [
+            669,
+            632,
+            533,
+            610
+          ],
+          "foot_span": 377.0,
+          "uniform_height_correction": 1.089344262295082,
+          "lift": 0,
+          "time": 0.36,
+          "duration": 0.09
+        },
+        {
+          "frame": 5,
+          "attachment": "wind_up_05",
+          "sheet": "sheet_b.png",
+          "rect": [
+            15,
+            35,
+            504,
+            663
+          ],
+          "foot_span": 389.0,
+          "uniform_height_correction": 1.002262443438914,
+          "lift": 0,
+          "time": 0.45,
+          "duration": 0.09
+        },
+        {
+          "frame": 6,
+          "attachment": "wind_up_06",
+          "sheet": "sheet_b.png",
+          "rect": [
+            528,
+            36,
+            496,
+            662
+          ],
+          "foot_span": 389.0,
+          "uniform_height_correction": 1.0037764350453173,
+          "lift": 0,
+          "time": 0.54,
+          "duration": 0.1
+        },
+        {
+          "frame": 7,
+          "attachment": "wind_up_07",
+          "sheet": "sheet_b.png",
+          "rect": [
+            16,
+            796,
+            503,
+            670
+          ],
+          "foot_span": 389.0,
+          "uniform_height_correction": 0.9917910447761195,
+          "lift": 0,
+          "time": 0.64,
+          "duration": 0.12
+        },
+        {
+          "frame": 8,
+          "attachment": "wind_up_08",
+          "sheet": "sheet_b.png",
+          "rect": [
+            528,
+            800,
+            496,
+            666
+          ],
+          "foot_span": 389.0,
+          "uniform_height_correction": 0.9977477477477478,
+          "lift": 0,
+          "time": 0.76,
+          "duration": 0.24
+        },
+        {
+          "frame": 9,
+          "attachment": "wind_up_09",
+          "sheet": "sheet_c.png",
+          "rect": [
+            42,
+            42,
+            503,
+            674
+          ],
+          "foot_span": 395.0,
+          "uniform_height_correction": 0.9859050445103857,
+          "lift": 0,
+          "time": 1.0,
+          "duration": 0.12
+        },
+        {
+          "frame": 10,
+          "attachment": "wind_up_10",
+          "sheet": "sheet_c.png",
+          "rect": [
+            531,
+            43,
+            493,
+            672
+          ],
+          "foot_span": 393.0,
+          "uniform_height_correction": 0.9888392857142857,
+          "lift": 0,
+          "time": 1.12,
+          "duration": 0.1
+        },
+        {
+          "frame": 11,
+          "attachment": "wind_up_11",
+          "sheet": "sheet_c.png",
+          "rect": [
+            42,
+            782,
+            505,
+            686
+          ],
+          "foot_span": 397.0,
+          "uniform_height_correction": 0.9686588921282799,
+          "lift": 0,
+          "time": 1.22,
+          "duration": 0.12
+        },
+        {
+          "frame": 12,
+          "attachment": "wind_up_12",
+          "sheet": "sheet_c.png",
+          "rect": [
+            530,
+            782,
+            494,
+            686
+          ],
+          "foot_span": 396.0,
+          "uniform_height_correction": 0.9686588921282799,
+          "lift": 0,
+          "time": 1.34,
+          "duration": 0.2
+        }
+      ],
+      "notes": "Complete painted frames; static silhouette mesh used only to crop cell spill. No bone or deform keys."
+    },
+    "attack_cleave": {
+      "label": "跳劈 A",
+      "duration": 1.45,
+      "loop": false,
+      "frames": [
+        {
+          "frame": 1,
+          "attachment": "attack_cleave_01",
+          "sheet": "sheet_a.png",
+          "rect": [
+            67,
+            124,
+            695,
+            369
+          ],
+          "foot_span": 630.0,
+          "uniform_height_correction": 1.1626016260162602,
+          "lift": 0,
+          "time": 0.0,
+          "duration": 0.18
+        },
+        {
+          "frame": 2,
+          "attachment": "attack_cleave_02",
+          "sheet": "sheet_a.png",
+          "rect": [
+            880,
+            7,
+            520,
+            492
+          ],
+          "foot_span": 41.0,
+          "uniform_height_correction": 0.8719512195121951,
+          "lift": 135,
+          "time": 0.18,
+          "duration": 0.28
+        },
+        {
+          "frame": 3,
+          "attachment": "attack_cleave_03",
+          "sheet": "sheet_a.png",
+          "rect": [
+            113,
+            512,
+            655,
+            475
+          ],
+          "foot_span": 42.0,
+          "uniform_height_correction": 0.9031578947368422,
+          "lift": 85,
+          "time": 0.46,
+          "duration": 0.34
+        },
+        {
+          "frame": 4,
+          "attachment": "attack_cleave_04",
+          "sheet": "sheet_a.png",
+          "rect": [
+            768,
+            610,
+            715,
+            383
+          ],
+          "foot_span": 662.0,
+          "uniform_height_correction": 1.1201044386422976,
+          "lift": 0,
+          "time": 0.8,
+          "duration": 0.65
+        }
+      ],
+      "notes": "Complete painted frames; static silhouette mesh used only to crop cell spill. No bone or deform keys."
+    },
+    "hurt": {
+      "label": "受伤",
+      "duration": 0.58,
+      "loop": false,
+      "frames": [
+        {
+          "frame": 1,
+          "attachment": "hurt_01",
+          "sheet": "sheet_a.png",
+          "rect": [
+            19,
+            52,
+            749,
+            439
+          ],
+          "foot_span": 563.0,
+          "uniform_height_correction": 0.9977220956719818,
+          "lift": 0,
+          "time": 0.0,
+          "duration": 0.08
+        },
+        {
+          "frame": 2,
+          "attachment": "hurt_02",
+          "sheet": "sheet_a.png",
+          "rect": [
+            785,
+            46,
+            720,
+            445
+          ],
+          "foot_span": 478.0,
+          "uniform_height_correction": 0.9842696629213483,
+          "lift": 0,
+          "time": 0.08,
+          "duration": 0.12
+        },
+        {
+          "frame": 3,
+          "attachment": "hurt_03",
+          "sheet": "sheet_a.png",
+          "rect": [
+            12,
+            533,
+            748,
+            431
+          ],
+          "foot_span": 329.0,
+          "uniform_height_correction": 1.0162412993039442,
+          "lift": 0,
+          "time": 0.2,
+          "duration": 0.12
+        },
+        {
+          "frame": 4,
+          "attachment": "hurt_04",
+          "sheet": "sheet_a.png",
+          "rect": [
+            775,
+            539,
+            750,
+            437
+          ],
+          "foot_span": 562.0,
+          "uniform_height_correction": 1.002288329519451,
+          "lift": 0,
+          "time": 0.32,
+          "duration": 0.26
+        }
+      ],
+      "notes": "Complete painted frames; static silhouette mesh used only to crop cell spill. No bone or deform keys."
+    },
+    "hurt_wound": {
+      "label": "受伤（重创）",
+      "duration": 0.68,
+      "loop": false,
+      "frames": [
+        {
+          "frame": 1,
+          "attachment": "hurt_wound_01",
+          "sheet": "sheet_a.png",
+          "rect": [
+            10,
+            6,
+            758,
+            486
+          ],
+          "foot_span": 577.0,
+          "uniform_height_correction": 0.9804526748971193,
+          "lift": 0,
+          "time": 0.0,
+          "duration": 0.1
+        },
+        {
+          "frame": 2,
+          "attachment": "hurt_wound_02",
+          "sheet": "sheet_a.png",
+          "rect": [
+            774,
+            22,
+            751,
+            468
+          ],
+          "foot_span": 428.0,
+          "uniform_height_correction": 1.018162393162393,
+          "lift": 0,
+          "time": 0.1,
+          "duration": 0.14
+        },
+        {
+          "frame": 3,
+          "attachment": "hurt_wound_03",
+          "sheet": "sheet_a.png",
+          "rect": [
+            20,
+            584,
+            748,
+            391
+          ],
+          "foot_span": 430.0,
+          "uniform_height_correction": 1.2186700767263428,
+          "lift": 0,
+          "time": 0.24,
+          "duration": 0.16
+        },
+        {
+          "frame": 4,
+          "attachment": "hurt_wound_04",
+          "sheet": "sheet_a.png",
+          "rect": [
+            770,
+            512,
+            748,
+            485
+          ],
+          "foot_span": 515.0,
+          "uniform_height_correction": 0.9824742268041237,
+          "lift": 0,
+          "time": 0.4,
+          "duration": 0.28
+        }
+      ],
+      "notes": "Complete painted frames; static silhouette mesh used only to crop cell spill. No bone or deform keys."
+    },
+    "die": {
+      "label": "死亡",
+      "duration": 1.35,
+      "loop": false,
+      "frames": [
+        {
+          "frame": 1,
+          "attachment": "die_01",
+          "sheet": "sheet_a.png",
+          "rect": [
+            12,
+            11,
+            756,
+            501
+          ],
+          "foot_span": 402.0,
+          "uniform_height_correction": 0.9331337325349301,
+          "lift": 0,
+          "time": 0.0,
+          "duration": 0.22
+        },
+        {
+          "frame": 2,
+          "attachment": "die_02",
+          "sheet": "sheet_a.png",
+          "rect": [
+            925,
+            97,
+            599,
+            415
+          ],
+          "foot_span": 469.0,
+          "uniform_height_correction": 1.1265060240963856,
+          "lift": 0,
+          "time": 0.22,
+          "duration": 0.25
+        },
+        {
+          "frame": 3,
+          "attachment": "die_03",
+          "sheet": "sheet_a.png",
+          "rect": [
+            11,
+            512,
+            757,
+            462
+          ],
+          "foot_span": 260.0,
+          "uniform_height_correction": 1.0119047619047619,
+          "lift": 0,
+          "time": 0.47,
+          "duration": 0.28
+        },
+        {
+          "frame": 4,
+          "attachment": "die_04",
+          "sheet": "sheet_a.png",
+          "rect": [
+            772,
+            512,
+            757,
+            473
+          ],
+          "foot_span": 674.0,
+          "uniform_height_correction": 0.9883720930232558,
+          "lift": 0,
+          "time": 0.75,
+          "duration": 0.6
+        }
+      ],
+      "notes": "Complete painted frames; static silhouette mesh used only to crop cell spill. No bone or deform keys."
+    },
+    "idle_loop_wound": {
+      "label": "重创待机",
+      "duration": 1.2,
+      "loop": true,
+      "frames": [
+        {
+          "frame": 1,
+          "attachment": "idle_loop_wound_01",
+          "sheet": "sheet_a.png",
+          "rect": [
+            13,
+            22,
+            755,
+            469
+          ],
+          "foot_span": 502.0,
+          "uniform_height_correction": 1.023454157782516,
+          "lift": 0,
+          "time": 0.0,
+          "duration": 0.3
+        },
+        {
+          "frame": 2,
+          "attachment": "idle_loop_wound_02",
+          "sheet": "sheet_a.png",
+          "rect": [
+            783,
+            6,
+            742,
+            487
+          ],
+          "foot_span": 492.0,
+          "uniform_height_correction": 0.9856262833675564,
+          "lift": 0,
+          "time": 0.3,
+          "duration": 0.3
+        },
+        {
+          "frame": 3,
+          "attachment": "idle_loop_wound_03",
+          "sheet": "sheet_a.png",
+          "rect": [
+            13,
+            512,
+            755,
+            490
+          ],
+          "foot_span": 508.0,
+          "uniform_height_correction": 0.9795918367346939,
+          "lift": 0,
+          "time": 0.6,
+          "duration": 0.3
+        },
+        {
+          "frame": 4,
+          "attachment": "idle_loop_wound_04",
+          "sheet": "sheet_a.png",
+          "rect": [
+            771,
+            533,
+            756,
+            473
+          ],
+          "foot_span": 489.0,
+          "uniform_height_correction": 1.014799154334038,
+          "lift": 0,
+          "time": 0.9,
+          "duration": 0.3
+        }
+      ],
+      "notes": "Complete painted frames; static silhouette mesh used only to crop cell spill. No bone or deform keys."
+    }
+  },
+  "source_sha256": {
+    "mvp\\assets\\flipbook\\idle\\sheet_a.png": "c562ab83591077c5a87310610667ac61c80cc691446594fa7e5493b9a4c60300",
+    "mvp\\assets\\flipbook\\charge\\sheet_a.png": "ad0acfb4240ddb98f23b6d7351fee9841036487de22431593079fe5b6a67cfb4",
+    "mvp\\assets\\flipbook\\charge\\frame_04.png": "54206395a14475f62f8bf0a764afcd6be2c0ea5ca415c0bad0aee0698db192be",
+    "mvp\\assets\\flipbook\\chain\\sheet_a.png": "2e30a5600211e2c974dab3527c34612d3cb474532538dcbf0019b526a0079968",
+    "mvp\\assets\\flipbook\\wine_v1\\sheet_a.png": "c67ae8db904635a8c9e5d9181753091f984a0768a95b54b5b916799e85dca16c",
+    "mvp\\assets\\flipbook\\wine_v1\\sheet_b.png": "a5f72e1656eeb392e075d861119c5efd95804db82db345292447bc3970cc1ec4",
+    "mvp\\assets\\flipbook\\wine_v1\\sheet_c.png": "621381aff7f2d1d395185fa1f17aa51fa8659dde9bc75ac32f77774d862bdde4",
+    "mvp\\assets\\flipbook\\cleave\\sheet_a.png": "f9074c9461eb52e577a550be24c78464faf49107561e0581b66529eaace5d656",
+    "mvp\\assets\\flipbook\\hurt\\sheet_a.png": "57a95e26be10d9a86dc520a18390f517dcfae16120982756082d4c163f481574",
+    "mvp\\assets\\flipbook\\hurt_wound\\sheet_a.png": "a68d221265decde7ea9f826223fe6a7dbcfdc5a75e3a205065bf2e86b0004d22",
+    "mvp\\assets\\flipbook\\die\\sheet_a.png": "a66d3089cc1fe781cd280547a181ad5aed9ab0e8721067ba774604132fcd4bd1",
+    "mvp\\assets\\flipbook\\idle_wound\\sheet_a.png": "754aa56c62241f1db36182f7bb4e980cde4bae8d5fca8f22c343affc5c8478cf"
+  },
+  "total_drawings": 44,
+  "bones": 1,
+  "body_slots": 1,
+  "bone_animation_tracks": 0,
+  "mesh_deform_tracks": 0,
+  "pending": []
+}

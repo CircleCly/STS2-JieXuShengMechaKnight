@@ -19,12 +19,12 @@ func _validate() -> void:
 		quit(3)
 		return
 	print("dir list: ", dir.get_files())
-	for f in ["xusheng.spjson", "xusheng.spatlas", "parts_sheet.png",
-			"drink_b.png", "mecha_knight_skel_data.tres"]:
+	for f in ["xusheng.spjson", "xusheng.spatlas", "idle_sheet_a.png",
+			"cleave_sheet_a.png", "mecha_knight_skel_data.tres"]:
 		var p = "res://animations/monsters/mecha_knight/" + f
 		print(f, " exists=", ResourceLoader.exists(p))
 	var img = Image.load_from_file(
-		"res://animations/monsters/mecha_knight/parts_sheet.png")
+		"res://animations/monsters/mecha_knight/cleave_sheet_a.png")
 	if img == null or img.is_empty():
 		push_error("PNG_LOAD_FAILED")
 		quit(4)

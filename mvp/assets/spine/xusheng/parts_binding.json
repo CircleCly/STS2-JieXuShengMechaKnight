@@ -1,5 +1,15 @@
 {
-  "sheet": "parts_sheet.png",
+  "sheet": "parts_sheet_limb_v2.png",
+  "limb_skin_weights": {
+    "weapon_upper_arm": {"start_bone": "weapon_shoulder_bridge", "end_bone": "weapon_forearm", "blend_length": 0.24, "max_weight": 0.42},
+    "weapon_forearm": {"start_bone": "weapon_upper_arm", "end_bone": "weapon_hand", "blend_length": 0.22, "max_weight": 0.42},
+    "free_upper_arm": {"start_bone": "free_shoulder_bridge", "end_bone": "free_forearm", "blend_length": 0.24, "max_weight": 0.42},
+    "free_forearm": {"start_bone": "free_upper_arm", "end_bone": "free_hand", "blend_length": 0.22, "max_weight": 0.42},
+    "leading_thigh": {"start_bone": "pelvis", "end_bone": "leading_shin", "blend_length": 0.22, "max_weight": 0.38},
+    "rear_thigh": {"start_bone": "pelvis", "end_bone": "rear_shin", "blend_length": 0.22, "max_weight": 0.38},
+    "leading_shin": {"start_bone": "leading_thigh", "end_bone": "leading_foot", "blend_length": 0.20, "max_weight": 0.38},
+    "rear_shin": {"start_bone": "rear_thigh", "end_bone": "rear_foot", "blend_length": 0.20, "max_weight": 0.38}
+  },
   "source_roles": [
     {
       "name": "head",
@@ -283,6 +293,46 @@
     }
   ],
   "prompt": "Use case stylized-concept. Create a production-ready TRANSPARENT layered character asset sheet for a Spine 2D cutout skeletal rig. References are the user APPROVED action storyboards: Charge B, Drink B and Jump Cleave A. Match the exact same Jie Xusheng man, face, red headscarf gold crest, green clothing including GREEN trousers, black chainmail and gold armour and green cape. Preserve reference proportions and detailed painted game-art style. Anatomy and clean joint articulation are crucial.\nCanvas a large landscape grid of EXACTLY 5 columns by 4 rows, 20 equal cells, each with ONE isolated separate body part. TRUE transparent background outside parts, no colored backdrop, no checkerboard painted in, no text, no numbers, no dividers, no guides. Every piece completely inside its cell with transparent margins and NO overlap into adjacent cells. Consistent drawing scale per family: upper arms equally sized, forearms equally sized, thighs equally sized, shins equally sized, boots equally sized. Rigging-friendly straight relaxed segments, proximal joint at upper center, distal joint at lower center, joint ends visibly rounded and fully painted under armour overlaps. Single parts only, never an assembled figure. Torso, pelvis and limbs MUST NOT duplicate each other.\nRead cell order left to right top to bottom:\nROW1: 1 detached full head with stern face black beard gold crest, facing SCREEN LEFT 3/4, short tied red headband but NO long tails; 2 complete torso from neck to waist, black chainmail gold breastplate green undergarment, NO head, arms, hip plates or legs; 3 pelvis and waist armour only, lion belt and red cords green groin cloth and hip plates, NO upper torso and NO complete thighs; 4 single full green cape with gold trim, draping diagonally toward lower screen right, NO body; 5 two long red headscarf fabric tails connected at one attachment knot at upper center, blowing screen right, NO head.\nROW2: 6 weapon upper arm, green sleeve and gold arm guard, shoulder at upper center and elbow at lower center, NO forearm or hand, omit big shoulder pauldron already on torso; 7 weapon forearm with black and gold bracer from elbow upper center to wrist lower center, NO hand; 8 one closed weapon hand natural fingers wrapping an EMPTY imaginary sword grip, wrist at upper center, NO sword or forearm; 9 free upper arm green sleeve gold guard shoulder to elbow straight downward, NO forearm or hand, omit shoulder pauldron; 10 free forearm black gold bracer elbow to wrist straight downward NO hand.\nROW3: 11 one open free hand with anatomically correct FIVE fingers, wrist upper center, NO arm; 12 one closed free hand fingers curled to grasp a cup or support sword grip, wrist upper center, NO arm or prop; 13 one foreground thigh GREEN cloth and limited gold knee-cap fringe from hip top to knee bottom, NO shin or boot and NO pelvis; 14 one rear thigh same GREEN cloth same length from hip top to knee bottom, NO shin boot or pelvis; 15 one foreground shin lower leg black chainmail and gold shin guard, knee top to ankle bottom, NO boot or thigh.\nROW4: 16 one rear shin same length matching lower leg guard, knee top ankle bottom, NO boot; 17 one foreground gold and black boot with toe pointing SCREEN LEFT, ankle pivot near upper center, NO shin or extra leg; 18 one rear matching gold and black boot same size toe points SCREEN LEFT, NO shin or extra leg; 19 the large bronze wine goblet from Drink B alone, cup upright empty side view facing left, NO hands; 20 Guding blade alone, long black/gold engraved SINGLE-edged dao with ring pommel and wrapped black grip, guard and complete silver cutting edge, oriented VERTICALLY DOWNWARD, grip near TOP and blade tip near BOTTOM, NO hand. Sword retains identical reference design.\nAvoid any extra limbs, six fingers, mixed front-facing and back-facing pieces, body parts still joined together, big shoulder pauldrons on arms, duplicate torsos, brown trousers. All skin hand and face art consistent with same man. All pieces have sufficient hidden joint overlap so elbows knees and shoulders can flex without gaps. Transparent margins of at least 10 percent per cell.",
+  "leg_joint_fill": {
+    "updated": "2026-11-09",
+    "description": "Textured underlays at hip, knee, and ankle overlaps. They follow the connected limb bone and stay behind the painted leg parts.",
+    "patches": {
+      "joint_trouser": [700, 595, 32, 32],
+      "joint_chain": [1390, 610, 32, 32]
+    },
+    "parts": [
+      {"name": "leading_hip_fill", "bone": "leading_thigh", "texture": "joint_trouser", "radius": 16, "start": -0.10, "end": 0.18},
+      {"name": "rear_hip_fill", "bone": "rear_thigh", "texture": "joint_trouser", "radius": 16, "start": -0.10, "end": 0.18},
+      {"name": "leading_knee_fill", "bone": "leading_thigh", "texture": "joint_trouser", "radius": 14, "start": 0.84, "end": 1.12},
+      {"name": "rear_knee_fill", "bone": "rear_thigh", "texture": "joint_trouser", "radius": 14, "start": 0.84, "end": 1.12},
+      {"name": "leading_shin_knee_fill", "bone": "leading_shin", "texture": "joint_chain", "radius": 12, "start": -0.12, "end": 0.16},
+      {"name": "rear_shin_knee_fill", "bone": "rear_shin", "texture": "joint_chain", "radius": 12, "start": -0.12, "end": 0.16},
+      {"name": "leading_ankle_fill", "bone": "leading_shin", "texture": "joint_chain", "radius": 10, "start": 0.84, "end": 1.12},
+      {"name": "rear_ankle_fill", "bone": "rear_shin", "texture": "joint_chain", "radius": 10, "start": 0.84, "end": 1.12}
+    ]
+  },
+  "arm_joint_fill": {
+    "updated": "2026-10-29",
+    "description": "Continuous hidden sleeves and wrist skin below the existing painted armour. Native Spine meshes; no landmark or animation changes.",
+    "patches": {
+      "joint_cloth": [175, 290, 16, 16],
+      "joint_skin": [752, 392, 16, 16]
+    },
+    "parts": [
+      {"name": "weapon_shoulder_fill", "bone": "weapon_shoulder_bridge", "texture": "joint_cloth", "radius": 20, "start": -0.04, "end": 1.04},
+      {"name": "free_shoulder_fill", "bone": "free_shoulder_bridge", "texture": "joint_cloth", "radius": 20, "start": -0.04, "end": 1.04},
+      {"name": "weapon_upper_fill", "bone": "weapon_upper_arm", "texture": "joint_cloth", "radius": 16, "start": -0.04, "end": 1.05},
+      {"name": "free_upper_fill", "bone": "free_upper_arm", "texture": "joint_cloth", "radius": 16, "start": -0.04, "end": 1.05},
+      {"name": "weapon_elbow_fill", "bone": "weapon_forearm", "texture": "joint_cloth", "radius": 16, "start": 0, "end": 0},
+      {"name": "free_elbow_fill", "bone": "free_forearm", "texture": "joint_cloth", "radius": 16, "start": 0, "end": 0},
+      {"name": "weapon_forearm_fill", "bone": "weapon_forearm", "texture": "joint_cloth", "radius": 11, "start": -0.04, "end": 1.04},
+      {"name": "free_forearm_fill", "bone": "free_forearm", "texture": "joint_cloth", "radius": 11, "start": -0.04, "end": 1.04},
+      {"name": "weapon_wrist_bridge_fill", "bone": "weapon_wrist_bridge", "texture": "joint_skin", "radius": 8.5, "start": -0.05, "end": 1.05},
+      {"name": "weapon_wrist_fill", "bone": "weapon_hand", "texture": "joint_skin", "radius": 9, "start": 0, "end": 0},
+      {"name": "weapon_palm_fill", "bone": "weapon_palm", "texture": "joint_skin", "radius": 9, "start": 0, "end": 0},
+      {"name": "free_wrist_fill", "bone": "free_hand", "texture": "joint_skin", "radius": 9, "start": 0, "end": 0}
+    ]
+  },
   "generator": "built-in image_gen",
   "date": "2026-10-12"
 }

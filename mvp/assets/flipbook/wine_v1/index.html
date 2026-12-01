@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>逐帧原画 · 喝酒 B</title>
+<style>body{background:#18212c;color:#eee;font:16px/1.65 system-ui;max-width:1280px;margin:24px auto;padding:0 20px}h1{font-size:26px}p{color:#c9d2db}video{display:block;width:100%;background:#111a23}.sheets{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.sheets img{width:100%;display:block}.sheets figure{margin:0}small{color:#b5c0ce}a{color:#ebd091}@media(max-width:800px){.sheets{grid-template-columns:1fr}}</style>
+<h1>逐帧原画研究：喝酒 B · 12 帧</h1>
+<p>每帧是一张完整人物画面，通过 Spine 插槽切换整张图，不使用关节变形。第 1–4 帧已改成只做取杯和举杯，不出现“酒”牌；第 5–12 帧沿用此前认可的喝酒 B 续段。</p>
+<video controls loop preload="metadata" src="preview.mp4"></video>
+<p>这仍是逐帧关键姿势样片。角色细节和道具位置需要继续逐格复核，中间帧数量也未足以判断最终流畅度。</p>
+<p><a href="README.md">制作说明</a> · <a href="prompts.json">生成提示词</a> · <a href="../full_set/index.html">全部九段动画</a> · <a href="../../spine/xusheng/previews/drink_b.mp4">此前的骨骼版视频</a></p>
+<div class="sheets"><figure><a href="sheet_a.png"><img src="sheet_a.png" alt="01–04 取杯与举杯"></a><figcaption>01–04：取杯、举杯（无酒牌）</figcaption></figure><figure><a href="sheet_b.png"><img src="sheet_b.png" alt="05–08 贴杯与喝酒"></a><figcaption>05–08：贴杯、饮酒</figcaption></figure><figure><a href="sheet_c.png"><img src="sheet_c.png" alt="09–12 收势"></a><figcaption>09–12：离杯、收势</figcaption></figure></div>
+<p><small>图片由内置 imagegen 生成。Godot 可运行主场景 FlipbookStudy.tscn 检查全部动作。</small></p>
+</html>

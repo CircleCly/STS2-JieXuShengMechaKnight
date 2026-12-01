@@ -52,8 +52,8 @@
         344,
         243
       ],
-      "vertices": 532,
-      "triangles": 943
+      "vertices": 533,
+      "triangles": 945
     },
     {
       "part": "scarf",
@@ -73,23 +73,23 @@
       "rect": [
         75,
         267,
-        173,
-        231
+        174,
+        228
       ],
-      "vertices": 253,
-      "triangles": 438
+      "vertices": 235,
+      "triangles": 405
     },
     {
       "part": "weapon_forearm",
       "bone": "weapon_forearm",
       "rect": [
-        390,
-        271,
-        184,
-        223
+        385,
+        267,
+        182,
+        224
       ],
-      "vertices": 236,
-      "triangles": 410
+      "vertices": 215,
+      "triangles": 374
     },
     {
       "part": "weapon_hand",
@@ -107,25 +107,25 @@
       "part": "free_upper_arm",
       "bone": "free_upper_arm",
       "rect": [
-        959,
-        268,
-        190,
-        221
+        958,
+        267,
+        195,
+        223
       ],
-      "vertices": 239,
-      "triangles": 411
+      "vertices": 245,
+      "triangles": 426
     },
     {
       "part": "free_forearm",
       "bone": "free_forearm",
       "rect": [
-        1304,
-        270,
-        140,
-        212
+        1301,
+        266,
+        147,
+        214
       ],
-      "vertices": 204,
-      "triangles": 356
+      "vertices": 199,
+      "triangles": 344
     },
     {
       "part": "free_hand_open",
@@ -155,49 +155,49 @@
       "part": "leading_thigh",
       "bone": "leading_thigh",
       "rect": [
-        646,
+        640,
         502,
-        208,
-        233
+        213,
+        232
       ],
-      "vertices": 310,
-      "triangles": 552
+      "vertices": 294,
+      "triangles": 524
     },
     {
       "part": "rear_thigh",
       "bone": "rear_thigh",
       "rect": [
-        997,
+        993,
         507,
-        205,
-        242
+        209,
+        236
       ],
-      "vertices": 340,
-      "triangles": 604
+      "vertices": 321,
+      "triangles": 571
     },
     {
       "part": "leading_shin",
       "bone": "leading_shin",
       "rect": [
-        1329,
-        499,
-        127,
-        244
+        1330,
+        502,
+        120,
+        237
       ],
-      "vertices": 256,
-      "triangles": 447
+      "vertices": 230,
+      "triangles": 403
     },
     {
       "part": "rear_shin",
       "bone": "rear_shin",
       "rect": [
-        83,
+        89,
         748,
-        133,
-        255
+        123,
+        253
       ],
-      "vertices": 279,
-      "triangles": 495
+      "vertices": 259,
+      "triangles": 452
     },
     {
       "part": "leading_foot",
@@ -240,15 +240,215 @@
       "bone": "weapon",
       "rect": [
         1373,
-        749,
+        750,
         58,
-        265
+        264
       ],
-      "vertices": 151,
+      "vertices": 150,
       "triangles": 242
     }
   ],
-  "parts_sheet_sha256": "feea45256b3260ba8d6ccdce9985cb18c63e7a3c31ac4c0ddf2c20f02b373406",
-  "bones": 22,
-  "slots": 21
+  "parts_sheet_sha256": "d000bf5a3f930e05c2d74be24cb9d6d012edb3e34747306c79461fb85608c13d",
+  "bones": 25,
+  "slots": 41,
+  "leg_joint_fill": {
+    "updated": "2026-11-09",
+    "description": "Textured underlays at hip, knee, and ankle overlaps. They follow the connected limb bone and stay behind the painted leg parts.",
+    "patches": {
+      "joint_trouser": [
+        700,
+        595,
+        32,
+        32
+      ],
+      "joint_chain": [
+        1390,
+        610,
+        32,
+        32
+      ]
+    },
+    "parts": [
+      {
+        "name": "leading_hip_fill",
+        "bone": "leading_thigh",
+        "texture": "joint_trouser",
+        "radius": 16,
+        "start": -0.1,
+        "end": 0.18
+      },
+      {
+        "name": "rear_hip_fill",
+        "bone": "rear_thigh",
+        "texture": "joint_trouser",
+        "radius": 16,
+        "start": -0.1,
+        "end": 0.18
+      },
+      {
+        "name": "leading_knee_fill",
+        "bone": "leading_thigh",
+        "texture": "joint_trouser",
+        "radius": 14,
+        "start": 0.84,
+        "end": 1.12
+      },
+      {
+        "name": "rear_knee_fill",
+        "bone": "rear_thigh",
+        "texture": "joint_trouser",
+        "radius": 14,
+        "start": 0.84,
+        "end": 1.12
+      },
+      {
+        "name": "leading_shin_knee_fill",
+        "bone": "leading_shin",
+        "texture": "joint_chain",
+        "radius": 12,
+        "start": -0.12,
+        "end": 0.16
+      },
+      {
+        "name": "rear_shin_knee_fill",
+        "bone": "rear_shin",
+        "texture": "joint_chain",
+        "radius": 12,
+        "start": -0.12,
+        "end": 0.16
+      },
+      {
+        "name": "leading_ankle_fill",
+        "bone": "leading_shin",
+        "texture": "joint_chain",
+        "radius": 10,
+        "start": 0.84,
+        "end": 1.12
+      },
+      {
+        "name": "rear_ankle_fill",
+        "bone": "rear_shin",
+        "texture": "joint_chain",
+        "radius": 10,
+        "start": 0.84,
+        "end": 1.12
+      }
+    ]
+  },
+  "arm_joint_fill": {
+    "updated": "2026-10-29",
+    "description": "Continuous hidden sleeves and wrist skin below the existing painted armour. Native Spine meshes; no landmark or animation changes.",
+    "patches": {
+      "joint_cloth": [
+        175,
+        290,
+        16,
+        16
+      ],
+      "joint_skin": [
+        752,
+        392,
+        16,
+        16
+      ]
+    },
+    "parts": [
+      {
+        "name": "weapon_shoulder_fill",
+        "bone": "weapon_shoulder_bridge",
+        "texture": "joint_cloth",
+        "radius": 20,
+        "start": -0.04,
+        "end": 1.04
+      },
+      {
+        "name": "free_shoulder_fill",
+        "bone": "free_shoulder_bridge",
+        "texture": "joint_cloth",
+        "radius": 20,
+        "start": -0.04,
+        "end": 1.04
+      },
+      {
+        "name": "weapon_upper_fill",
+        "bone": "weapon_upper_arm",
+        "texture": "joint_cloth",
+        "radius": 16,
+        "start": -0.04,
+        "end": 1.05
+      },
+      {
+        "name": "free_upper_fill",
+        "bone": "free_upper_arm",
+        "texture": "joint_cloth",
+        "radius": 16,
+        "start": -0.04,
+        "end": 1.05
+      },
+      {
+        "name": "weapon_elbow_fill",
+        "bone": "weapon_forearm",
+        "texture": "joint_cloth",
+        "radius": 16,
+        "start": 0,
+        "end": 0
+      },
+      {
+        "name": "free_elbow_fill",
+        "bone": "free_forearm",
+        "texture": "joint_cloth",
+        "radius": 16,
+        "start": 0,
+        "end": 0
+      },
+      {
+        "name": "weapon_forearm_fill",
+        "bone": "weapon_forearm",
+        "texture": "joint_cloth",
+        "radius": 11,
+        "start": -0.04,
+        "end": 1.04
+      },
+      {
+        "name": "free_forearm_fill",
+        "bone": "free_forearm",
+        "texture": "joint_cloth",
+        "radius": 11,
+        "start": -0.04,
+        "end": 1.04
+      },
+      {
+        "name": "weapon_wrist_bridge_fill",
+        "bone": "weapon_wrist_bridge",
+        "texture": "joint_skin",
+        "radius": 8.5,
+        "start": -0.05,
+        "end": 1.05
+      },
+      {
+        "name": "weapon_wrist_fill",
+        "bone": "weapon_hand",
+        "texture": "joint_skin",
+        "radius": 9,
+        "start": 0,
+        "end": 0
+      },
+      {
+        "name": "weapon_palm_fill",
+        "bone": "weapon_palm",
+        "texture": "joint_skin",
+        "radius": 9,
+        "start": 0,
+        "end": 0
+      },
+      {
+        "name": "free_wrist_fill",
+        "bone": "free_hand",
+        "texture": "joint_skin",
+        "radius": 9,
+        "start": 0,
+        "end": 0
+      }
+    ]
+  }
 }

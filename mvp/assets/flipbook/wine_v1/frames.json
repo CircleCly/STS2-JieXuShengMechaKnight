@@ -1,0 +1,285 @@
+{
+  "frames": [
+    {
+      "sheet": "sheet_a.png",
+      "sheet_size": [
+        1224,
+        1285
+      ],
+      "rect": [
+        25,
+        16,
+        599,
+        600
+      ],
+      "anchor": [
+        299.5,
+        615
+      ],
+      "foot_span": 365.0,
+      "id": 1,
+      "time": 0.0,
+      "duration": 0.18,
+      "uniform_correction": 1.0657534246575342
+    },
+    {
+      "sheet": "sheet_a.png",
+      "sheet_size": [
+        1224,
+        1285
+      ],
+      "rect": [
+        676,
+        16,
+        519,
+        599
+      ],
+      "anchor": [
+        860.5,
+        614
+      ],
+      "foot_span": 369.0,
+      "id": 2,
+      "time": 0.18,
+      "duration": 0.09,
+      "uniform_correction": 1.0542005420054201
+    },
+    {
+      "sheet": "sheet_a.png",
+      "sheet_size": [
+        1224,
+        1285
+      ],
+      "rect": [
+        102,
+        632,
+        522,
+        610
+      ],
+      "anchor": [
+        291.5,
+        1241
+      ],
+      "foot_span": 379.0,
+      "id": 3,
+      "time": 0.27,
+      "duration": 0.09,
+      "uniform_correction": 1.0263852242744063
+    },
+    {
+      "sheet": "sheet_a.png",
+      "sheet_size": [
+        1224,
+        1285
+      ],
+      "rect": [
+        669,
+        632,
+        533,
+        610
+      ],
+      "anchor": [
+        857.5,
+        1241
+      ],
+      "foot_span": 377.0,
+      "id": 4,
+      "time": 0.36,
+      "duration": 0.09,
+      "uniform_correction": 1.0318302387267904
+    },
+    {
+      "sheet": "sheet_b.png",
+      "sheet_size": [
+        1024,
+        1536
+      ],
+      "rect": [
+        15,
+        35,
+        504,
+        663
+      ],
+      "anchor": [
+        209.5,
+        697
+      ],
+      "foot_span": 389.0,
+      "id": 5,
+      "time": 0.45,
+      "duration": 0.09,
+      "uniform_correction": 1.0
+    },
+    {
+      "sheet": "sheet_b.png",
+      "sheet_size": [
+        1024,
+        1536
+      ],
+      "rect": [
+        528,
+        36,
+        496,
+        662
+      ],
+      "anchor": [
+        722.5,
+        697
+      ],
+      "foot_span": 389.0,
+      "id": 6,
+      "time": 0.54,
+      "duration": 0.1,
+      "uniform_correction": 1.0
+    },
+    {
+      "sheet": "sheet_b.png",
+      "sheet_size": [
+        1024,
+        1536
+      ],
+      "rect": [
+        16,
+        796,
+        503,
+        670
+      ],
+      "anchor": [
+        210.5,
+        1465
+      ],
+      "foot_span": 389.0,
+      "id": 7,
+      "time": 0.64,
+      "duration": 0.12,
+      "uniform_correction": 1.0
+    },
+    {
+      "sheet": "sheet_b.png",
+      "sheet_size": [
+        1024,
+        1536
+      ],
+      "rect": [
+        528,
+        800,
+        496,
+        666
+      ],
+      "anchor": [
+        722.5,
+        1465
+      ],
+      "foot_span": 389.0,
+      "id": 8,
+      "time": 0.76,
+      "duration": 0.24,
+      "uniform_correction": 1.0
+    },
+    {
+      "sheet": "sheet_c.png",
+      "sheet_size": [
+        1024,
+        1536
+      ],
+      "rect": [
+        42,
+        42,
+        503,
+        674
+      ],
+      "anchor": [
+        239.5,
+        715
+      ],
+      "foot_span": 395.0,
+      "id": 9,
+      "time": 1.0,
+      "duration": 0.12,
+      "uniform_correction": 0.9848101265822785
+    },
+    {
+      "sheet": "sheet_c.png",
+      "sheet_size": [
+        1024,
+        1536
+      ],
+      "rect": [
+        531,
+        43,
+        493,
+        672
+      ],
+      "anchor": [
+        727.5,
+        714
+      ],
+      "foot_span": 393.0,
+      "id": 10,
+      "time": 1.12,
+      "duration": 0.1,
+      "uniform_correction": 0.989821882951654
+    },
+    {
+      "sheet": "sheet_c.png",
+      "sheet_size": [
+        1024,
+        1536
+      ],
+      "rect": [
+        42,
+        782,
+        505,
+        686
+      ],
+      "anchor": [
+        240.5,
+        1467
+      ],
+      "foot_span": 397.0,
+      "id": 11,
+      "time": 1.22,
+      "duration": 0.12,
+      "uniform_correction": 0.9798488664987406
+    },
+    {
+      "sheet": "sheet_c.png",
+      "sheet_size": [
+        1024,
+        1536
+      ],
+      "rect": [
+        530,
+        782,
+        494,
+        686
+      ],
+      "anchor": [
+        728.0,
+        1467
+      ],
+      "foot_span": 396.0,
+      "id": 12,
+      "time": 1.34,
+      "duration": 0.2,
+      "uniform_correction": 0.9823232323232324
+    }
+  ],
+  "duration": 1.54,
+  "viewing_scale": 0.6471030850263356,
+  "bones": 1,
+  "body_slots": 1,
+  "bone_animation_tracks": 0,
+  "mesh_deform_tracks": 0,
+  "source_sha256": {
+    "sheet_a.png": "c67ae8db904635a8c9e5d9181753091f984a0768a95b54b5b916799e85dca16c",
+    "sheet_b.png": "a5f72e1656eeb392e075d861119c5efd95804db82db345292447bc3970cc1ec4",
+    "sheet_c.png": "621381aff7f2d1d395185fa1f17aa51fa8659dde9bc75ac32f77774d862bdde4"
+  },
+  "uncompressed_rgba_bytes": 18874272,
+  "limitations": [
+    "12 generated drawings are a feasibility sample, not production-smooth animation.",
+    "Wine card presence, blade ornament and cape details vary between frames.",
+    "Foot anchoring and uniform scale cannot correct semantic or costume drift."
+  ]
+}

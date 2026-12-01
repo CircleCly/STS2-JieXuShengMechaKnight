@@ -48,13 +48,18 @@ function Copy-ResPath([string]$RepoPath, [string]$ResPath, [string]$DestPath) {
 }
 
 $importDir = Join-Path $mvp 'animations\monsters\mecha_knight'
+$modSource = Join-Path $mod 'source\animations\monsters\mecha_knight'
+$sourceReport = Get-Content -LiteralPath (Join-Path $modSource 'mod_skeleton_report.json') -Raw | ConvertFrom-Json
+$sourcePngs = @($sourceReport.pages)
 if ($Import) {
     # Refresh import sources from canonical inputs, then run the editor
     # import (spine editor DLL required; the repo only tracks the game DLL).
-    $modSource = Join-Path $mod 'source\animations\monsters\mecha_knight'
     New-Item -ItemType Directory -Path $importDir -Force | Out-Null
-    foreach ($f in @('mecha_knight.spine-json', 'mecha_knight.atlas', 'parts_sheet.png', 'drink_b.png', 'chain.png')) {
+    foreach ($f in @('mecha_knight.spine-json', 'mecha_knight.atlas')) {
         Copy-Item -LiteralPath (Join-Path $modSource $f) -Destination (Join-Path $importDir $f) -Force
+    }
+    foreach ($png in $sourcePngs) {
+        Copy-Item -LiteralPath (Join-Path $modSource $png) -Destination (Join-Path $importDir $png) -Force
     }
     $voiceDir = Join-Path $importDir 'voice'
     New-Item -ItemType Directory -Path $voiceDir -Force | Out-Null
@@ -83,14 +88,14 @@ Copy-Item -LiteralPath (Join-Path $mod 'override\animations\monsters\mecha_knigh
     -Destination $stageMonster -Force
 # The Spine runtime resolves atlas page textures relative to the atlas
 # source path, so the source PNGs must ship at their import-time res:// paths.
-foreach ($png in @('parts_sheet.png', 'drink_b.png', 'chain.png')) {
+foreach ($pngInfo in $sourcePngs) {
+    $png = $pngInfo
     $pngRemap = Get-RemapPath (Join-Path $importDir "$png.import")
     $ctexDest = Join-Path (Join-Path $stage '.godot\imported') ([IO.Path]::GetFileName($pngRemap))
     Copy-ResPath $mvp $pngRemap $ctexDest
     Copy-Item -LiteralPath (Join-Path $importDir $png) `
         -Destination (Join-Path $stageMonster $png) -Force
-    # The .import stub is what lets the engine remap the source PNG path
-    # to the imported .ctex inside the packed mod (same as the base game pack).
+    # The .import stub maps the source PNG to its imported .ctex in the pack.
     Copy-Item -LiteralPath (Join-Path $importDir "$png.import") `
         -Destination (Join-Path $stageMonster "$png.import") -Force
 }
@@ -129,7 +134,7 @@ foreach ($mp3 in @('dash_attack.mp3', 'heavy_attack.mp3', 'die.mp3', 'chain_male
 Copy-Item -LiteralPath (Join-Path $mod 'JieXushengMechaKnight.json') -Destination $release -Force
 
 Write-Host "[Build mod DLL]"
-$dllArgs = @('build', (Join-Path $RepoRoot 'JieXushengMechaKnight.Mod\JieXushengMechaKnight.Mod.csproj'), '-c', 'Release', '--nologo', '-v', 'q') | ForEach-Object {
+$dllArgs = @('build', (Join-Path $RepoRoot 'JieXushengMechaKnight.Mod\JieXushengMechaKnight.Mod.csproj'), '-c', 'Release', '--disable-build-servers', '--nologo', '-v', 'q') | ForEach-Object {
     if ($_ -match '[\s]') { "`"$_`"" } else { $_ }
 }
 $buildDll = Start-Process -FilePath 'dotnet' -ArgumentList ($dllArgs -join ' ') `

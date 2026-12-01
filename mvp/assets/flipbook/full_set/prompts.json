@@ -1,0 +1,62 @@
+{
+  "generator": "built-in image_gen",
+  "reference_images": [
+    "mvp/assets/concepts/actions_v1/charge_b.png",
+    "mvp/assets/concepts/actions_v1/drink_b.png",
+    "mvp/assets/concepts/actions_v1/jump_cleave_a.png",
+    "mvp/assets/concepts/jie_xusheng_anatomy_pose_v1.png"
+  ],
+  "character_lock": "界徐盛；红头巾与金饰、黑须脸、绿色上衣和长裤、黑金甲、绿披风、古锭刀；三分之四侧身朝画面左；完整全身原画；透明背景。",
+  "clips": {
+    "charge": {
+      "selected_concept": "Charge B",
+      "source": "../charge/sheet_a.png and ../charge/frame_04.png",
+      "prompt": "Create a portrait 2:3 full-body painted flipbook sheet, exactly 2 columns by 2 rows. Strictly use the selected Charge B storyboard for pose direction and the anatomy image for proportions. Four consecutive moments: deep crouched preparation; rear-foot push-off; low forward sprint with blade leading and cape trailing right; controlled brake in a grounded wide stance. All figures stay inside their own cell with generous transparent margins; no object or limb crosses cell boundaries. Preserve Jie Xusheng's face, red headscarf, green clothing and trousers, gold-black armor, green cape and Guding dao. Screen-left facing three-quarter profile. Exactly two arms and legs; no flames or rings. For the recovery key pose, a separate one-figure transparent image replaces the fourth grid cell to avoid neighboring-frame spill."
+    },
+    "attack_flame": {
+      "selected_concept": "铁索连环卡牌攻击改编",
+      "source": "../chain/sheet_a.png",
+      "prompt": "Create four sequential full-body painted drawings in a 2x2 transparent sheet. Jie Xusheng faces screen-left and keeps the same face, red headscarf, green trousers, black-gold armor, green cape and Guding dao. Moments: ready stance; horizontal leftward sword slash; finishing slash with a few silver chain links uncoiling close to the blade; recover to guard as links curl away. No fire, smoke, rings, card or text. Keep every complete figure inside its own cell with connected anatomy and consistent costume."
+    },
+    "wind_up": {
+      "selected_concept": "Drink B",
+      "source": "../wine_v1/sheet_a.png plus ../wine_v1/sheet_b.png and sheet_c.png",
+      "prompt": "Create a 2x2 sequence of four complete transparent full-character paintings matching Drink B and the approved anatomy model. Same Jie Xusheng identity, 3/4 profile facing left, green tunic and trousers, armor, cape and Guding dao. Keep feet planted and sword low. The screen-left hand reaches for a bronze goblet at belt, grips it, raises it to lower chest, then upper chest. No card, no 酒 card, no paper, and no prop in the empty hand. One cup only."
+    },
+    "attack_cleave": {
+      "selected_concept": "Jump Cleave A",
+      "source": "../cleave/sheet_a.png",
+      "prompt": "Four sequential full-body painted flipbook drawings for the selected two-handed vertical jumping Guding dao strike. Keep Jie Xusheng's identity, costume, screen-left three-quarter view and transparent background. Moments: deep squat with blade low; jump with blade overhead; descend into forceful vertical chop; land in a wide braced stance. Both hands visibly hold the same sword through the jump. No rings, flames, smoke, text or background effects."
+    },
+    "idle_loop": {
+      "selected_concept": "full-character idle",
+      "source": "../idle/sheet_a.png",
+      "prompt": "Four very close full-body painted moments of Jie Xusheng in a calm battle-ready idle. Match the approved face and costume: red headscarf, gold crest, green sleeves and trousers, black-gold armor, green cape, Guding dao. Face left, sword held low, empty hand near belt, boots planted. Subtle breathing and cape/scarf sway only. Same scale, pose and camera, seamless loop, 2x2 transparent sheet, no cards or text."
+    },
+    "hurt": {
+      "selected_concept": "brief hurt reaction",
+      "source": "../hurt/sheet_a.png",
+      "prompt": "Four complete full-body painted frames of a compact hurt reaction: ready pose; quick jolt from a hit; one short recoiling step with sword retained; regain ready stance. Same Jie Xusheng identity, left-facing profile, green trousers, red headscarf, gold-black armor and Guding dao. Natural connected anatomy, transparent 2x2 sheet, no blood, visible wound, background or text."
+    },
+    "hurt_wound": {
+      "selected_concept": "strong wounded stagger",
+      "source": "../hurt_wound/sheet_a.png",
+      "prompt": "Four sequential complete full-body painted frames based on the normal hurt sequence: ready pose; stronger blow bends torso; drops to one knee while holding the sword; pushes back to a hunched guarded stance. Same face, red headscarf, green clothing and trousers, black-gold armor and cape. Screen-left view, transparent 2x2 sheet, no gore or blood."
+    },
+    "die": {
+      "selected_concept": "defeat / fall",
+      "source": "../die/sheet_a.png",
+      "prompt": "Four sequential complete full-body painted frames: fatal stagger; falls to both knees and sword slips; tips forward and braces with a hand; lies defeated on one side with sword nearby. Keep recognizable Jie Xusheng identity and costume, screen-left view, full cape and body visible, transparent 2x2 sheet, no gore or text."
+    },
+    "idle_loop_wound": {
+      "selected_concept": "wounded idle loop",
+      "source": "../idle_wound/sheet_a.png",
+      "prompt": "Four subtle full-body painted wounded-idle frames: hunched stance, breathing, slight weight shifts with boots planted, lowered sword, free hand guarding ribs, gentle cape/scarf movement. Same Jie Xusheng identity and costume; transparent 2x2 sheet, screen-left view, no blood or visible wound. Loop naturally."
+    }
+  },
+  "notes": [
+    "All frames are complete paintings; the Spine attachment mesh is static and only selects frames.",
+    "Drink frames 1-4 contain no wine card. Frames 5-12 reuse the approved Drink B continuation.",
+    "New actions other than the three selected concept routes are first-pass poses for review, not final animation art."
+  ]
+}

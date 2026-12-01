@@ -1,4 +1,4 @@
-parts_sheet.png
+parts_sheet_limb_v2.png
 size: 1536,1024
 format: RGBA8888
 filter: Linear,Linear
@@ -41,15 +41,15 @@ scarf
 weapon_upper_arm
   rotate: false
   xy: 75,267
-  size: 173,231
-  orig: 173,231
+  size: 174,228
+  orig: 174,228
   offset: 0,0
   index: -1
 weapon_forearm
   rotate: false
-  xy: 390,271
-  size: 184,223
-  orig: 184,223
+  xy: 385,267
+  size: 182,224
+  orig: 182,224
   offset: 0,0
   index: -1
 weapon_hand
@@ -61,16 +61,16 @@ weapon_hand
   index: -1
 free_upper_arm
   rotate: false
-  xy: 959,268
-  size: 190,221
-  orig: 190,221
+  xy: 958,267
+  size: 195,223
+  orig: 195,223
   offset: 0,0
   index: -1
 free_forearm
   rotate: false
-  xy: 1304,270
-  size: 140,212
-  orig: 140,212
+  xy: 1301,266
+  size: 147,214
+  orig: 147,214
   offset: 0,0
   index: -1
 free_hand_open
@@ -89,30 +89,30 @@ free_hand_closed
   index: -1
 leading_thigh
   rotate: false
-  xy: 646,502
-  size: 208,233
-  orig: 208,233
+  xy: 640,502
+  size: 213,232
+  orig: 213,232
   offset: 0,0
   index: -1
 rear_thigh
   rotate: false
-  xy: 997,507
-  size: 205,242
-  orig: 205,242
+  xy: 993,507
+  size: 209,236
+  orig: 209,236
   offset: 0,0
   index: -1
 leading_shin
   rotate: false
-  xy: 1329,499
-  size: 127,244
-  orig: 127,244
+  xy: 1330,502
+  size: 120,237
+  orig: 120,237
   offset: 0,0
   index: -1
 rear_shin
   rotate: false
-  xy: 83,748
-  size: 133,255
-  orig: 133,255
+  xy: 89,748
+  size: 123,253
+  orig: 123,253
   offset: 0,0
   index: -1
 leading_foot
@@ -138,9 +138,9 @@ cup
   index: -1
 weapon
   rotate: false
-  xy: 1373,749
-  size: 58,265
-  orig: 58,265
+  xy: 1373,750
+  size: 58,264
+  orig: 58,264
   offset: 0,0
   index: -1
 
@@ -168,5 +168,40 @@ iron_chain
   xy: 0,0
   size: 93,130
   orig: 93,130
+  offset: 0,0
+  index: -1
+
+
+parts_sheet_limb_v2.png
+size: 1536,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+joint_trouser
+  rotate: false
+  xy: 700,595
+  size: 32,32
+  orig: 32,32
+  offset: 0,0
+  index: -1
+joint_chain
+  rotate: false
+  xy: 1390,610
+  size: 32,32
+  orig: 32,32
+  offset: 0,0
+  index: -1
+joint_cloth
+  rotate: false
+  xy: 175,290
+  size: 16,16
+  orig: 16,16
+  offset: 0,0
+  index: -1
+joint_skin
+  rotate: false
+  xy: 752,392
+  size: 16,16
+  orig: 16,16
   offset: 0,0
   index: -1
