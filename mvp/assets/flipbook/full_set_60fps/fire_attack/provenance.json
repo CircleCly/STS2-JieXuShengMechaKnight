@@ -1,0 +1,30 @@
+{
+  "body": {
+    "prompt": "Draw exactly four full-body 2D battle sprites in a strict 2 by 2 grid. Use the supplied Jie Xusheng reference for identity, pose guide, camera and paint style. Keep the red headscarf, beard, black-and-gold armor, green clothes and cape, and one curved Guding saber. Face screen left in three-quarter view. Top left: calm guard with saber low. Top right: wind up with the saber drawn back at the hip. Bottom left: plant both boots and sweep the saber horizontally toward screen left. Bottom right: settle into low guard. Keep body scale and both boot soles aligned across cells. Give the limbs and sword tips space inside each cell. Show only the four characters on a perfectly flat solid cyan #00E6FF background. Exclude chains, magic effects, cards, shadows, writing, and borders.",
+    "original_sha256": "c5c175bf0f865ab65d89f82d166e908ca2dfdafd286c0a20659ebd803eaa1f27",
+    "reference": "Four arranged source frames from the existing 60 FPS idle, charge and attack clips",
+    "model": "Muse Image",
+    "mode": "reference_edit"
+  },
+  "fire": {
+    "prompt": "Paint an isolated game VFX atlas of four separate orange fire sprites on perfectly solid cyan #00E6FF. Use a strict 2 by 2 square grid with large empty margins. Use hand-painted, illustrated shapes with dark red outer tongues, bright orange edges and molten yellow cores. Top left: a narrow curved ignition lick on a sword edge, with the sword absent. Top right: a long low burst of fire cast from right to left, with a pointed source at the right and broad tongues spreading to the left. Bottom left: a shallow crescent ribbon of flames following a horizontal sword sweep, flowing right to left. Bottom right: three loose thin tongues of ember-orange dying fire. Show the complete silhouette of each effect. Exclude people, weapons, smoke clouds, outlines around the tiles, letters, floor, reflections, and shadows.",
+    "original_sha256": "9334aea82b58c777dc7ec971c911936152415518f0f76b16b6a8f145c90e2c58",
+    "model": "Muse Image",
+    "mode": "text_to_image"
+  },
+  "selected_files": [
+    "body.png",
+    "ignition.png",
+    "burst.png",
+    "arc.png",
+    "embers.png",
+    "follow_through.png"
+  ],
+  "follow_through": {
+    "prompt": "Make an image edit of this exact isolated Jie Xusheng sprite to show the instant after a sword slash. Preserve the head, face direction, camera, armor, green clothing, cape, scarf, proportions and wide planted boots from the reference. Both red ribbons and the green cape extend to the right side of the image, behind his back, as in the reference. Keep the left side of his back clear. Change the sword arm: bring the elbow back, put the grip at waist height, and point the same curved bronze-gold saber diagonally down toward screen left. Show the wrist and full blade clearly. Bring the free hand back near his ribs. Keep the same painterly colors, silhouette and crisp line art. Center one complete figure on a completely flat solid cyan #00E6FF background, with margin around his boots and blade. Exclude fire, shadows, writing and borders.",
+    "original_sha256": "a4877537f0de831cab54be18dfb901ac46c81a806880f90db4faf4cc1b61e78e",
+    "reference": "Lower left sword sweep from the generated body sprite sheet",
+    "model": "Muse Image",
+    "mode": "reference_edit"
+  }
+}

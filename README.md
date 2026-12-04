@@ -18,6 +18,8 @@
 
 Godot 默认场景现为 `mvp/FlipbookStudy.tscn`，可用按钮、数字键、时间轴和速度滑块检查九段整帧原画动画；[九段预览页](mvp/assets/flipbook/full_set/index.html)和[整帧动画说明](mvp/assets/flipbook/full_set/README.md)列出了资源与限制。游戏 Mod 的 Spine 源由 `scripts/build_mod_skeleton.py` 从这套全身帧生成，保留游戏动画名、头部气泡锚点、特效挂点和语音事件；原拼接骨骼预览仍可从 `mvp/SpinePreviewer.tscn` 打开，作为对照。[Spine 资产和关节点编辑说明](mvp/assets/spine/xusheng/README.md)与[骨骼版视频](mvp/assets/spine/xusheng/previews/index.html)也继续保留。游戏内效果需重新导入并打包后才会改变。
 
+60 FPS 版另有九段动作和 598 帧。火攻沿古锭刀点燃，再向左推出火浪。克隆仓库后，在浏览器打开预览页，或在 Godot 中运行 `res://Flipbook60.tscn` 逐帧检查。[60 FPS 预览页](mvp/assets/flipbook/full_set_60fps/pack/index.html) · [资源说明](mvp/assets/flipbook/full_set_60fps/README.md)
+
 ## Mod 安装包
 
 `mod/` 目录按本机已验证的 Spine 纯视觉 mod 流程组织：`mod/source/` 为包含 9 个动画、游戏挂点和事件的整帧 Spine 源，由 `scripts/build_mod_skeleton.py` 从 MVP 全身原画生成；`mod/override/` 为同 uid 场景与骨架覆盖，`mod/tools/stage_mod.ps1` 负责导入、打包与安装。

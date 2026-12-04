@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>界徐盛 · 60 FPS 逐帧动画</title>
+<style>
+body{margin:clamp(1rem,4vw,3rem);background:#18212c;color:#eaf0f4;font:16px system-ui,sans-serif}
+main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:1rem}
+section{padding:1rem;background:#242f3d;border:1px solid #354456;border-radius:.6rem}
+h2{font-size:1.15rem;margin:0}
+p{color:#c6d1dc;margin:.4rem 0 .7rem}
+video{display:block;width:100%;background:#18212c;border-radius:.3rem}
+</style>
+<h1>界徐盛 · 60 FPS 逐帧动画</h1>
+<p>九个动作使用同一画布和脚底锚点。可在 Godot 中逐帧检查。</p>
+<main>
+<section><h2>待机</h2><p>72 帧 · 1.20 秒</p><video controls loop muted playsinline preload="metadata" src="previews/idle_loop.mp4"></video></section>
+<section><h2>冲刺 B</h2><p>43 帧 · 0.72 秒</p><video controls loop muted playsinline preload="metadata" src="previews/charge.mp4"></video></section>
+<section><h2>火攻</h2><p>75 帧 · 1.25 秒</p><video controls loop muted playsinline preload="metadata" src="previews/attack_flame.mp4"></video></section>
+<section><h2>喝酒 B</h2><p>92 帧 · 1.53 秒</p><video controls loop muted playsinline preload="metadata" src="previews/wind_up.mp4"></video></section>
+<section><h2>跳劈 A</h2><p>87 帧 · 1.45 秒</p><video controls loop muted playsinline preload="metadata" src="previews/attack_cleave.mp4"></video></section>
+<section><h2>受伤</h2><p>35 帧 · 0.58 秒</p><video controls loop muted playsinline preload="metadata" src="previews/hurt.mp4"></video></section>
+<section><h2>受伤（重创）</h2><p>41 帧 · 0.68 秒</p><video controls loop muted playsinline preload="metadata" src="previews/hurt_wound.mp4"></video></section>
+<section><h2>死亡</h2><p>81 帧 · 1.35 秒</p><video controls loop muted playsinline preload="metadata" src="previews/die.mp4"></video></section>
+<section><h2>重创待机</h2><p>72 帧 · 1.20 秒</p><video controls loop muted playsinline preload="metadata" src="previews/idle_loop_wound.mp4"></video></section>
+</main>
+</html>

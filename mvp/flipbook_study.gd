@@ -1,8 +1,9 @@
 extends Node2D
 
-const BASE := "res://assets/flipbook/full_set/"
 const SPEECH_BUBBLE_TEXTURE: Texture2D = preload("res://assets/ui/speech_bubble3.png")
+@export_dir var asset_directory := "res://assets/flipbook/full_set"
 var report: Dictionary
+var frame_rate := 0
 var sprite: SpineSprite
 var entry: SpineTrackEntry
 var elapsed := 0.0
@@ -19,11 +20,12 @@ var caption: Label
 
 
 func _ready() -> void:
-	report = JSON.parse_string(FileAccess.get_file_as_string(BASE + "frames.json"))
+	report = JSON.parse_string(FileAccess.get_file_as_string(asset_directory.path_join("frames.json")))
+	frame_rate = int(report.get("fps", 0))
 	var atlas := SpineAtlasResource.new()
-	atlas.load_from_atlas_file(ProjectSettings.globalize_path(BASE + "jie_xusheng.atlas"))
+	atlas.load_from_atlas_file(ProjectSettings.globalize_path(asset_directory.path_join("jie_xusheng.atlas")))
 	var file := SpineSkeletonFileResource.new()
-	file.load_from_file(ProjectSettings.globalize_path(BASE + "jie_xusheng.spjson"))
+	file.load_from_file(ProjectSettings.globalize_path(asset_directory.path_join("jie_xusheng.spjson")))
 	var data := SpineSkeletonDataResource.new()
 	data.atlas_res = atlas
 	data.skeleton_file_res = file
@@ -70,6 +72,8 @@ func _build_controls() -> void:
 	layer.add_child(box)
 	var title := Label.new()
 	title.text = "界徐盛 · 整帧原画动作预览"
+	if frame_rate > 0:
+		title.text = "界徐盛 · %d FPS 逐帧预览" % frame_rate
 	title.add_theme_font_size_override("font_size", 28)
 	box.add_child(title)
 	var buttons := HFlowContainer.new()
@@ -86,6 +90,15 @@ func _build_controls() -> void:
 	play.text = "暂停 / 播放"
 	play.pressed.connect(func(): playing = not playing)
 	row.add_child(play)
+	if frame_rate > 0:
+		var previous := Button.new()
+		previous.text = "上一帧"
+		previous.pressed.connect(_step_frame.bind(-1))
+		row.add_child(previous)
+		var next := Button.new()
+		next.text = "下一帧"
+		next.pressed.connect(_step_frame.bind(1))
+		row.add_child(next)
 	var speed_label := Label.new()
 	speed_label.text = "速度"
 	row.add_child(speed_label)
@@ -172,8 +185,19 @@ func _seek(time: float) -> void:
 	for i in range(frames.size()):
 		if elapsed >= float(frames[i].time):
 			frame_index = i
-	caption.text = "%s   第 %02d / %02d 帧   %.2f / %.2f 秒   完整原画切换，无骨骼变形" % [
-			str(report.clips[current_clip].label), frame_index + 1, frames.size(), elapsed, duration]
+	var frame_description := "完整原画切换，无骨骼变形"
+	if frame_rate > 0:
+		frame_description = "%d FPS · 固定脚底锚点" % frame_rate
+	caption.text = "%s   第 %02d / %02d 帧   %.2f / %.2f 秒   %s" % [
+		str(report.clips[current_clip].label), frame_index + 1, frames.size(), elapsed, duration, frame_description]
+
+
+func _step_frame(offset: int) -> void:
+	playing = false
+	var last: int = report.clips[current_clip].frames.size() - 1
+	var index := mini(floori(elapsed * frame_rate + 0.0001), last)
+	var target := clampi(index + offset, 0, last)
+	_seek((target + 0.01) / frame_rate)
 
 
 func _process(delta: float) -> void:
@@ -196,8 +220,13 @@ func _process(delta: float) -> void:
 func _draw() -> void:
 	draw_rect(Rect2(0, 0, 1600, 960), Color("18212c"))
 	draw_line(Vector2(250, 805), Vector2(1350, 805), Color("526372"), 2)
+	if frame_rate > 0:
+		draw_line(Vector2(810, 791), Vector2(810, 819), Color("526372"), 2)
+	var footer := "研究预览：逐张切换完整角色原画；动画帧尚未接入游戏战斗。"
+	if frame_rate > 0:
+		footer = "方向键逐帧。空格暂停。短竖线标出脚底锚点。"
 	draw_string(ThemeDB.fallback_font, Vector2(35, 930),
-		"研究预览：逐张切换完整角色原画；动画帧尚未接入游戏战斗。", HORIZONTAL_ALIGNMENT_LEFT, -1, 19, Color("c5cbd1"))
+		footer, HORIZONTAL_ALIGNMENT_LEFT, -1, 19, Color("c5cbd1"))
 
 
 func _unhandled_key_input(event: InputEvent) -> void:
@@ -205,6 +234,8 @@ func _unhandled_key_input(event: InputEvent) -> void:
 		return
 	if event.keycode == KEY_SPACE:
 		playing = not playing
+	elif frame_rate > 0 and event.keycode in [KEY_LEFT, KEY_RIGHT]:
+		_step_frame(-1 if event.keycode == KEY_LEFT else 1)
 	elif event.keycode >= KEY_1 and event.keycode <= KEY_9:
 		var index := int(event.keycode - KEY_1)
 		if index < clip_names.size():
@@ -218,11 +249,17 @@ func _audit() -> void:
 		_play_clip(clip)
 		var frames: Array = report.clips[clip].frames
 		for frame in frames:
-			_seek(float(frame.time))
+			var seek_time := float(frame.time)
+			if frame_rate > 0:
+				seek_time += 0.25 / frame_rate
+			_seek(seek_time)
 			var attachment = sprite.get_skeleton().find_slot("actor").get_attachment()
 			if attachment == null or attachment.get_attachment_name() != str(frame.attachment):
 				push_error("Frame switch failed for %s at %s" % [clip, frame.attachment])
 				get_tree().quit(1)
 				return
-	print("FLIPBOOK_SET_OK: %d clips, %d complete drawings; zero bone/deform tracks" % [clip_names.size(), int(report.total_drawings)])
+	if frame_rate > 0:
+		print("FLIPBOOK_60FPS_OK: %d clips, %d frames at %d FPS" % [clip_names.size(), int(report.total_frames), frame_rate])
+	else:
+		print("FLIPBOOK_SET_OK: %d clips, %d complete drawings; zero bone/deform tracks" % [clip_names.size(), int(report.total_drawings)])
 	get_tree().quit()
