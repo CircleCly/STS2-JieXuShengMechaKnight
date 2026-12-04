@@ -1,0 +1,137 @@
+{
+  "source": "Existing ImageGen key poses and new Asset Lab fire attack art",
+  "clips": {
+    "idle_loop": {
+      "folder": "idle",
+      "idle": {"lock":118,"breath":2.2},
+      "keys": [
+        {"old":1,"at":0,"origin":[305,579],"scale":0.74,"rect":[3,10,611,583],"alpha_cutoff":145}
+      ]
+    },
+    "charge": {
+      "folder": "charge",
+      "registration": {"17":[25.5,-81.4]},
+      "keys": [
+        {"old":1,"at":0,"origin":[306,439],"scale":0.77,"rect":[42,181,485,443]},
+        {"old":2,"at":9,"origin":[306,466],"scale":0.77,"lift":21},
+        {"old":3,"at":17,"origin":[389,372],"scale":0.77,"lift":12,"rect":[10,925,630,385],"right_edge":[[925,640],[1090,622],[1140,607],[1200,568],[1245,540],[1255,538],[1257,537],[1260,538],[1262,539],[1264,540],[1266,541],[1267,543],[1269,548],[1310,570]]},
+        {"old":4,"at":29,"origin":[550,1055],"scale":0.375}
+      ]
+    },
+    "attack_flame": {
+      "folder": "full_set_60fps/fire_attack",
+      "label": "火攻",
+      "source": "Asset Lab Muse Image with the existing ImageGen guard pose",
+      "registration": {"0":[-53.72,15.64],"18":[14.96,29.24],"27":[16.32,-25.16],"40":[20.4,-17.0]},
+      "keys": [
+        {"image":"../../idle/sheet_a.png","rect":[3,10,611,583],"origin":[306,580],"scale":0.74,"alpha_cutoff":145,"at":0},
+        {"image":"body.png","at":18,"rect":[950,281,420,442],"origin":[232,436],"scale":0.918},
+        {"image":"body.png","at":27,"rect":[58,1071,597,416],"origin":[367,409],"scale":0.918},
+        {"image":"follow_through.png","at":40,"rect":[0,0,1115,815],"origin":[648,808],"scale":0.493168},
+        {"image":"body.png","at":49,"rect":[921,1025,500,475],"origin":[254,469],"scale":0.918},
+        {"image":"../../idle/sheet_a.png","rect":[3,10,611,583],"origin":[306,580],"scale":0.74,"alpha_cutoff":145,"at":64}
+      ],
+      "effects": [
+        {"image":"burst.png","pivot":[0.985,0.47],"behind":true,
+          "keys": [
+            [23,368,222,86,50,0],
+            [26,363,219,242,104,0.87],
+            [30,354,218,329,143,1],
+            [35,332,229,304,124,0.92],
+            [43,278,236,234,92,0.63],
+            [51,208,226,185,73,0.18],
+            [57,171,213,145,61,0]
+          ]
+        },
+        {"image":"arc.png","pivot":[0.92,0.74],
+          "keys": [
+            [17,450,352,98,48,0],
+            [21,426,317,170,79,0.44],
+            [24,393,269,228,116,0.91],
+            [27,369,233,253,101,0.88],
+            [30,348,221,240,88,0.65],
+            [36,289,219,193,70,0.17],
+            [40,230,211,160,60,0]
+          ]
+        },
+        {"image":"ignition.png","pivot":[0.91,0.47],
+          "keys": [
+            [7,396,398,66,25,0],
+            [12,405,393,94,36,0.49],
+            [17,413,391,139,38,0.76],
+            [21,415,355,135,47,0.54],
+            [24,375,284,120,35,0]
+          ]
+        },
+        {"image":"embers.png","pivot":[0.5,0.52],
+          "keys": [
+            [31,263,231,77,59,0],
+            [39,218,224,139,93,0.7],
+            [47,173,200,166,107,0.46],
+            [55,130,169,155,99,0.17],
+            [63,97,154,130,84,0]
+          ]
+        }
+      ]
+    },
+    "wind_up": {
+      "folder": "wine_v1",
+      "keys": [
+        {"old":2,"at":0,"origin":[198,597],"scale":0.716},
+        {"old":3,"at":11,"origin":[210,608],"scale":0.716},
+        {"old":4,"at":19,"origin":[204,608],"scale":0.716},
+        {"old":5,"at":26,"origin":[204,660],"scale":0.648},
+        {"old":6,"at":33,"origin":[195,660],"scale":0.648},
+        {"old":7,"at":39,"origin":[204,668],"scale":0.648},
+        {"old":8,"at":49,"origin":[198,664],"scale":0.648},
+        {"old":9,"at":58,"origin":[202,672],"scale":0.632},
+        {"old":10,"at":66,"origin":[196,670],"scale":0.632},
+        {"old":11,"at":74,"origin":[209,684],"scale":0.632},
+        {"old":12,"at":82,"origin":[197,684],"scale":0.632}
+      ]
+    },
+    "attack_cleave": {
+      "folder": "cleave",
+      "keys": [
+        {"old":1,"at":0,"origin":[403,366],"scale":0.765},
+        {"old":2,"at":16,"origin":[231,490],"scale":0.765,"lift":105},
+        {"old":3,"at":31,"origin":[422,472],"scale":0.765,"lift":72,"rect":[111,479,685,510]},
+        {"old":4,"at":48,"origin":[418,380],"scale":0.765,"rect":[747,608,738,387]}
+      ]
+    },
+    "hurt": {
+      "folder": "hurt",
+      "keys": [
+        {"old":1,"at":0,"origin":[454,435],"scale":0.819},
+        {"old":2,"at":5,"origin":[453,441],"scale":0.819},
+        {"old":3,"at":12,"origin":[450,429],"scale":0.819},
+        {"old":4,"at":22,"origin":[453,435],"scale":0.819}
+      ]
+    },
+    "hurt_wound": {
+      "folder": "hurt_wound",
+      "keys": [
+        {"old":1,"at":0,"origin":[463,482],"scale":0.79,"rect":[8,4,800,490]},
+        {"old":2,"at":6,"origin":[464,465],"scale":0.79,"alpha_cutoff":145},
+        {"old":3,"at":15,"origin":[443,389],"scale":0.79,"rect":[18,582,780,395]},
+        {"old":4,"at":27,"origin":[441,482],"scale":0.79,"rect":[768,505,752,494]}
+      ]
+    },
+    "die": {
+      "folder": "die",
+      "keys": [
+        {"old":1,"at":0,"origin":[469,540],"scale":0.77,"rect":[10,9,827,546]},
+        {"old":2,"at":14,"origin":[290,448],"scale":0.77,"rect":[744,95,782,457],"keep_area":8000},
+        {"old":3,"at":30,"origin":[455,460],"scale":0.77,"rect":[9,595,802,383],"keep_area":5500},
+        {"old":4,"at":49,"origin":[535,472],"scale":0.77,"rect":[770,720,761,268]}
+      ]
+    },
+    "idle_loop_wound": {
+      "folder": "idle_wound",
+      "idle": {"lock":109,"breath":3.15},
+      "keys": [
+        {"old":1,"at":0,"origin":[455,467],"scale":0.79,"rect":[11,20,779,473]}
+      ]
+    }
+  }
+}
