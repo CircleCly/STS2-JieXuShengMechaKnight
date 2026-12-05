@@ -1,19 +1,24 @@
 extends SceneTree
 
 # Usage: godot --headless --path <mvp project> --script res://mod/tools/validate_mod_pck.gd -- <mod pck path>
-# Checks staged file list, skeleton anim/bone/slot/event inventory and scene nodes.
+# Validate the mod resources with no game PCK. Use the dual-pack test for the game scene.
 const EXPECTED_FRAMES := {
-	"attack_cleave": 87, "attack_flame": 75, "charge": 43, "die": 81, "hurt": 35,
+	"attack_cleave": 87, "attack_flame": 75, "charge": 129, "die": 81, "hurt": 35,
 	"hurt_wound": 41, "idle_loop": 72, "idle_loop_wound": 72, "wind_up": 92,
 }
-const EXPECTED_BONES := ["root", "head", "launch_flame_attach", "flame_thrower_attach"]
+const EXPECTED_BONES := ["root", "head", "launch_flame_attach", "flame_thrower_attach",
+	"charge_path", "charge_target"]
 const EXPECTED_SLOTS := ["actor", "engine_flame"]
+const MONSTER := "res://animations/monsters/mecha_knight/"
+const SCENE := "res://scenes/creature_visuals/mecha_knight.tscn"
+const CHARGE_SCRIPT := MONSTER + "xusheng_charge.gd"
 const EXPECTED_FILES := [
-	"res://animations/monsters/mecha_knight/mecha_knight_skel_data.tres",
-	"res://animations/monsters/mecha_knight/xusheng.spatlas",
-	"res://animations/monsters/mecha_knight/xusheng.spjson",
-	"res://animations/monsters/mecha_knight/xusheng_voice.gd",
-	"res://scenes/creature_visuals/mecha_knight.tscn",
+	MONSTER + "mecha_knight_skel_data.tres",
+	MONSTER + "xusheng.spatlas",
+	MONSTER + "xusheng.spjson",
+	MONSTER + "xusheng_voice.gd",
+	CHARGE_SCRIPT,
+	SCENE,
 ]
 const EXPECTED_VOICE_EVENTS := {
 	"charge": "voice_dash", "attack_cleave": "voice_heavy",
@@ -37,12 +42,7 @@ func _initialize() -> void:
 			push_error("Missing in pack: " + path)
 			quit(4)
 			return
-	var skel_data = load(EXPECTED_FILES[1].replace("xusheng.spatlas", "xusheng.spjson"))
-	if skel_data == null:
-		push_error("Cannot load staged skeleton JSON resource (spine extension reports it).")
-		quit(5)
-		return
-	var json_text := FileAccess.get_file_as_string("res://animations/monsters/mecha_knight/xusheng.spjson")
+	var json_text := FileAccess.get_file_as_string(MONSTER + "xusheng.spjson")
 	if json_text.is_empty():
 		push_error("Cannot read staged spjson as text.")
 		quit(6)
@@ -88,6 +88,11 @@ func _initialize() -> void:
 			quit(8)
 			return
 		total_frames += count
+	var charge_path: Array = animations["charge"].get("bones", {}).get("charge_path", {}).get("translate", [])
+	if charge_path.size() != EXPECTED_FRAMES["charge"] + 1:
+		push_error("Charge movement must have one key per frame and a final hold.")
+		quit(8)
+		return
 	var events: Dictionary = skeleton["events"]
 	for clip in EXPECTED_VOICE_EVENTS:
 		var event: String = EXPECTED_VOICE_EVENTS[clip]
@@ -99,19 +104,18 @@ func _initialize() -> void:
 			push_error("Missing timeline event or declaration for %s in %s" % [event, clip])
 			quit(8)
 			return
-	var scene = load("res://scenes/creature_visuals/mecha_knight.tscn")
-	if scene == null or not (scene is PackedScene):
-		push_error("Cannot load staged creature scene.")
-		quit(9)
-		return
-	var instance = (scene as PackedScene).instantiate()
-	for unique in ["%Visuals", "%Bounds", "%CenterPos", "%IntentPos", "%TalkPos", "Voice", "Speech"]:
-		if not instance.has_node(unique):
-			push_error("Scene missing unique node: " + unique)
+	var scene := FileAccess.get_file_as_string(SCENE)
+	for name in ["Visuals", "Bounds", "CenterPos", "IntentPos", "TalkPos", "Voice", "Speech"]:
+		if not scene.contains('[node name="%s"' % name):
+			push_error("Scene missing node: " + name)
 			quit(10)
 			return
-	var visuals := instance.get_node("%Visuals")
-	var data := visuals.get("skeleton_data_res") as SpineSkeletonDataResource
+	var charge_script := load(CHARGE_SCRIPT) as GDScript
+	if charge_script == null or not charge_script.can_instantiate() or not scene.contains(CHARGE_SCRIPT):
+		push_error("Cannot load the charge movement script from the pack.")
+		quit(11)
+		return
+	var data := load(MONSTER + "mecha_knight_skel_data.tres") as SpineSkeletonDataResource
 	if data == null or not data.is_skeleton_data_loaded():
 		push_error("Visuals could not load the Spine skeleton and atlas.")
 		quit(11)

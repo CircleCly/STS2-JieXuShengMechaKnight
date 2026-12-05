@@ -13,19 +13,20 @@
 - [x] 补齐 9 个游戏动画名、挂点骨骼/槽位和事件，打包 mod PCK 并通过双 PCK 运行时验证。
 - [x] 新建整帧原画动画集：9 段、44 张全身绘画，并将游戏 Spine 源切换到逐帧整身绘制。
 - [x] 将 598 帧 Blender 侧视动画接入 Mod 资源构建流程。
+- [x] 将出画回场的冲锋、高跳劈和蓄力怒火接入 Mod v0.3.0，共 684 帧。
 - [ ] 进游戏实机验证站位缩放、气泡位置和四招循环表现。
 
 ## 当前 MVP
 
-在 Godot 运行 `res://Flipbook3DStudy.tscn`，按 1–9 查看九段 Blender 侧视动画。每段以 60 FPS 播放，共 598 帧。[动作视频与说明](docs/xusheng-3d-study.md)
+在 Godot 运行 `res://Flipbook3DStudy.tscn`。按 1–9 查看九段 Blender 侧视动画，按 0 查看新版冲锋。点「蓄力接跳劈」检查衔接和火焰。[动作视频与说明](docs/xusheng-3d-study.md)
 
 Godot 的 `res://FlipbookStudy.tscn` 和 `res://Flipbook60.tscn` 提供原画预览。`res://SpinePreviewer.tscn` 提供拆件骨骼预览。[原画视频](mvp/assets/flipbook/full_set/index.html) · [60 FPS 原画视频](mvp/assets/flipbook/full_set_60fps/pack/index.html) · [拆件说明](mvp/assets/spine/xusheng/README.md)
 
 ## Mod 安装包
 
-`stage_mod.ps1` 从 Blender 逐帧图集构建 Mod。脚本先在 `build/mod_source/` 生成 Spine 资源，再用 `mod/override/` 中的场景和骨架覆盖打包。生成器保留九个游戏动作名、头部与火焰挂点、槽位和五个语音事件。
+`stage_mod.ps1` 从 Blender 逐帧图集构建 Mod。脚本先在 `build/mod_source/` 生成 Spine 资源，再用 `mod/override/` 中的场景和骨架覆盖打包。生成器保留九个游戏动作名、头部与火焰挂点、槽位和五个语音事件。Mod 的 `charge` 使用 129 帧新版冲锋。
 
-首次打包或更新图集后，使用带 Spine 4.2 扩展的 Godot 4.5.1，运行 `stage_mod.ps1 -Import`。脚本需要本地语音、游戏程序集和 PCK 构建工程。用 `-Godot` 和 `-BuilderProject` 指定本机路径。
+首次打包或更新图集后，使用带 Spine 4.2 扩展的 Godot 4.5.1，运行 `stage_mod.ps1 -Import`。完整包需要本地语音、游戏程序集和 .NET 9 SDK。用 `-Godot` 指定引擎。脚本默认使用仓库内的 PCK 打包器。已有外部打包工程可用 `-BuilderProject` 指定。
 
 ```powershell
 # 导入新图集、打包并校验

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d3mjws5g0ykmo"
-path="res://.godot/imported/idle_loop_wound_05.png-d0c4a9a15d6fcb5042a2ca73bac839c4.ctex"
+uid="uid://sta2qlu3u7ft"
+path="res://.godot/imported/wrap_08.png-47088bd1d8c2971cceebfdf5a371ff78.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/flipbook/study_3d/pack/pages/idle_loop_wound_05.png"
-dest_files=["res://.godot/imported/idle_loop_wound_05.png-d0c4a9a15d6fcb5042a2ca73bac839c4.ctex"]
+source_file="res://assets/flipbook/charge_study/pages/wrap_08.png"
+dest_files=["res://.godot/imported/wrap_08.png-47088bd1d8c2971cceebfdf5a371ff78.ctex"]
 
 [params]
 

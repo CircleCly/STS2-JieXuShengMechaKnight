@@ -12,12 +12,14 @@ from study_clips import CLIPS
 ART = Path(__file__).resolve().parents[2] / "mvp/assets/flipbook/full_set_60fps/fire_attack"
 
 
-def fire_plane(name, collection, flip=False):
+def fire_plane(name, collection, flip=False, *, texture_name=None, uv_bounds=(0, 0, 1, 1)):
     data = bpy.data.meshes.new(name)
     data.from_pydata([(-.5, -.5, 0), (.5, -.5, 0), (.5, .5, 0), (-.5, .5, 0)], [], [(0, 1, 2, 3)])
     uv = data.uv_layers.new(name="Painted flame")
+    left, bottom, right, top = uv_bounds
     for coord, (u, v) in zip(uv.uv, [(0, 0), (1, 0), (1, 1), (0, 1)], strict=True):
-        coord.vector = (1 - u if flip else u, v)
+        horizontal = 1 - u if flip else u
+        coord.vector = (left + (right - left) * horizontal, bottom + (top - bottom) * v)
     obj = bpy.data.objects.new(f"火攻 · {name}", data)
     obj.rotation_mode = "QUATERNION"
     collection.objects.link(obj)
@@ -29,8 +31,9 @@ def fire_plane(name, collection, flip=False):
     link = material.node_tree.links.new
     nodes.remove(nodes.get("Principled BSDF"))
     image = nodes.new("ShaderNodeTexImage")
-    image.image = bpy.data.images.load(str(ART / f"{name}.png"))
-    image.image.name = f"Fire · {name}"
+    texture_name = texture_name or name
+    image.image = bpy.data.images.load(str(ART / f"{texture_name}.png"), check_existing=True)
+    image.image.name = f"Fire · {texture_name}"
     image.extension = "CLIP"
     opacity = nodes.new("ShaderNodeMath")
     opacity.operation = "MULTIPLY"

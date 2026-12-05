@@ -23,7 +23,7 @@
   "idle_first_frame_sha256_rgba": "241401f65b8f2620ba1978b6867f66d29c5daebbf032cd66626588d9196d106f",
   "guard_frame_sha256_rgba": {
     "idle_loop": "241401f65b8f2620ba1978b6867f66d29c5daebbf032cd66626588d9196d106f",
-    "idle_loop_wound": "643a9ae4f69687e045d616e6850ea13c54c0c223a6a34349050ba93dc0e16595"
+    "idle_loop_wound": "e617c8cf68443b5102c7b9356b0a0c9866373066852da32ac2f4b2dc59319906"
   },
   "clips": {
     "idle_loop": {
@@ -2431,7 +2431,7 @@
           "rect": [
             487,
             1546,
-            478,
+            477,
             381
           ],
           "offset": [
@@ -2445,9 +2445,9 @@
           "attachment": "wind_up_079",
           "page": "pages/wind_up_04.png",
           "rect": [
-            969,
+            968,
             1546,
-            477,
+            476,
             381
           ],
           "offset": [
@@ -2461,9 +2461,9 @@
           "attachment": "wind_up_080",
           "page": "pages/wind_up_04.png",
           "rect": [
-            1450,
+            1448,
             1546,
-            476,
+            474,
             381
           ],
           "offset": [
@@ -2479,7 +2479,7 @@
           "rect": [
             4,
             4,
-            474,
+            473,
             381
           ],
           "offset": [
@@ -2493,9 +2493,9 @@
           "attachment": "wind_up_082",
           "page": "pages/wind_up_05.png",
           "rect": [
-            482,
+            481,
             4,
-            474,
+            472,
             381
           ],
           "offset": [
@@ -2509,9 +2509,9 @@
           "attachment": "wind_up_083",
           "page": "pages/wind_up_05.png",
           "rect": [
-            960,
+            957,
             4,
-            473,
+            472,
             381
           ],
           "offset": [
@@ -2525,7 +2525,7 @@
           "attachment": "wind_up_084",
           "page": "pages/wind_up_05.png",
           "rect": [
-            1437,
+            1433,
             4,
             472,
             381
@@ -2543,12 +2543,12 @@
           "rect": [
             4,
             389,
-            472,
-            381
+            499,
+            378
           ],
           "offset": [
-            225,
-            166
+            209,
+            169
           ]
         },
         {
@@ -2557,14 +2557,14 @@
           "attachment": "wind_up_086",
           "page": "pages/wind_up_05.png",
           "rect": [
-            480,
+            507,
             389,
-            473,
-            381
+            534,
+            371
           ],
           "offset": [
-            225,
-            166
+            188,
+            176
           ]
         },
         {
@@ -2573,14 +2573,14 @@
           "attachment": "wind_up_087",
           "page": "pages/wind_up_05.png",
           "rect": [
-            957,
+            1045,
             389,
-            473,
-            381
+            535,
+            368
           ],
           "offset": [
-            225,
-            166
+            192,
+            179
           ]
         },
         {
@@ -2589,14 +2589,14 @@
           "attachment": "wind_up_088",
           "page": "pages/wind_up_05.png",
           "rect": [
-            1434,
-            389,
-            474,
-            381
+            4,
+            771,
+            514,
+            372
           ],
           "offset": [
-            225,
-            166
+            214,
+            175
           ]
         },
         {
@@ -2605,14 +2605,14 @@
           "attachment": "wind_up_089",
           "page": "pages/wind_up_05.png",
           "rect": [
-            4,
-            774,
-            475,
-            381
+            522,
+            771,
+            487,
+            374
           ],
           "offset": [
-            225,
-            166
+            240,
+            173
           ]
         },
         {
@@ -2621,14 +2621,14 @@
           "attachment": "wind_up_090",
           "page": "pages/wind_up_05.png",
           "rect": [
-            483,
-            774,
-            475,
-            381
+            1013,
+            771,
+            464,
+            378
           ],
           "offset": [
-            225,
-            166
+            261,
+            171
           ]
         },
         {
@@ -2637,35 +2637,35 @@
           "attachment": "wind_up_091",
           "page": "pages/wind_up_05.png",
           "rect": [
-            962,
-            774,
-            475,
-            381
+            1481,
+            771,
+            460,
+            394
           ],
           "offset": [
-            225,
-            166
+            264,
+            156
           ]
         },
         {
           "frame": 92,
           "time": 1.516666667,
-          "attachment": "wind_up_001",
-          "page": "pages/wind_up_01.png",
+          "attachment": "wind_up_092",
+          "page": "pages/wind_up_05.png",
           "rect": [
             4,
-            4,
-            476,
-            381
+            1169,
+            460,
+            400
           ],
           "offset": [
-            225,
-            166
+            264,
+            151
           ]
         }
       ],
-      "distinct_frames": 91,
-      "return_to": "idle_loop"
+      "distinct_frames": 92,
+      "return_to": "idle_loop_wound"
     },
     "attack_cleave": {
       "label": "双手跳劈",
@@ -2680,12 +2680,12 @@
           "rect": [
             4,
             4,
-            476,
-            381
+            460,
+            400
           ],
           "offset": [
-            225,
-            166
+            264,
+            151
           ]
         },
         {
@@ -2694,14 +2694,14 @@
           "attachment": "attack_cleave_002",
           "page": "pages/attack_cleave_01.png",
           "rect": [
-            484,
+            468,
             4,
-            477,
-            381
+            460,
+            397
           ],
           "offset": [
-            224,
-            166
+            264,
+            155
           ]
         },
         {
@@ -2710,13 +2710,13 @@
           "attachment": "attack_cleave_003",
           "page": "pages/attack_cleave_01.png",
           "rect": [
-            965,
+            932,
             4,
-            482,
-            381
+            459,
+            386
           ],
           "offset": [
-            221,
+            266,
             166
           ]
         },
@@ -2726,13 +2726,13 @@
           "attachment": "attack_cleave_004",
           "page": "pages/attack_cleave_01.png",
           "rect": [
-            1451,
+            1395,
             4,
-            489,
-            381
+            472,
+            387
           ],
           "offset": [
-            217,
+            254,
             166
           ]
         },
@@ -2743,13 +2743,13 @@
           "page": "pages/attack_cleave_01.png",
           "rect": [
             4,
-            389,
-            498,
-            381
+            408,
+            487,
+            390
           ],
           "offset": [
-            211,
-            166
+            241,
+            164
           ]
         },
         {
@@ -2758,14 +2758,14 @@
           "attachment": "attack_cleave_006",
           "page": "pages/attack_cleave_01.png",
           "rect": [
-            506,
-            389,
-            505,
-            380
+            495,
+            408,
+            500,
+            394
           ],
           "offset": [
-            207,
-            167
+            230,
+            162
           ]
         },
         {
@@ -2774,14 +2774,14 @@
           "attachment": "attack_cleave_007",
           "page": "pages/attack_cleave_01.png",
           "rect": [
-            1015,
-            389,
-            513,
-            380
+            999,
+            408,
+            508,
+            397
           ],
           "offset": [
-            201,
-            167
+            223,
+            160
           ]
         },
         {
@@ -2790,14 +2790,14 @@
           "attachment": "attack_cleave_008",
           "page": "pages/attack_cleave_01.png",
           "rect": [
-            4,
-            774,
-            521,
-            379
+            1511,
+            408,
+            511,
+            397
           ],
           "offset": [
-            196,
-            168
+            221,
+            160
           ]
         },
         {
@@ -2806,14 +2806,14 @@
           "attachment": "attack_cleave_009",
           "page": "pages/attack_cleave_01.png",
           "rect": [
-            529,
-            774,
-            533,
-            377
+            4,
+            809,
+            514,
+            388
           ],
           "offset": [
-            192,
-            170
+            227,
+            167
           ]
         },
         {
@@ -2822,14 +2822,14 @@
           "attachment": "attack_cleave_010",
           "page": "pages/attack_cleave_01.png",
           "rect": [
-            1066,
-            774,
-            545,
-            372
+            522,
+            809,
+            504,
+            368
           ],
           "offset": [
-            187,
-            175
+            245,
+            181
           ]
         },
         {
@@ -2838,14 +2838,14 @@
           "attachment": "attack_cleave_011",
           "page": "pages/attack_cleave_01.png",
           "rect": [
-            4,
-            1157,
-            547,
-            369
+            1030,
+            809,
+            481,
+            390
           ],
           "offset": [
-            186,
-            178
+            268,
+            157
           ]
         },
         {
@@ -2854,14 +2854,14 @@
           "attachment": "attack_cleave_012",
           "page": "pages/attack_cleave_01.png",
           "rect": [
-            555,
-            1157,
-            531,
-            366
+            1515,
+            809,
+            473,
+            418
           ],
           "offset": [
-            203,
-            181
+            275,
+            129
           ]
         },
         {
@@ -2870,14 +2870,14 @@
           "attachment": "attack_cleave_013",
           "page": "pages/attack_cleave_01.png",
           "rect": [
-            1090,
-            1157,
-            487,
-            388
+            4,
+            1231,
+            469,
+            440
           ],
           "offset": [
-            248,
-            159
+            275,
+            107
           ]
         },
         {
@@ -2886,46 +2886,46 @@
           "attachment": "attack_cleave_014",
           "page": "pages/attack_cleave_01.png",
           "rect": [
-            1581,
-            1157,
-            429,
-            440
+            477,
+            1231,
+            467,
+            456
           ],
           "offset": [
-            308,
-            107
+            274,
+            91
           ]
         },
         {
           "frame": 15,
           "time": 0.233333333,
           "attachment": "attack_cleave_015",
-          "page": "pages/attack_cleave_02.png",
+          "page": "pages/attack_cleave_01.png",
           "rect": [
-            4,
-            4,
-            394,
-            464
+            948,
+            1231,
+            466,
+            468
           ],
           "offset": [
-            345,
-            83
+            273,
+            79
           ]
         },
         {
           "frame": 16,
           "time": 0.25,
           "attachment": "attack_cleave_016",
-          "page": "pages/attack_cleave_02.png",
+          "page": "pages/attack_cleave_01.png",
           "rect": [
-            402,
-            4,
-            397,
-            470
+            1418,
+            1231,
+            466,
+            477
           ],
           "offset": [
-            344,
-            77
+            273,
+            70
           ]
         },
         {
@@ -2934,14 +2934,14 @@
           "attachment": "attack_cleave_017",
           "page": "pages/attack_cleave_02.png",
           "rect": [
-            803,
             4,
-            400,
-            467
+            4,
+            467,
+            480
           ],
           "offset": [
-            342,
-            79
+            272,
+            66
           ]
         },
         {
@@ -2950,14 +2950,14 @@
           "attachment": "attack_cleave_018",
           "page": "pages/attack_cleave_02.png",
           "rect": [
-            1207,
+            475,
             4,
-            404,
-            461
+            470,
+            476
           ],
           "offset": [
-            338,
-            83
+            270,
+            67
           ]
         },
         {
@@ -2966,14 +2966,14 @@
           "attachment": "attack_cleave_019",
           "page": "pages/attack_cleave_02.png",
           "rect": [
-            1615,
+            949,
             4,
-            410,
-            457
+            472,
+            468
           ],
           "offset": [
-            333,
-            85
+            268,
+            72
           ]
         },
         {
@@ -2982,14 +2982,14 @@
           "attachment": "attack_cleave_020",
           "page": "pages/attack_cleave_02.png",
           "rect": [
+            1425,
             4,
-            478,
-            414,
+            474,
             456
           ],
           "offset": [
-            328,
-            85
+            266,
+            79
           ]
         },
         {
@@ -2998,13 +2998,13 @@
           "attachment": "attack_cleave_021",
           "page": "pages/attack_cleave_02.png",
           "rect": [
-            422,
-            478,
-            420,
-            456
+            4,
+            488,
+            477,
+            445
           ],
           "offset": [
-            322,
+            264,
             84
           ]
         },
@@ -3014,14 +3014,14 @@
           "attachment": "attack_cleave_022",
           "page": "pages/attack_cleave_02.png",
           "rect": [
-            846,
-            478,
-            426,
-            453
+            485,
+            488,
+            482,
+            433
           ],
           "offset": [
-            317,
-            84
+            261,
+            88
           ]
         },
         {
@@ -3030,14 +3030,14 @@
           "attachment": "attack_cleave_023",
           "page": "pages/attack_cleave_02.png",
           "rect": [
-            1276,
-            478,
-            431,
-            442
+            971,
+            488,
+            483,
+            419
           ],
           "offset": [
-            312,
-            88
+            260,
+            89
           ]
         },
         {
@@ -3046,14 +3046,14 @@
           "attachment": "attack_cleave_024",
           "page": "pages/attack_cleave_02.png",
           "rect": [
-            4,
-            938,
-            432,
-            425
+            1458,
+            488,
+            483,
+            402
           ],
           "offset": [
-            308,
-            94
+            258,
+            89
           ]
         },
         {
@@ -3062,14 +3062,14 @@
           "attachment": "attack_cleave_025",
           "page": "pages/attack_cleave_02.png",
           "rect": [
-            440,
-            938,
-            430,
-            405
+            4,
+            937,
+            478,
+            384
           ],
           "offset": [
-            305,
-            102
+            258,
+            88
           ]
         },
         {
@@ -3078,14 +3078,14 @@
           "attachment": "attack_cleave_026",
           "page": "pages/attack_cleave_02.png",
           "rect": [
-            874,
-            938,
-            426,
-            386
+            486,
+            937,
+            472,
+            376
           ],
           "offset": [
-            303,
-            111
+            257,
+            77
           ]
         },
         {
@@ -3094,14 +3094,14 @@
           "attachment": "attack_cleave_027",
           "page": "pages/attack_cleave_02.png",
           "rect": [
-            1304,
-            938,
-            423,
-            376
+            962,
+            937,
+            469,
+            372
           ],
           "offset": [
-            302,
-            117
+            256,
+            65
           ]
         },
         {
@@ -3110,14 +3110,14 @@
           "attachment": "attack_cleave_028",
           "page": "pages/attack_cleave_02.png",
           "rect": [
-            4,
-            1367,
-            422,
-            378
+            1435,
+            937,
+            469,
+            372
           ],
           "offset": [
-            302,
-            115
+            255,
+            54
           ]
         },
         {
@@ -3126,14 +3126,14 @@
           "attachment": "attack_cleave_029",
           "page": "pages/attack_cleave_02.png",
           "rect": [
-            430,
-            1367,
-            421,
-            380
+            4,
+            1325,
+            469,
+            375
           ],
           "offset": [
-            302,
-            113
+            254,
+            45
           ]
         },
         {
@@ -3142,14 +3142,14 @@
           "attachment": "attack_cleave_030",
           "page": "pages/attack_cleave_02.png",
           "rect": [
-            855,
-            1367,
-            419,
-            380
+            477,
+            1325,
+            469,
+            377
           ],
           "offset": [
-            302,
-            113
+            253,
+            42
           ]
         },
         {
@@ -3158,30 +3158,30 @@
           "attachment": "attack_cleave_031",
           "page": "pages/attack_cleave_02.png",
           "rect": [
-            1278,
-            1367,
-            420,
-            380
+            950,
+            1325,
+            469,
+            377
           ],
           "offset": [
-            302,
-            113
+            252,
+            43
           ]
         },
         {
           "frame": 32,
           "time": 0.516666667,
           "attachment": "attack_cleave_032",
-          "page": "pages/attack_cleave_03.png",
+          "page": "pages/attack_cleave_02.png",
           "rect": [
-            4,
-            4,
-            425,
-            411
+            1423,
+            1325,
+            472,
+            378
           ],
           "offset": [
-            302,
-            82
+            250,
+            46
           ]
         },
         {
@@ -3190,14 +3190,14 @@
           "attachment": "attack_cleave_033",
           "page": "pages/attack_cleave_03.png",
           "rect": [
-            433,
             4,
-            429,
-            443
+            4,
+            474,
+            375
           ],
           "offset": [
-            302,
-            50
+            248,
+            54
           ]
         },
         {
@@ -3206,14 +3206,14 @@
           "attachment": "attack_cleave_034",
           "page": "pages/attack_cleave_03.png",
           "rect": [
-            866,
+            482,
             4,
-            438,
-            466
+            480,
+            372
           ],
           "offset": [
-            298,
-            27
+            246,
+            63
           ]
         },
         {
@@ -3222,14 +3222,14 @@
           "attachment": "attack_cleave_035",
           "page": "pages/attack_cleave_03.png",
           "rect": [
-            1308,
+            966,
             4,
-            448,
-            476
+            488,
+            369
           ],
           "offset": [
-            291,
-            19
+            243,
+            72
           ]
         },
         {
@@ -3238,14 +3238,14 @@
           "attachment": "attack_cleave_036",
           "page": "pages/attack_cleave_03.png",
           "rect": [
+            1458,
             4,
-            484,
-            454,
-            467
+            498,
+            368
           ],
           "offset": [
-            287,
-            33
+            240,
+            83
           ]
         },
         {
@@ -3254,14 +3254,14 @@
           "attachment": "attack_cleave_037",
           "page": "pages/attack_cleave_03.png",
           "rect": [
-            462,
-            484,
-            458,
-            437
+            4,
+            383,
+            506,
+            400
           ],
           "offset": [
-            284,
-            72
+            237,
+            65
           ]
         },
         {
@@ -3270,14 +3270,14 @@
           "attachment": "attack_cleave_038",
           "page": "pages/attack_cleave_03.png",
           "rect": [
-            924,
-            484,
             514,
-            402
+            383,
+            509,
+            460
           ],
           "offset": [
-            224,
-            119
+            236,
+            27
           ]
         },
         {
@@ -3286,14 +3286,14 @@
           "attachment": "attack_cleave_039",
           "page": "pages/attack_cleave_03.png",
           "rect": [
-            1442,
-            484,
-            558,
-            403
+            1027,
+            383,
+            509,
+            438
           ],
           "offset": [
-            175,
-            129
+            237,
+            69
           ]
         },
         {
@@ -3303,13 +3303,13 @@
           "page": "pages/attack_cleave_03.png",
           "rect": [
             4,
-            955,
-            579,
-            396
+            847,
+            548,
+            399
           ],
           "offset": [
-            152,
-            142
+            197,
+            124
           ]
         },
         {
@@ -3318,14 +3318,14 @@
           "attachment": "attack_cleave_041",
           "page": "pages/attack_cleave_03.png",
           "rect": [
-            587,
-            955,
-            574,
-            389
+            556,
+            847,
+            571,
+            407
           ],
           "offset": [
-            154,
-            153
+            149,
+            129
           ]
         },
         {
@@ -3334,14 +3334,14 @@
           "attachment": "attack_cleave_042",
           "page": "pages/attack_cleave_03.png",
           "rect": [
-            1165,
-            955,
-            556,
-            386
+            1131,
+            847,
+            555,
+            410
           ],
           "offset": [
-            168,
-            160
+            156,
+            149
           ]
         },
         {
@@ -3351,13 +3351,13 @@
           "page": "pages/attack_cleave_03.png",
           "rect": [
             4,
-            1355,
-            545,
-            383
+            1261,
+            543,
+            408
           ],
           "offset": [
-            177,
-            164
+            167,
+            162
           ]
         },
         {
@@ -3366,14 +3366,14 @@
           "attachment": "attack_cleave_044",
           "page": "pages/attack_cleave_03.png",
           "rect": [
-            553,
-            1355,
-            543,
-            383
+            551,
+            1261,
+            541,
+            405
           ],
           "offset": [
-            178,
-            164
+            167,
+            165
           ]
         },
         {
@@ -3382,14 +3382,14 @@
           "attachment": "attack_cleave_045",
           "page": "pages/attack_cleave_03.png",
           "rect": [
-            1100,
-            1355,
-            542,
-            384
+            1096,
+            1261,
+            537,
+            399
           ],
           "offset": [
-            179,
-            163
+            168,
+            168
           ]
         },
         {
@@ -3400,12 +3400,12 @@
           "rect": [
             4,
             4,
-            540,
-            386
+            533,
+            395
           ],
           "offset": [
-            180,
-            161
+            169,
+            170
           ]
         },
         {
@@ -3414,14 +3414,14 @@
           "attachment": "attack_cleave_047",
           "page": "pages/attack_cleave_04.png",
           "rect": [
-            548,
+            541,
             4,
-            540,
-            387
+            531,
+            392
           ],
           "offset": [
-            180,
-            160
+            170,
+            170
           ]
         },
         {
@@ -3430,14 +3430,14 @@
           "attachment": "attack_cleave_048",
           "page": "pages/attack_cleave_04.png",
           "rect": [
-            1092,
+            1076,
             4,
-            539,
-            388
+            533,
+            392
           ],
           "offset": [
-            181,
-            159
+            171,
+            168
           ]
         },
         {
@@ -3447,13 +3447,13 @@
           "page": "pages/attack_cleave_04.png",
           "rect": [
             4,
-            396,
-            539,
-            390
+            403,
+            538,
+            391
           ],
           "offset": [
-            181,
-            157
+            172,
+            166
           ]
         },
         {
@@ -3462,14 +3462,14 @@
           "attachment": "attack_cleave_050",
           "page": "pages/attack_cleave_04.png",
           "rect": [
-            547,
-            396,
-            537,
-            391
+            546,
+            403,
+            540,
+            389
           ],
           "offset": [
-            182,
-            156
+            175,
+            165
           ]
         },
         {
@@ -3478,14 +3478,14 @@
           "attachment": "attack_cleave_051",
           "page": "pages/attack_cleave_04.png",
           "rect": [
-            1088,
-            396,
-            536,
-            392
+            1090,
+            403,
+            541,
+            387
           ],
           "offset": [
-            183,
-            155
+            177,
+            165
           ]
         },
         {
@@ -3495,13 +3495,13 @@
           "page": "pages/attack_cleave_04.png",
           "rect": [
             4,
-            792,
-            534,
-            392
+            798,
+            540,
+            382
           ],
           "offset": [
-            185,
-            155
+            179,
+            168
           ]
         },
         {
@@ -3510,14 +3510,14 @@
           "attachment": "attack_cleave_053",
           "page": "pages/attack_cleave_04.png",
           "rect": [
-            542,
-            792,
-            531,
-            391
+            548,
+            798,
+            538,
+            376
           ],
           "offset": [
-            187,
-            156
+            182,
+            171
           ]
         },
         {
@@ -3526,14 +3526,14 @@
           "attachment": "attack_cleave_054",
           "page": "pages/attack_cleave_04.png",
           "rect": [
-            1077,
-            792,
-            528,
-            390
+            1090,
+            798,
+            533,
+            373
           ],
           "offset": [
-            189,
-            157
+            186,
+            174
           ]
         },
         {
@@ -3543,13 +3543,13 @@
           "page": "pages/attack_cleave_04.png",
           "rect": [
             4,
-            1188,
-            526,
-            388
+            1184,
+            529,
+            370
           ],
           "offset": [
-            191,
-            159
+            189,
+            177
           ]
         },
         {
@@ -3558,14 +3558,14 @@
           "attachment": "attack_cleave_056",
           "page": "pages/attack_cleave_04.png",
           "rect": [
-            534,
-            1188,
-            522,
-            386
+            537,
+            1184,
+            525,
+            367
           ],
           "offset": [
-            193,
-            161
+            192,
+            180
           ]
         },
         {
@@ -3574,14 +3574,14 @@
           "attachment": "attack_cleave_057",
           "page": "pages/attack_cleave_04.png",
           "rect": [
-            1060,
-            1188,
-            518,
-            385
+            1066,
+            1184,
+            520,
+            364
           ],
           "offset": [
-            197,
-            162
+            196,
+            183
           ]
         },
         {
@@ -3591,13 +3591,13 @@
           "page": "pages/attack_cleave_04.png",
           "rect": [
             4,
-            1580,
-            516,
-            384
+            1558,
+            517,
+            363
           ],
           "offset": [
             199,
-            163
+            184
           ]
         },
         {
@@ -3606,14 +3606,14 @@
           "attachment": "attack_cleave_059",
           "page": "pages/attack_cleave_04.png",
           "rect": [
-            524,
-            1580,
-            513,
-            383
+            525,
+            1558,
+            514,
+            362
           ],
           "offset": [
             202,
-            164
+            185
           ]
         },
         {
@@ -3622,14 +3622,14 @@
           "attachment": "attack_cleave_060",
           "page": "pages/attack_cleave_04.png",
           "rect": [
-            1041,
-            1580,
-            512,
-            383
+            1043,
+            1558,
+            513,
+            362
           ],
           "offset": [
-            204,
-            164
+            203,
+            185
           ]
         },
         {
@@ -3640,12 +3640,12 @@
           "rect": [
             4,
             4,
-            512,
-            383
+            513,
+            363
           ],
           "offset": [
             204,
-            164
+            184
           ]
         },
         {
@@ -3654,14 +3654,14 @@
           "attachment": "attack_cleave_062",
           "page": "pages/attack_cleave_05.png",
           "rect": [
-            520,
+            521,
             4,
             513,
-            382
+            366
           ],
           "offset": [
             204,
-            165
+            181
           ]
         },
         {
@@ -3670,14 +3670,14 @@
           "attachment": "attack_cleave_063",
           "page": "pages/attack_cleave_05.png",
           "rect": [
-            1037,
+            1038,
             4,
-            515,
-            381
+            514,
+            368
           ],
           "offset": [
-            203,
-            166
+            204,
+            179
           ]
         },
         {
@@ -3687,13 +3687,13 @@
           "page": "pages/attack_cleave_05.png",
           "rect": [
             4,
-            391,
-            516,
-            380
+            376,
+            514,
+            371
           ],
           "offset": [
             203,
-            167
+            176
           ]
         },
         {
@@ -3702,14 +3702,14 @@
           "attachment": "attack_cleave_065",
           "page": "pages/attack_cleave_05.png",
           "rect": [
-            524,
-            391,
-            517,
-            378
+            522,
+            376,
+            516,
+            373
           ],
           "offset": [
-            201,
-            169
+            202,
+            174
           ]
         },
         {
@@ -3718,14 +3718,14 @@
           "attachment": "attack_cleave_066",
           "page": "pages/attack_cleave_05.png",
           "rect": [
-            1045,
-            391,
-            518,
-            377
+            1042,
+            376,
+            516,
+            376
           ],
           "offset": [
-            200,
-            170
+            201,
+            171
           ]
         },
         {
@@ -3735,8 +3735,8 @@
           "page": "pages/attack_cleave_05.png",
           "rect": [
             4,
-            775,
-            517,
+            756,
+            516,
             377
           ],
           "offset": [
@@ -3750,9 +3750,9 @@
           "attachment": "attack_cleave_068",
           "page": "pages/attack_cleave_05.png",
           "rect": [
-            525,
-            775,
-            517,
+            524,
+            756,
+            516,
             378
           ],
           "offset": [
@@ -3766,8 +3766,8 @@
           "attachment": "attack_cleave_069",
           "page": "pages/attack_cleave_05.png",
           "rect": [
-            1046,
-            775,
+            1044,
+            756,
             515,
             379
           ],
@@ -3783,7 +3783,7 @@
           "page": "pages/attack_cleave_05.png",
           "rect": [
             4,
-            1158,
+            1139,
             513,
             379
           ],
@@ -3799,7 +3799,7 @@
           "page": "pages/attack_cleave_05.png",
           "rect": [
             521,
-            1158,
+            1139,
             508,
             380
           ],
@@ -3815,7 +3815,7 @@
           "page": "pages/attack_cleave_05.png",
           "rect": [
             1033,
-            1158,
+            1139,
             503,
             380
           ],
@@ -3831,7 +3831,7 @@
           "page": "pages/attack_cleave_05.png",
           "rect": [
             1540,
-            1158,
+            1139,
             496,
             380
           ],
@@ -3847,7 +3847,7 @@
           "page": "pages/attack_cleave_05.png",
           "rect": [
             4,
-            1542,
+            1523,
             490,
             381
           ],
@@ -3863,7 +3863,7 @@
           "page": "pages/attack_cleave_05.png",
           "rect": [
             498,
-            1542,
+            1523,
             483,
             381
           ],
@@ -3879,8 +3879,8 @@
           "page": "pages/attack_cleave_05.png",
           "rect": [
             985,
-            1542,
-            477,
+            1523,
+            476,
             381
           ],
           "offset": [
@@ -3894,8 +3894,8 @@
           "attachment": "attack_cleave_077",
           "page": "pages/attack_cleave_05.png",
           "rect": [
-            1466,
-            1542,
+            1465,
+            1523,
             472,
             382
           ],
@@ -4051,11 +4051,11 @@
         {
           "frame": 87,
           "time": 1.433333333,
-          "attachment": "attack_cleave_001",
-          "page": "pages/attack_cleave_01.png",
+          "attachment": "attack_cleave_087",
+          "page": "pages/attack_cleave_06.png",
           "rect": [
-            4,
-            4,
+            483,
+            776,
             476,
             381
           ],
@@ -4065,7 +4065,7 @@
           ]
         }
       ],
-      "distinct_frames": 86,
+      "distinct_frames": 87,
       "return_to": "idle_loop"
     },
     "charge": {
@@ -6861,11 +6861,11 @@
             4,
             4,
             486,
-            398
+            399
           ],
           "offset": [
             127,
-            149
+            148
           ]
         },
         {
@@ -6876,12 +6876,12 @@
           "rect": [
             494,
             4,
-            490,
-            399
+            491,
+            400
           ],
           "offset": [
             129,
-            148
+            147
           ]
         },
         {
@@ -6890,14 +6890,14 @@
           "attachment": "hurt_wound_022",
           "page": "pages/hurt_wound_02.png",
           "rect": [
-            988,
+            989,
             4,
-            493,
-            401
+            495,
+            400
           ],
           "offset": [
-            132,
-            146
+            131,
+            147
           ]
         },
         {
@@ -6906,7 +6906,7 @@
           "attachment": "hurt_wound_023",
           "page": "pages/hurt_wound_02.png",
           "rect": [
-            1485,
+            1488,
             4,
             498,
             402
@@ -6940,7 +6940,7 @@
           "rect": [
             508,
             410,
-            502,
+            501,
             406
           ],
           "offset": [
@@ -6954,9 +6954,9 @@
           "attachment": "hurt_wound_026",
           "page": "pages/hurt_wound_02.png",
           "rect": [
-            1014,
+            1013,
             410,
-            504,
+            502,
             408
           ],
           "offset": [
@@ -6970,13 +6970,13 @@
           "attachment": "hurt_wound_027",
           "page": "pages/hurt_wound_02.png",
           "rect": [
-            1522,
+            1519,
             410,
-            504,
+            503,
             410
           ],
           "offset": [
-            147,
+            146,
             137
           ]
         },
@@ -6988,7 +6988,7 @@
           "rect": [
             4,
             824,
-            505,
+            501,
             411
           ],
           "offset": [
@@ -7002,14 +7002,14 @@
           "attachment": "hurt_wound_029",
           "page": "pages/hurt_wound_02.png",
           "rect": [
-            513,
+            509,
             824,
-            506,
-            411
+            501,
+            412
           ],
           "offset": [
-            154,
-            136
+            153,
+            135
           ]
         },
         {
@@ -7018,14 +7018,14 @@
           "attachment": "hurt_wound_030",
           "page": "pages/hurt_wound_02.png",
           "rect": [
-            1023,
+            1014,
             824,
-            504,
-            412
+            501,
+            413
           ],
           "offset": [
-            158,
-            135
+            156,
+            134
           ]
         },
         {
@@ -7034,14 +7034,14 @@
           "attachment": "hurt_wound_031",
           "page": "pages/hurt_wound_02.png",
           "rect": [
-            1531,
+            1519,
             824,
-            505,
-            412
+            499,
+            413
           ],
           "offset": [
             160,
-            135
+            134
           ]
         },
         {
@@ -7051,13 +7051,13 @@
           "page": "pages/hurt_wound_02.png",
           "rect": [
             4,
-            1240,
-            504,
-            412
+            1241,
+            499,
+            413
           ],
           "offset": [
             163,
-            135
+            134
           ]
         },
         {
@@ -7066,13 +7066,13 @@
           "attachment": "hurt_wound_033",
           "page": "pages/hurt_wound_02.png",
           "rect": [
-            512,
-            1240,
-            504,
+            507,
+            1241,
+            500,
             412
           ],
           "offset": [
-            164,
+            166,
             135
           ]
         },
@@ -7082,13 +7082,13 @@
           "attachment": "hurt_wound_034",
           "page": "pages/hurt_wound_02.png",
           "rect": [
-            1020,
-            1240,
-            504,
+            1011,
+            1241,
+            499,
             410
           ],
           "offset": [
-            165,
+            170,
             137
           ]
         },
@@ -7098,14 +7098,14 @@
           "attachment": "hurt_wound_035",
           "page": "pages/hurt_wound_02.png",
           "rect": [
-            1528,
-            1240,
-            504,
-            408
+            1514,
+            1241,
+            500,
+            407
           ],
           "offset": [
-            164,
-            139
+            174,
+            140
           ]
         },
         {
@@ -7116,12 +7116,12 @@
           "rect": [
             4,
             4,
-            504,
-            406
+            501,
+            404
           ],
           "offset": [
-            164,
-            141
+            182,
+            143
           ]
         },
         {
@@ -7130,14 +7130,14 @@
           "attachment": "hurt_wound_037",
           "page": "pages/hurt_wound_03.png",
           "rect": [
-            512,
+            509,
             4,
-            506,
-            404
+            495,
+            398
           ],
           "offset": [
-            162,
-            143
+            199,
+            149
           ]
         },
         {
@@ -7146,14 +7146,14 @@
           "attachment": "hurt_wound_038",
           "page": "pages/hurt_wound_03.png",
           "rect": [
-            1022,
+            1008,
             4,
-            507,
-            401
+            481,
+            392
           ],
           "offset": [
-            160,
-            146
+            224,
+            156
           ]
         },
         {
@@ -7162,14 +7162,14 @@
           "attachment": "hurt_wound_039",
           "page": "pages/hurt_wound_03.png",
           "rect": [
-            1533,
+            1493,
             4,
-            508,
-            400
+            464,
+            387
           ],
           "offset": [
-            159,
-            147
+            251,
+            162
           ]
         },
         {
@@ -7179,13 +7179,13 @@
           "page": "pages/hurt_wound_03.png",
           "rect": [
             4,
-            414,
-            509,
-            398
+            412,
+            457,
+            392
           ],
           "offset": [
-            158,
-            149
+            264,
+            158
           ]
         },
         {
@@ -7194,14 +7194,14 @@
           "attachment": "hurt_wound_041",
           "page": "pages/hurt_wound_03.png",
           "rect": [
-            517,
-            414,
-            508,
-            397
+            465,
+            412,
+            460,
+            400
           ],
           "offset": [
-            158,
-            150
+            264,
+            151
           ]
         }
       ],
@@ -7221,12 +7221,12 @@
           "rect": [
             4,
             4,
-            508,
-            397
+            460,
+            400
           ],
           "offset": [
-            158,
-            150
+            264,
+            151
           ]
         },
         {
@@ -7235,14 +7235,14 @@
           "attachment": "die_002",
           "page": "pages/die_01.png",
           "rect": [
-            516,
+            468,
             4,
-            509,
-            399
+            458,
+            385
           ],
           "offset": [
-            158,
-            148
+            263,
+            165
           ]
         },
         {
@@ -7251,14 +7251,14 @@
           "attachment": "die_003",
           "page": "pages/die_01.png",
           "rect": [
-            1029,
+            930,
             4,
-            507,
-            404
+            485,
+            393
           ],
           "offset": [
-            159,
-            143
+            227,
+            156
           ]
         },
         {
@@ -7267,14 +7267,14 @@
           "attachment": "die_004",
           "page": "pages/die_01.png",
           "rect": [
+            1419,
             4,
-            412,
-            505,
-            409
+            512,
+            403
           ],
           "offset": [
-            161,
-            138
+            188,
+            145
           ]
         },
         {
@@ -7283,14 +7283,14 @@
           "attachment": "die_005",
           "page": "pages/die_01.png",
           "rect": [
-            513,
-            412,
-            503,
-            413
+            4,
+            411,
+            518,
+            412
           ],
           "offset": [
-            163,
-            134
+            168,
+            135
           ]
         },
         {
@@ -7299,14 +7299,14 @@
           "attachment": "die_006",
           "page": "pages/die_01.png",
           "rect": [
-            1020,
-            412,
-            502,
-            416
+            526,
+            411,
+            506,
+            417
           ],
           "offset": [
-            163,
-            131
+            167,
+            130
           ]
         },
         {
@@ -7315,13 +7315,13 @@
           "attachment": "die_007",
           "page": "pages/die_01.png",
           "rect": [
-            1526,
-            412,
-            500,
+            1036,
+            411,
+            497,
             415
           ],
           "offset": [
-            163,
+            166,
             132
           ]
         },
@@ -7331,14 +7331,14 @@
           "attachment": "die_008",
           "page": "pages/die_01.png",
           "rect": [
-            4,
-            832,
-            500,
-            411
+            1537,
+            411,
+            494,
+            410
           ],
           "offset": [
-            161,
-            136
+            162,
+            137
           ]
         },
         {
@@ -7347,14 +7347,14 @@
           "attachment": "die_009",
           "page": "pages/die_01.png",
           "rect": [
-            508,
+            4,
             832,
-            500,
-            405
+            494,
+            404
           ],
           "offset": [
-            156,
-            140
+            155,
+            144
           ]
         },
         {
@@ -7363,14 +7363,14 @@
           "attachment": "die_010",
           "page": "pages/die_01.png",
           "rect": [
-            1012,
-            832,
             502,
-            396
+            832,
+            495,
+            402
           ],
           "offset": [
-            148,
-            147
+            147,
+            151
           ]
         },
         {
@@ -7379,14 +7379,14 @@
           "attachment": "die_011",
           "page": "pages/die_01.png",
           "rect": [
-            1518,
+            1001,
             832,
-            503,
-            389
+            496,
+            399
           ],
           "offset": [
-            139,
-            154
+            138,
+            159
           ]
         },
         {
@@ -7395,14 +7395,14 @@
           "attachment": "die_012",
           "page": "pages/die_01.png",
           "rect": [
-            4,
-            1247,
-            503,
-            379
+            1501,
+            832,
+            498,
+            397
           ],
           "offset": [
-            130,
-            164
+            128,
+            168
           ]
         },
         {
@@ -7411,14 +7411,14 @@
           "attachment": "die_013",
           "page": "pages/die_01.png",
           "rect": [
-            511,
-            1247,
-            504,
-            370
+            4,
+            1240,
+            499,
+            395
           ],
           "offset": [
-            120,
-            173
+            119,
+            177
           ]
         },
         {
@@ -7427,14 +7427,14 @@
           "attachment": "die_014",
           "page": "pages/die_01.png",
           "rect": [
-            1019,
-            1247,
-            502,
-            359
+            507,
+            1240,
+            499,
+            392
           ],
           "offset": [
-            111,
-            185
+            110,
+            188
           ]
         },
         {
@@ -7443,14 +7443,14 @@
           "attachment": "die_015",
           "page": "pages/die_01.png",
           "rect": [
-            1525,
-            1247,
-            499,
-            346
+            1010,
+            1240,
+            498,
+            345
           ],
           "offset": [
-            103,
-            198
+            102,
+            199
           ]
         },
         {
@@ -7459,9 +7459,9 @@
           "attachment": "die_016",
           "page": "pages/die_01.png",
           "rect": [
-            4,
-            1630,
-            498,
+            1512,
+            1240,
+            497,
             332
           ],
           "offset": [
@@ -7475,8 +7475,8 @@
           "attachment": "die_017",
           "page": "pages/die_01.png",
           "rect": [
-            506,
-            1630,
+            4,
+            1639,
             497,
             317
           ],
@@ -7491,14 +7491,14 @@
           "attachment": "die_018",
           "page": "pages/die_01.png",
           "rect": [
-            1007,
-            1630,
+            505,
+            1639,
             494,
-            302
+            303
           ],
           "offset": [
             89,
-            241
+            240
           ]
         },
         {
@@ -7507,8 +7507,8 @@
           "attachment": "die_019",
           "page": "pages/die_01.png",
           "rect": [
-            1505,
-            1630,
+            1003,
+            1639,
             491,
             288
           ],
@@ -7521,16 +7521,16 @@
           "frame": 20,
           "time": 0.316666667,
           "attachment": "die_020",
-          "page": "pages/die_02.png",
+          "page": "pages/die_01.png",
           "rect": [
-            4,
-            4,
+            1498,
+            1639,
             487,
-            273
+            274
           ],
           "offset": [
             85,
-            269
+            268
           ]
         },
         {
@@ -7539,14 +7539,14 @@
           "attachment": "die_021",
           "page": "pages/die_02.png",
           "rect": [
-            495,
             4,
-            482,
-            259
+            4,
+            483,
+            260
           ],
           "offset": [
             84,
-            282
+            281
           ]
         },
         {
@@ -7555,14 +7555,14 @@
           "attachment": "die_022",
           "page": "pages/die_02.png",
           "rect": [
-            981,
+            491,
             4,
-            480,
-            245
+            479,
+            246
           ],
           "offset": [
-            84,
-            295
+            85,
+            294
           ]
         },
         {
@@ -7571,14 +7571,14 @@
           "attachment": "die_023",
           "page": "pages/die_02.png",
           "rect": [
-            1465,
+            974,
             4,
             484,
-            232
+            234
           ],
           "offset": [
             85,
-            308
+            306
           ]
         },
         {
@@ -7587,8 +7587,8 @@
           "attachment": "die_024",
           "page": "pages/die_02.png",
           "rect": [
+            1462,
             4,
-            281,
             487,
             224
           ],
@@ -7603,8 +7603,8 @@
           "attachment": "die_025",
           "page": "pages/die_02.png",
           "rect": [
-            495,
-            281,
+            4,
+            268,
             491,
             214
           ],
@@ -7619,8 +7619,8 @@
           "attachment": "die_026",
           "page": "pages/die_02.png",
           "rect": [
-            990,
-            281,
+            499,
+            268,
             491,
             205
           ],
@@ -7635,14 +7635,14 @@
           "attachment": "die_027",
           "page": "pages/die_02.png",
           "rect": [
-            1485,
-            281,
+            994,
+            268,
             492,
-            196
+            195
           ],
           "offset": [
             91,
-            351
+            352
           ]
         },
         {
@@ -7651,8 +7651,8 @@
           "attachment": "die_028",
           "page": "pages/die_02.png",
           "rect": [
-            4,
-            509,
+            1490,
+            268,
             491,
             186
           ],
@@ -7667,8 +7667,8 @@
           "attachment": "die_029",
           "page": "pages/die_02.png",
           "rect": [
-            499,
-            509,
+            4,
+            486,
             491,
             177
           ],
@@ -7683,8 +7683,8 @@
           "attachment": "die_030",
           "page": "pages/die_02.png",
           "rect": [
-            994,
-            509,
+            499,
+            486,
             490,
             171
           ],
@@ -7699,8 +7699,8 @@
           "attachment": "die_031",
           "page": "pages/die_02.png",
           "rect": [
-            1488,
-            509,
+            993,
+            486,
             490,
             165
           ],
@@ -7715,8 +7715,8 @@
           "attachment": "die_032",
           "page": "pages/die_02.png",
           "rect": [
-            4,
-            699,
+            1487,
+            486,
             490,
             160
           ],
@@ -7731,8 +7731,8 @@
           "attachment": "die_033",
           "page": "pages/die_02.png",
           "rect": [
-            498,
-            699,
+            4,
+            667,
             491,
             156
           ],
@@ -7747,8 +7747,8 @@
           "attachment": "die_034",
           "page": "pages/die_02.png",
           "rect": [
-            993,
-            699,
+            499,
+            667,
             492,
             152
           ],
@@ -7763,8 +7763,8 @@
           "attachment": "die_035",
           "page": "pages/die_02.png",
           "rect": [
-            1489,
-            699,
+            995,
+            667,
             493,
             148
           ],
@@ -7779,8 +7779,8 @@
           "attachment": "die_036",
           "page": "pages/die_02.png",
           "rect": [
-            4,
-            863,
+            1492,
+            667,
             495,
             144
           ],
@@ -7795,14 +7795,14 @@
           "attachment": "die_037",
           "page": "pages/die_02.png",
           "rect": [
-            503,
-            863,
+            4,
+            827,
             496,
-            141
+            140
           ],
           "offset": [
             104,
-            404
+            405
           ]
         },
         {
@@ -7811,8 +7811,8 @@
           "attachment": "die_038",
           "page": "pages/die_02.png",
           "rect": [
-            1003,
-            863,
+            504,
+            827,
             498,
             138
           ],
@@ -7827,8 +7827,8 @@
           "attachment": "die_039",
           "page": "pages/die_02.png",
           "rect": [
-            1505,
-            863,
+            1006,
+            827,
             500,
             134
           ],
@@ -7843,8 +7843,8 @@
           "attachment": "die_040",
           "page": "pages/die_02.png",
           "rect": [
-            4,
-            1011,
+            1510,
+            827,
             500,
             133
           ],
@@ -7859,8 +7859,8 @@
           "attachment": "die_041",
           "page": "pages/die_02.png",
           "rect": [
-            508,
-            1011,
+            4,
+            971,
             502,
             130
           ],
@@ -7875,8 +7875,8 @@
           "attachment": "die_042",
           "page": "pages/die_02.png",
           "rect": [
-            1014,
-            1011,
+            510,
+            971,
             502,
             127
           ],
@@ -7891,8 +7891,8 @@
           "attachment": "die_043",
           "page": "pages/die_02.png",
           "rect": [
-            1520,
-            1011,
+            1016,
+            971,
             502,
             124
           ],
@@ -7907,8 +7907,8 @@
           "attachment": "die_044",
           "page": "pages/die_02.png",
           "rect": [
-            4,
-            1148,
+            1522,
+            971,
             502,
             122
           ],
@@ -7923,8 +7923,8 @@
           "attachment": "die_045",
           "page": "pages/die_02.png",
           "rect": [
-            510,
-            1148,
+            4,
+            1105,
             502,
             120
           ],
@@ -7939,8 +7939,8 @@
           "attachment": "die_046",
           "page": "pages/die_02.png",
           "rect": [
-            1016,
-            1148,
+            510,
+            1105,
             502,
             118
           ],
@@ -7955,8 +7955,8 @@
           "attachment": "die_047",
           "page": "pages/die_02.png",
           "rect": [
-            1522,
-            1148,
+            1016,
+            1105,
             502,
             117
           ],
@@ -7971,8 +7971,8 @@
           "attachment": "die_048",
           "page": "pages/die_02.png",
           "rect": [
-            4,
-            1274,
+            1522,
+            1105,
             502,
             116
           ],
@@ -7987,8 +7987,8 @@
           "attachment": "die_049",
           "page": "pages/die_02.png",
           "rect": [
-            510,
-            1274,
+            4,
+            1229,
             502,
             116
           ],
@@ -8003,8 +8003,8 @@
           "attachment": "die_050",
           "page": "pages/die_02.png",
           "rect": [
-            1016,
-            1274,
+            510,
+            1229,
             502,
             115
           ],
@@ -8019,8 +8019,8 @@
           "attachment": "die_051",
           "page": "pages/die_02.png",
           "rect": [
-            1522,
-            1274,
+            1016,
+            1229,
             502,
             115
           ],
@@ -8035,8 +8035,8 @@
           "attachment": "die_052",
           "page": "pages/die_02.png",
           "rect": [
-            4,
-            1394,
+            1522,
+            1229,
             502,
             115
           ],
@@ -8051,8 +8051,8 @@
           "attachment": "die_053",
           "page": "pages/die_02.png",
           "rect": [
-            510,
-            1394,
+            4,
+            1349,
             502,
             115
           ],
@@ -8067,8 +8067,8 @@
           "attachment": "die_054",
           "page": "pages/die_02.png",
           "rect": [
-            1016,
-            1394,
+            510,
+            1349,
             502,
             115
           ],
@@ -8083,8 +8083,8 @@
           "attachment": "die_055",
           "page": "pages/die_02.png",
           "rect": [
-            1522,
-            1394,
+            1016,
+            1349,
             502,
             115
           ],
@@ -8099,8 +8099,8 @@
           "attachment": "die_056",
           "page": "pages/die_02.png",
           "rect": [
-            4,
-            1513,
+            1522,
+            1349,
             502,
             115
           ],
@@ -8115,8 +8115,8 @@
           "attachment": "die_057",
           "page": "pages/die_02.png",
           "rect": [
-            510,
-            1513,
+            4,
+            1468,
             502,
             115
           ],
@@ -8131,8 +8131,8 @@
           "attachment": "die_058",
           "page": "pages/die_02.png",
           "rect": [
-            1016,
-            1513,
+            510,
+            1468,
             502,
             115
           ],
@@ -8147,8 +8147,8 @@
           "attachment": "die_059",
           "page": "pages/die_02.png",
           "rect": [
-            1522,
-            1513,
+            1016,
+            1468,
             502,
             115
           ],
@@ -8163,8 +8163,8 @@
           "attachment": "die_060",
           "page": "pages/die_02.png",
           "rect": [
-            4,
-            1632,
+            1522,
+            1468,
             502,
             115
           ],
@@ -8179,8 +8179,8 @@
           "attachment": "die_061",
           "page": "pages/die_02.png",
           "rect": [
-            510,
-            1632,
+            4,
+            1587,
             502,
             115
           ],
@@ -8195,8 +8195,8 @@
           "attachment": "die_062",
           "page": "pages/die_02.png",
           "rect": [
-            1016,
-            1632,
+            510,
+            1587,
             502,
             115
           ],
@@ -8211,8 +8211,8 @@
           "attachment": "die_063",
           "page": "pages/die_02.png",
           "rect": [
-            1522,
-            1632,
+            1016,
+            1587,
             502,
             114
           ],
@@ -8227,8 +8227,8 @@
           "attachment": "die_064",
           "page": "pages/die_02.png",
           "rect": [
-            4,
-            1751,
+            1522,
+            1587,
             502,
             114
           ],
@@ -8243,8 +8243,8 @@
           "attachment": "die_065",
           "page": "pages/die_02.png",
           "rect": [
-            510,
-            1751,
+            4,
+            1706,
             502,
             114
           ],
@@ -8259,8 +8259,8 @@
           "attachment": "die_065",
           "page": "pages/die_02.png",
           "rect": [
-            510,
-            1751,
+            4,
+            1706,
             502,
             114
           ],
@@ -8275,8 +8275,8 @@
           "attachment": "die_065",
           "page": "pages/die_02.png",
           "rect": [
-            510,
-            1751,
+            4,
+            1706,
             502,
             114
           ],
@@ -8291,8 +8291,8 @@
           "attachment": "die_065",
           "page": "pages/die_02.png",
           "rect": [
-            510,
-            1751,
+            4,
+            1706,
             502,
             114
           ],
@@ -8307,8 +8307,8 @@
           "attachment": "die_065",
           "page": "pages/die_02.png",
           "rect": [
-            510,
-            1751,
+            4,
+            1706,
             502,
             114
           ],
@@ -8323,8 +8323,8 @@
           "attachment": "die_065",
           "page": "pages/die_02.png",
           "rect": [
-            510,
-            1751,
+            4,
+            1706,
             502,
             114
           ],
@@ -8339,8 +8339,8 @@
           "attachment": "die_065",
           "page": "pages/die_02.png",
           "rect": [
-            510,
-            1751,
+            4,
+            1706,
             502,
             114
           ],
@@ -8355,8 +8355,8 @@
           "attachment": "die_065",
           "page": "pages/die_02.png",
           "rect": [
-            510,
-            1751,
+            4,
+            1706,
             502,
             114
           ],
@@ -8371,8 +8371,8 @@
           "attachment": "die_065",
           "page": "pages/die_02.png",
           "rect": [
-            510,
-            1751,
+            4,
+            1706,
             502,
             114
           ],
@@ -8387,8 +8387,8 @@
           "attachment": "die_065",
           "page": "pages/die_02.png",
           "rect": [
-            510,
-            1751,
+            4,
+            1706,
             502,
             114
           ],
@@ -8403,8 +8403,8 @@
           "attachment": "die_065",
           "page": "pages/die_02.png",
           "rect": [
-            510,
-            1751,
+            4,
+            1706,
             502,
             114
           ],
@@ -8419,8 +8419,8 @@
           "attachment": "die_065",
           "page": "pages/die_02.png",
           "rect": [
-            510,
-            1751,
+            4,
+            1706,
             502,
             114
           ],
@@ -8435,8 +8435,8 @@
           "attachment": "die_065",
           "page": "pages/die_02.png",
           "rect": [
-            510,
-            1751,
+            4,
+            1706,
             502,
             114
           ],
@@ -8451,8 +8451,8 @@
           "attachment": "die_065",
           "page": "pages/die_02.png",
           "rect": [
-            510,
-            1751,
+            4,
+            1706,
             502,
             114
           ],
@@ -8467,8 +8467,8 @@
           "attachment": "die_065",
           "page": "pages/die_02.png",
           "rect": [
-            510,
-            1751,
+            4,
+            1706,
             502,
             114
           ],
@@ -8483,8 +8483,8 @@
           "attachment": "die_065",
           "page": "pages/die_02.png",
           "rect": [
-            510,
-            1751,
+            4,
+            1706,
             502,
             114
           ],
@@ -8499,8 +8499,8 @@
           "attachment": "die_065",
           "page": "pages/die_02.png",
           "rect": [
-            510,
-            1751,
+            4,
+            1706,
             502,
             114
           ],
@@ -8513,7 +8513,7 @@
       "distinct_frames": 65
     },
     "idle_loop_wound": {
-      "label": "重创待机",
+      "label": "蓄力",
       "loop": true,
       "duration": 1.2,
       "frames": [
@@ -8525,12 +8525,12 @@
           "rect": [
             4,
             4,
-            508,
-            397
+            460,
+            400
           ],
           "offset": [
-            158,
-            150
+            264,
+            151
           ]
         },
         {
@@ -8539,14 +8539,14 @@
           "attachment": "idle_loop_wound_002",
           "page": "pages/idle_loop_wound_01.png",
           "rect": [
-            516,
+            468,
             4,
-            508,
-            397
+            460,
+            400
           ],
           "offset": [
-            158,
-            150
+            264,
+            151
           ]
         },
         {
@@ -8555,13 +8555,13 @@
           "attachment": "idle_loop_wound_003",
           "page": "pages/idle_loop_wound_01.png",
           "rect": [
-            1028,
+            932,
             4,
-            509,
-            397
+            460,
+            401
           ],
           "offset": [
-            158,
+            264,
             150
           ]
         },
@@ -8571,13 +8571,13 @@
           "attachment": "idle_loop_wound_004",
           "page": "pages/idle_loop_wound_01.png",
           "rect": [
+            1396,
             4,
-            405,
-            509,
-            397
+            460,
+            401
           ],
           "offset": [
-            158,
+            264,
             150
           ]
         },
@@ -8587,14 +8587,14 @@
           "attachment": "idle_loop_wound_005",
           "page": "pages/idle_loop_wound_01.png",
           "rect": [
-            517,
-            405,
-            509,
-            397
+            4,
+            409,
+            460,
+            400
           ],
           "offset": [
-            158,
-            150
+            264,
+            151
           ]
         },
         {
@@ -8603,14 +8603,14 @@
           "attachment": "idle_loop_wound_006",
           "page": "pages/idle_loop_wound_01.png",
           "rect": [
-            1030,
-            405,
-            510,
-            397
+            468,
+            409,
+            461,
+            399
           ],
           "offset": [
-            158,
-            150
+            263,
+            152
           ]
         },
         {
@@ -8619,14 +8619,14 @@
           "attachment": "idle_loop_wound_007",
           "page": "pages/idle_loop_wound_01.png",
           "rect": [
-            4,
-            806,
-            510,
-            398
+            933,
+            409,
+            462,
+            399
           ],
           "offset": [
-            158,
-            149
+            263,
+            152
           ]
         },
         {
@@ -8635,14 +8635,14 @@
           "attachment": "idle_loop_wound_008",
           "page": "pages/idle_loop_wound_01.png",
           "rect": [
-            518,
-            806,
-            511,
-            398
+            1399,
+            409,
+            462,
+            399
           ],
           "offset": [
-            158,
-            149
+            263,
+            153
           ]
         },
         {
@@ -8651,14 +8651,14 @@
           "attachment": "idle_loop_wound_009",
           "page": "pages/idle_loop_wound_01.png",
           "rect": [
-            1033,
-            806,
-            511,
-            398
+            4,
+            813,
+            463,
+            399
           ],
           "offset": [
-            158,
-            149
+            262,
+            153
           ]
         },
         {
@@ -8667,14 +8667,14 @@
           "attachment": "idle_loop_wound_010",
           "page": "pages/idle_loop_wound_01.png",
           "rect": [
-            4,
-            1208,
-            512,
-            398
+            471,
+            813,
+            463,
+            397
           ],
           "offset": [
-            158,
-            149
+            262,
+            154
           ]
         },
         {
@@ -8683,14 +8683,14 @@
           "attachment": "idle_loop_wound_011",
           "page": "pages/idle_loop_wound_01.png",
           "rect": [
-            520,
-            1208,
-            512,
+            938,
+            813,
+            464,
             398
           ],
           "offset": [
-            158,
-            149
+            262,
+            154
           ]
         },
         {
@@ -8699,14 +8699,14 @@
           "attachment": "idle_loop_wound_012",
           "page": "pages/idle_loop_wound_01.png",
           "rect": [
-            1036,
-            1208,
-            513,
-            398
+            1406,
+            813,
+            465,
+            397
           ],
           "offset": [
-            158,
-            149
+            261,
+            155
           ]
         },
         {
@@ -8716,13 +8716,13 @@
           "page": "pages/idle_loop_wound_01.png",
           "rect": [
             4,
-            1610,
-            513,
-            398
+            1216,
+            465,
+            396
           ],
           "offset": [
-            158,
-            149
+            261,
+            156
           ]
         },
         {
@@ -8731,14 +8731,14 @@
           "attachment": "idle_loop_wound_014",
           "page": "pages/idle_loop_wound_01.png",
           "rect": [
-            521,
-            1610,
-            514,
-            398
+            473,
+            1216,
+            467,
+            396
           ],
           "offset": [
-            158,
-            149
+            260,
+            156
           ]
         },
         {
@@ -8747,94 +8747,94 @@
           "attachment": "idle_loop_wound_015",
           "page": "pages/idle_loop_wound_01.png",
           "rect": [
-            1039,
-            1610,
-            515,
-            398
+            944,
+            1216,
+            467,
+            396
           ],
           "offset": [
-            158,
-            149
+            260,
+            157
           ]
         },
         {
           "frame": 16,
           "time": 0.25,
           "attachment": "idle_loop_wound_016",
-          "page": "pages/idle_loop_wound_02.png",
+          "page": "pages/idle_loop_wound_01.png",
           "rect": [
-            4,
-            4,
-            514,
-            398
+            1415,
+            1216,
+            468,
+            395
           ],
           "offset": [
-            158,
-            149
+            260,
+            158
           ]
         },
         {
           "frame": 17,
           "time": 0.266666667,
           "attachment": "idle_loop_wound_017",
-          "page": "pages/idle_loop_wound_02.png",
+          "page": "pages/idle_loop_wound_01.png",
           "rect": [
-            522,
             4,
-            515,
-            398
+            1616,
+            468,
+            394
           ],
           "offset": [
-            158,
-            149
+            260,
+            159
           ]
         },
         {
           "frame": 18,
           "time": 0.283333333,
           "attachment": "idle_loop_wound_018",
-          "page": "pages/idle_loop_wound_02.png",
+          "page": "pages/idle_loop_wound_01.png",
           "rect": [
-            1041,
-            4,
-            516,
-            399
+            476,
+            1616,
+            469,
+            393
           ],
           "offset": [
-            158,
-            148
+            259,
+            160
           ]
         },
         {
           "frame": 19,
           "time": 0.3,
           "attachment": "idle_loop_wound_019",
-          "page": "pages/idle_loop_wound_02.png",
+          "page": "pages/idle_loop_wound_01.png",
           "rect": [
-            4,
-            407,
-            516,
-            398
+            949,
+            1616,
+            469,
+            393
           ],
           "offset": [
-            158,
-            149
+            259,
+            160
           ]
         },
         {
           "frame": 20,
           "time": 0.316666667,
           "attachment": "idle_loop_wound_020",
-          "page": "pages/idle_loop_wound_02.png",
+          "page": "pages/idle_loop_wound_01.png",
           "rect": [
-            524,
-            407,
-            517,
-            399
+            1422,
+            1616,
+            470,
+            393
           ],
           "offset": [
-            158,
-            148
+            259,
+            161
           ]
         },
         {
@@ -8843,14 +8843,14 @@
           "attachment": "idle_loop_wound_021",
           "page": "pages/idle_loop_wound_02.png",
           "rect": [
-            1045,
-            407,
-            517,
-            399
+            4,
+            4,
+            470,
+            393
           ],
           "offset": [
-            158,
-            148
+            259,
+            161
           ]
         },
         {
@@ -8859,14 +8859,14 @@
           "attachment": "idle_loop_wound_022",
           "page": "pages/idle_loop_wound_02.png",
           "rect": [
+            478,
             4,
-            810,
-            517,
-            399
+            470,
+            394
           ],
           "offset": [
-            158,
-            148
+            259,
+            161
           ]
         },
         {
@@ -8875,14 +8875,14 @@
           "attachment": "idle_loop_wound_023",
           "page": "pages/idle_loop_wound_02.png",
           "rect": [
-            525,
-            810,
-            517,
-            399
+            952,
+            4,
+            470,
+            394
           ],
           "offset": [
-            158,
-            148
+            259,
+            161
           ]
         },
         {
@@ -8891,14 +8891,14 @@
           "attachment": "idle_loop_wound_024",
           "page": "pages/idle_loop_wound_02.png",
           "rect": [
-            1046,
-            810,
-            517,
-            399
+            1426,
+            4,
+            470,
+            394
           ],
           "offset": [
-            158,
-            148
+            259,
+            161
           ]
         },
         {
@@ -8908,13 +8908,13 @@
           "page": "pages/idle_loop_wound_02.png",
           "rect": [
             4,
-            1213,
-            517,
-            399
+            402,
+            469,
+            394
           ],
           "offset": [
-            158,
-            148
+            260,
+            161
           ]
         },
         {
@@ -8923,14 +8923,14 @@
           "attachment": "idle_loop_wound_026",
           "page": "pages/idle_loop_wound_02.png",
           "rect": [
-            525,
-            1213,
-            516,
-            399
+            477,
+            402,
+            468,
+            395
           ],
           "offset": [
-            158,
-            148
+            261,
+            161
           ]
         },
         {
@@ -8939,14 +8939,14 @@
           "attachment": "idle_loop_wound_027",
           "page": "pages/idle_loop_wound_02.png",
           "rect": [
-            1045,
-            1213,
-            516,
-            399
+            949,
+            402,
+            468,
+            395
           ],
           "offset": [
-            158,
-            148
+            261,
+            161
           ]
         },
         {
@@ -8955,14 +8955,14 @@
           "attachment": "idle_loop_wound_028",
           "page": "pages/idle_loop_wound_02.png",
           "rect": [
-            4,
-            1616,
-            516,
-            399
+            1421,
+            402,
+            468,
+            397
           ],
           "offset": [
-            158,
-            148
+            261,
+            160
           ]
         },
         {
@@ -8971,14 +8971,14 @@
           "attachment": "idle_loop_wound_029",
           "page": "pages/idle_loop_wound_02.png",
           "rect": [
-            524,
-            1616,
-            515,
-            399
+            4,
+            803,
+            467,
+            396
           ],
           "offset": [
-            158,
-            148
+            262,
+            161
           ]
         },
         {
@@ -8987,174 +8987,174 @@
           "attachment": "idle_loop_wound_030",
           "page": "pages/idle_loop_wound_02.png",
           "rect": [
-            1043,
-            1616,
-            514,
-            399
+            475,
+            803,
+            467,
+            397
           ],
           "offset": [
-            158,
-            148
+            262,
+            160
           ]
         },
         {
           "frame": 31,
           "time": 0.5,
           "attachment": "idle_loop_wound_031",
-          "page": "pages/idle_loop_wound_03.png",
+          "page": "pages/idle_loop_wound_02.png",
           "rect": [
-            4,
-            4,
-            514,
-            399
+            946,
+            803,
+            467,
+            398
           ],
           "offset": [
-            158,
-            148
+            262,
+            160
           ]
         },
         {
           "frame": 32,
           "time": 0.516666667,
           "attachment": "idle_loop_wound_032",
-          "page": "pages/idle_loop_wound_03.png",
+          "page": "pages/idle_loop_wound_02.png",
           "rect": [
-            522,
-            4,
-            514,
-            399
+            1417,
+            803,
+            466,
+            398
           ],
           "offset": [
-            158,
-            148
+            262,
+            160
           ]
         },
         {
           "frame": 33,
           "time": 0.533333333,
           "attachment": "idle_loop_wound_033",
-          "page": "pages/idle_loop_wound_03.png",
+          "page": "pages/idle_loop_wound_02.png",
           "rect": [
-            1040,
             4,
-            514,
-            399
+            1205,
+            467,
+            398
           ],
           "offset": [
-            158,
-            148
+            261,
+            160
           ]
         },
         {
           "frame": 34,
           "time": 0.55,
           "attachment": "idle_loop_wound_034",
-          "page": "pages/idle_loop_wound_03.png",
+          "page": "pages/idle_loop_wound_02.png",
           "rect": [
-            4,
-            407,
-            513,
-            399
+            475,
+            1205,
+            468,
+            398
           ],
           "offset": [
-            158,
-            148
+            260,
+            160
           ]
         },
         {
           "frame": 35,
           "time": 0.566666667,
           "attachment": "idle_loop_wound_035",
-          "page": "pages/idle_loop_wound_03.png",
+          "page": "pages/idle_loop_wound_02.png",
           "rect": [
-            521,
-            407,
-            512,
+            947,
+            1205,
+            468,
             399
           ],
           "offset": [
-            158,
-            148
+            260,
+            160
           ]
         },
         {
           "frame": 36,
           "time": 0.583333333,
           "attachment": "idle_loop_wound_036",
-          "page": "pages/idle_loop_wound_03.png",
+          "page": "pages/idle_loop_wound_02.png",
           "rect": [
-            1037,
-            407,
-            512,
+            1419,
+            1205,
+            468,
             399
           ],
           "offset": [
-            158,
-            148
+            260,
+            160
           ]
         },
         {
           "frame": 37,
           "time": 0.6,
           "attachment": "idle_loop_wound_037",
-          "page": "pages/idle_loop_wound_03.png",
+          "page": "pages/idle_loop_wound_02.png",
           "rect": [
             4,
-            810,
-            511,
+            1608,
+            468,
             399
           ],
           "offset": [
-            158,
-            148
+            260,
+            160
           ]
         },
         {
           "frame": 38,
           "time": 0.616666667,
           "attachment": "idle_loop_wound_038",
-          "page": "pages/idle_loop_wound_03.png",
+          "page": "pages/idle_loop_wound_02.png",
           "rect": [
-            519,
-            810,
-            511,
+            476,
+            1608,
+            468,
             399
           ],
           "offset": [
-            158,
-            148
+            260,
+            160
           ]
         },
         {
           "frame": 39,
           "time": 0.633333333,
           "attachment": "idle_loop_wound_039",
-          "page": "pages/idle_loop_wound_03.png",
+          "page": "pages/idle_loop_wound_02.png",
           "rect": [
-            1034,
-            810,
-            511,
+            948,
+            1608,
+            468,
             399
           ],
           "offset": [
-            158,
-            148
+            260,
+            160
           ]
         },
         {
           "frame": 40,
           "time": 0.65,
           "attachment": "idle_loop_wound_040",
-          "page": "pages/idle_loop_wound_03.png",
+          "page": "pages/idle_loop_wound_02.png",
           "rect": [
-            4,
-            1213,
-            510,
-            399
+            1420,
+            1608,
+            468,
+            398
           ],
           "offset": [
-            158,
-            148
+            260,
+            161
           ]
         },
         {
@@ -9163,14 +9163,14 @@
           "attachment": "idle_loop_wound_041",
           "page": "pages/idle_loop_wound_03.png",
           "rect": [
-            518,
-            1213,
-            510,
-            399
+            4,
+            4,
+            468,
+            398
           ],
           "offset": [
-            158,
-            148
+            260,
+            161
           ]
         },
         {
@@ -9179,14 +9179,14 @@
           "attachment": "idle_loop_wound_042",
           "page": "pages/idle_loop_wound_03.png",
           "rect": [
-            1032,
-            1213,
-            509,
+            476,
+            4,
+            468,
             398
           ],
           "offset": [
-            158,
-            149
+            260,
+            161
           ]
         },
         {
@@ -9195,14 +9195,14 @@
           "attachment": "idle_loop_wound_043",
           "page": "pages/idle_loop_wound_03.png",
           "rect": [
+            948,
             4,
-            1616,
-            509,
-            398
+            468,
+            397
           ],
           "offset": [
-            158,
-            149
+            260,
+            162
           ]
         },
         {
@@ -9211,14 +9211,14 @@
           "attachment": "idle_loop_wound_044",
           "page": "pages/idle_loop_wound_03.png",
           "rect": [
-            517,
-            1616,
-            508,
-            398
+            1420,
+            4,
+            467,
+            397
           ],
           "offset": [
-            158,
-            149
+            261,
+            162
           ]
         },
         {
@@ -9227,254 +9227,254 @@
           "attachment": "idle_loop_wound_045",
           "page": "pages/idle_loop_wound_03.png",
           "rect": [
-            1029,
-            1616,
-            508,
-            398
+            4,
+            406,
+            466,
+            395
           ],
           "offset": [
-            158,
-            149
+            262,
+            163
           ]
         },
         {
           "frame": 46,
           "time": 0.75,
           "attachment": "idle_loop_wound_046",
-          "page": "pages/idle_loop_wound_04.png",
+          "page": "pages/idle_loop_wound_03.png",
           "rect": [
-            4,
-            4,
-            507,
-            398
+            474,
+            406,
+            465,
+            395
           ],
           "offset": [
-            158,
-            149
+            263,
+            163
           ]
         },
         {
           "frame": 47,
           "time": 0.766666667,
           "attachment": "idle_loop_wound_047",
-          "page": "pages/idle_loop_wound_04.png",
+          "page": "pages/idle_loop_wound_03.png",
           "rect": [
-            515,
-            4,
-            507,
-            398
+            943,
+            406,
+            465,
+            393
           ],
           "offset": [
-            158,
-            149
+            263,
+            164
           ]
         },
         {
           "frame": 48,
           "time": 0.783333333,
           "attachment": "idle_loop_wound_048",
-          "page": "pages/idle_loop_wound_04.png",
+          "page": "pages/idle_loop_wound_03.png",
           "rect": [
-            1026,
-            4,
-            507,
-            398
+            1412,
+            406,
+            464,
+            392
           ],
           "offset": [
-            158,
-            149
+            263,
+            165
           ]
         },
         {
           "frame": 49,
           "time": 0.8,
           "attachment": "idle_loop_wound_049",
-          "page": "pages/idle_loop_wound_04.png",
+          "page": "pages/idle_loop_wound_03.png",
           "rect": [
-            1537,
             4,
-            506,
-            398
+            805,
+            464,
+            392
           ],
           "offset": [
-            158,
-            149
+            263,
+            165
           ]
         },
         {
           "frame": 50,
           "time": 0.816666667,
           "attachment": "idle_loop_wound_050",
-          "page": "pages/idle_loop_wound_04.png",
+          "page": "pages/idle_loop_wound_03.png",
           "rect": [
-            4,
-            406,
-            506,
-            398
+            472,
+            805,
+            465,
+            392
           ],
           "offset": [
-            158,
-            149
+            262,
+            164
           ]
         },
         {
           "frame": 51,
           "time": 0.833333333,
           "attachment": "idle_loop_wound_051",
-          "page": "pages/idle_loop_wound_04.png",
+          "page": "pages/idle_loop_wound_03.png",
           "rect": [
-            514,
-            406,
-            506,
-            397
+            941,
+            805,
+            464,
+            393
           ],
           "offset": [
-            158,
-            150
+            262,
+            163
           ]
         },
         {
           "frame": 52,
           "time": 0.85,
           "attachment": "idle_loop_wound_052",
-          "page": "pages/idle_loop_wound_04.png",
+          "page": "pages/idle_loop_wound_03.png",
           "rect": [
-            1024,
-            406,
-            506,
-            397
+            1409,
+            805,
+            464,
+            394
           ],
           "offset": [
-            158,
-            150
+            262,
+            162
           ]
         },
         {
           "frame": 53,
           "time": 0.866666667,
           "attachment": "idle_loop_wound_053",
-          "page": "pages/idle_loop_wound_04.png",
+          "page": "pages/idle_loop_wound_03.png",
           "rect": [
-            1534,
-            406,
-            506,
-            398
+            4,
+            1203,
+            464,
+            394
           ],
           "offset": [
-            158,
-            149
+            262,
+            161
           ]
         },
         {
           "frame": 54,
           "time": 0.883333333,
           "attachment": "idle_loop_wound_054",
-          "page": "pages/idle_loop_wound_04.png",
+          "page": "pages/idle_loop_wound_03.png",
           "rect": [
-            4,
-            808,
-            506,
-            397
+            472,
+            1203,
+            465,
+            395
           ],
           "offset": [
-            158,
-            150
+            261,
+            160
           ]
         },
         {
           "frame": 55,
           "time": 0.9,
           "attachment": "idle_loop_wound_055",
-          "page": "pages/idle_loop_wound_04.png",
+          "page": "pages/idle_loop_wound_03.png",
           "rect": [
-            514,
-            808,
-            505,
-            397
+            941,
+            1203,
+            464,
+            395
           ],
           "offset": [
-            158,
-            150
+            261,
+            159
           ]
         },
         {
           "frame": 56,
           "time": 0.916666667,
           "attachment": "idle_loop_wound_056",
-          "page": "pages/idle_loop_wound_04.png",
+          "page": "pages/idle_loop_wound_03.png",
           "rect": [
-            1023,
-            808,
-            505,
-            397
+            1409,
+            1203,
+            464,
+            396
           ],
           "offset": [
-            158,
-            150
+            261,
+            158
           ]
         },
         {
           "frame": 57,
           "time": 0.933333333,
           "attachment": "idle_loop_wound_057",
-          "page": "pages/idle_loop_wound_04.png",
+          "page": "pages/idle_loop_wound_03.png",
           "rect": [
-            1532,
-            808,
-            505,
-            397
+            4,
+            1603,
+            464,
+            396
           ],
           "offset": [
-            158,
-            150
+            261,
+            158
           ]
         },
         {
           "frame": 58,
           "time": 0.95,
           "attachment": "idle_loop_wound_058",
-          "page": "pages/idle_loop_wound_04.png",
+          "page": "pages/idle_loop_wound_03.png",
           "rect": [
-            4,
-            1209,
-            505,
-            397
+            472,
+            1603,
+            464,
+            396
           ],
           "offset": [
-            158,
-            150
+            261,
+            157
           ]
         },
         {
           "frame": 59,
           "time": 0.966666667,
           "attachment": "idle_loop_wound_059",
-          "page": "pages/idle_loop_wound_04.png",
+          "page": "pages/idle_loop_wound_03.png",
           "rect": [
-            513,
-            1209,
-            505,
-            396
+            940,
+            1603,
+            464,
+            397
           ],
           "offset": [
-            158,
-            151
+            261,
+            156
           ]
         },
         {
           "frame": 60,
           "time": 0.983333333,
           "attachment": "idle_loop_wound_060",
-          "page": "pages/idle_loop_wound_04.png",
+          "page": "pages/idle_loop_wound_03.png",
           "rect": [
-            1022,
-            1209,
-            505,
-            396
+            1408,
+            1603,
+            462,
+            398
           ],
           "offset": [
-            158,
-            151
+            262,
+            155
           ]
         },
         {
@@ -9483,14 +9483,14 @@
           "attachment": "idle_loop_wound_061",
           "page": "pages/idle_loop_wound_04.png",
           "rect": [
-            1531,
-            1209,
-            506,
-            396
+            4,
+            4,
+            462,
+            398
           ],
           "offset": [
-            158,
-            151
+            262,
+            155
           ]
         },
         {
@@ -9499,14 +9499,14 @@
           "attachment": "idle_loop_wound_062",
           "page": "pages/idle_loop_wound_04.png",
           "rect": [
+            470,
             4,
-            1610,
-            506,
-            396
+            462,
+            399
           ],
           "offset": [
-            158,
-            151
+            262,
+            153
           ]
         },
         {
@@ -9515,14 +9515,14 @@
           "attachment": "idle_loop_wound_063",
           "page": "pages/idle_loop_wound_04.png",
           "rect": [
-            514,
-            1610,
-            506,
-            396
+            936,
+            4,
+            461,
+            399
           ],
           "offset": [
-            158,
-            151
+            263,
+            153
           ]
         },
         {
@@ -9531,14 +9531,14 @@
           "attachment": "idle_loop_wound_064",
           "page": "pages/idle_loop_wound_04.png",
           "rect": [
-            1024,
-            1610,
-            506,
-            396
+            1401,
+            4,
+            461,
+            399
           ],
           "offset": [
-            158,
-            151
+            263,
+            153
           ]
         },
         {
@@ -9547,77 +9547,77 @@
           "attachment": "idle_loop_wound_065",
           "page": "pages/idle_loop_wound_04.png",
           "rect": [
-            1534,
-            1610,
-            507,
-            397
+            4,
+            407,
+            461,
+            400
           ],
           "offset": [
-            158,
-            150
+            263,
+            152
           ]
         },
         {
           "frame": 66,
           "time": 1.083333333,
           "attachment": "idle_loop_wound_066",
-          "page": "pages/idle_loop_wound_05.png",
+          "page": "pages/idle_loop_wound_04.png",
           "rect": [
-            4,
-            4,
-            507,
-            397
+            469,
+            407,
+            461,
+            399
           ],
           "offset": [
-            158,
-            150
+            263,
+            152
           ]
         },
         {
           "frame": 67,
           "time": 1.1,
           "attachment": "idle_loop_wound_067",
-          "page": "pages/idle_loop_wound_05.png",
+          "page": "pages/idle_loop_wound_04.png",
           "rect": [
-            515,
-            4,
-            507,
-            397
+            934,
+            407,
+            461,
+            400
           ],
           "offset": [
-            158,
-            150
+            263,
+            151
           ]
         },
         {
           "frame": 68,
           "time": 1.116666667,
           "attachment": "idle_loop_wound_068",
-          "page": "pages/idle_loop_wound_05.png",
+          "page": "pages/idle_loop_wound_04.png",
           "rect": [
-            1026,
-            4,
-            508,
-            397
+            1399,
+            407,
+            460,
+            400
           ],
           "offset": [
-            158,
-            150
+            264,
+            151
           ]
         },
         {
           "frame": 69,
           "time": 1.133333333,
           "attachment": "idle_loop_wound_069",
-          "page": "pages/idle_loop_wound_05.png",
+          "page": "pages/idle_loop_wound_04.png",
           "rect": [
             4,
-            405,
-            508,
-            397
+            811,
+            460,
+            401
           ],
           "offset": [
-            158,
+            264,
             150
           ]
         },
@@ -9625,15 +9625,15 @@
           "frame": 70,
           "time": 1.15,
           "attachment": "idle_loop_wound_070",
-          "page": "pages/idle_loop_wound_05.png",
+          "page": "pages/idle_loop_wound_04.png",
           "rect": [
-            516,
-            405,
-            508,
-            397
+            468,
+            811,
+            460,
+            401
           ],
           "offset": [
-            158,
+            264,
             150
           ]
         },
@@ -9641,16 +9641,16 @@
           "frame": 71,
           "time": 1.166666667,
           "attachment": "idle_loop_wound_071",
-          "page": "pages/idle_loop_wound_05.png",
+          "page": "pages/idle_loop_wound_04.png",
           "rect": [
-            1028,
-            405,
-            508,
-            397
+            932,
+            811,
+            460,
+            400
           ],
           "offset": [
-            158,
-            150
+            264,
+            151
           ]
         },
         {
@@ -9661,12 +9661,12 @@
           "rect": [
             4,
             4,
-            508,
-            397
+            460,
+            400
           ],
           "offset": [
-            158,
-            150
+            264,
+            151
           ]
         }
       ],
