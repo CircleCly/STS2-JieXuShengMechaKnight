@@ -48,16 +48,12 @@ function Copy-ResPath([string]$RepoPath, [string]$ResPath, [string]$DestPath) {
 }
 
 $importDir = Join-Path $mvp 'animations\monsters\mecha_knight'
-$modSource = Join-Path $mod 'source\animations\monsters\mecha_knight'
+$modSource = Join-Path $RepoRoot 'build\mod_source\animations\monsters\mecha_knight'
 $sourceReport = Get-Content -LiteralPath (Join-Path $modSource 'mod_skeleton_report.json') -Raw | ConvertFrom-Json
 $sourcePngs = @($sourceReport.pages)
+$spineFiles = @('mecha_knight.spine-json', 'mecha_knight.atlas')
 if ($Import) {
-    # Refresh import sources from canonical inputs, then run the editor
-    # import (spine editor DLL required; the repo only tracks the game DLL).
     New-Item -ItemType Directory -Path $importDir -Force | Out-Null
-    foreach ($f in @('mecha_knight.spine-json', 'mecha_knight.atlas')) {
-        Copy-Item -LiteralPath (Join-Path $modSource $f) -Destination (Join-Path $importDir $f) -Force
-    }
     foreach ($png in $sourcePngs) {
         Copy-Item -LiteralPath (Join-Path $modSource $png) -Destination (Join-Path $importDir $png) -Force
     }
@@ -73,9 +69,22 @@ if ($Import) {
     $gdextText = [IO.File]::ReadAllText($gdext)
     [IO.File]::WriteAllText($gdext, $gdextText.Replace('windows/libspine_godot.windows.template_release.x86_64.dll', 'windows/libspine_godot.windows.editor.x86_64.dll'), [Text.UTF8Encoding]::new($false))
     try {
-        Invoke-Godot 'Editor import' $mvp @('--import', '--quit')
+        # Spine needs the imported textures before it imports a new atlas.
+        Invoke-Godot 'Import textures and audio' $mvp @('--import', '--quit')
+        foreach ($file in $spineFiles) {
+            Copy-Item -LiteralPath (Join-Path $modSource $file) -Destination (Join-Path $importDir $file) -Force
+        }
+        Invoke-Godot 'Import Spine source' $mvp @('--import', '--quit')
     } finally {
         [IO.File]::WriteAllText($gdext, $gdextText, [Text.UTF8Encoding]::new($false))
+    }
+}
+foreach ($file in ($spineFiles + $sourcePngs)) {
+    $generatedFile = Join-Path $modSource $file
+    $importFile = Join-Path $importDir $file
+    if (-not (Test-Path -LiteralPath $importFile) -or
+        (Get-FileHash -LiteralPath $generatedFile).Hash -ne (Get-FileHash -LiteralPath $importFile).Hash) {
+        throw "Missing or stale Spine source in the import project: $file. Run stage_mod.ps1 -Import."
     }
 }
 $atlasRemap = Get-RemapPath (Join-Path $importDir 'mecha_knight.atlas.import')

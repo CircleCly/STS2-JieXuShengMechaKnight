@@ -11,7 +11,7 @@ script = ExtResource("1_0qwik")
 [node name="Visuals" type="SpineSprite" parent="."]
 unique_name_in_owner = true
 position = Vector2(29, -90)
-scale = Vector2(0.8, 0.8)
+scale = Vector2(0.9, 0.9)
 skeleton_data_res = ExtResource("5_ws8aa")
 preview_skin = "default"
 preview_animation = "idle_loop"
