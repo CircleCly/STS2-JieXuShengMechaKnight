@@ -1,0 +1,16 @@
+[remap]
+
+importer="spine.atlas"
+type="SpineAtlasResource"
+uid="uid://ccy2seqhyhtdn"
+path="res://.godot/imported/jie_xusheng.atlas-387b58c10ddd72ec72bbcfeed7948c4d.spatlas"
+
+[deps]
+
+source_file="res://assets/flipbook/study_3d/pack/jie_xusheng.atlas"
+dest_files=["res://.godot/imported/jie_xusheng.atlas-387b58c10ddd72ec72bbcfeed7948c4d.spatlas"]
+
+[params]
+
+normal_map_prefix="n"
+specular_map_prefix="s"

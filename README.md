@@ -12,30 +12,31 @@
 - [x] 按选定的冲刺 B、喝酒 B、跳劈 A 制作 Spine 4.2 JSON/atlas 和 Godot 原画对照预览。
 - [x] 补齐 9 个游戏动画名、挂点骨骼/槽位和事件，打包 mod PCK 并通过双 PCK 运行时验证。
 - [x] 新建整帧原画动画集：9 段、44 张全身绘画，并将游戏 Spine 源切换到逐帧整身绘制。
+- [x] 将 598 帧 Blender 侧视动画接入 Mod 资源构建流程。
 - [ ] 进游戏实机验证站位缩放、气泡位置和四招循环表现。
 
 ## 当前 MVP
 
-Godot 默认场景现为 `mvp/FlipbookStudy.tscn`，可用按钮、数字键、时间轴和速度滑块检查九段整帧原画动画；[九段预览页](mvp/assets/flipbook/full_set/index.html)和[整帧动画说明](mvp/assets/flipbook/full_set/README.md)列出了资源与限制。游戏 Mod 的 Spine 源由 `scripts/build_mod_skeleton.py` 从这套全身帧生成，保留游戏动画名、头部气泡锚点、特效挂点和语音事件；原拼接骨骼预览仍可从 `mvp/SpinePreviewer.tscn` 打开，作为对照。[Spine 资产和关节点编辑说明](mvp/assets/spine/xusheng/README.md)与[骨骼版视频](mvp/assets/spine/xusheng/previews/index.html)也继续保留。游戏内效果需重新导入并打包后才会改变。
+在 Godot 运行 `res://Flipbook3DStudy.tscn`，按 1–9 查看九段 Blender 侧视动画。每段以 60 FPS 播放，共 598 帧。[动作视频与说明](docs/xusheng-3d-study.md)
 
-60 FPS 版另有九段动作和 598 帧。火攻沿古锭刀点燃，再向左推出火浪。克隆仓库后，在浏览器打开预览页，或在 Godot 中运行 `res://Flipbook60.tscn` 逐帧检查。[60 FPS 预览页](mvp/assets/flipbook/full_set_60fps/pack/index.html) · [资源说明](mvp/assets/flipbook/full_set_60fps/README.md)
+Godot 的 `res://FlipbookStudy.tscn` 和 `res://Flipbook60.tscn` 提供原画预览。`res://SpinePreviewer.tscn` 提供拆件骨骼预览。[原画视频](mvp/assets/flipbook/full_set/index.html) · [60 FPS 原画视频](mvp/assets/flipbook/full_set_60fps/pack/index.html) · [拆件说明](mvp/assets/spine/xusheng/README.md)
 
 ## Mod 安装包
 
-`mod/` 目录按本机已验证的 Spine 纯视觉 mod 流程组织：`mod/source/` 为包含 9 个动画、游戏挂点和事件的整帧 Spine 源，由 `scripts/build_mod_skeleton.py` 从 MVP 全身原画生成；`mod/override/` 为同 uid 场景与骨架覆盖，`mod/tools/stage_mod.ps1` 负责导入、打包与安装。
+`stage_mod.ps1` 从 Blender 逐帧图集构建 Mod。脚本先在 `build/mod_source/` 生成 Spine 资源，再用 `mod/override/` 中的场景和骨架覆盖打包。生成器保留九个游戏动作名、头部与火焰挂点、槽位和五个语音事件。
+
+首次打包或更新图集后，使用带 Spine 4.2 扩展的 Godot 4.5.1，运行 `stage_mod.ps1 -Import`。脚本需要本地语音、游戏程序集和 PCK 构建工程。用 `-Godot` 和 `-BuilderProject` 指定本机路径。
 
 ```powershell
-# 打包 + 自检（_stage_ 与双 PCK 运行时验证）
+# 导入新图集、打包并校验
+powershell -NoProfile -ExecutionPolicy Bypass -File mod/tools/stage_mod.ps1 -Import
+# 使用已导入的图集重新打包
 powershell -NoProfile -ExecutionPolicy Bypass -File mod/tools/stage_mod.ps1
 # 安装到游戏 mods 目录（需先完全退出游戏）
 powershell -NoProfile -ExecutionPolicy Bypass -File mod/tools/stage_mod.ps1 -Install
 ```
 
-切换整帧源后首次打包，或新增图集页后，需要用带 Spine 编辑器 DLL 的流程导入新源（仓库默认只带游戏运行时 DLL，见 `scripts/install_spine_runtime.ps1`）：
-
-```powershell
-powershell -NoProfile -ExecutionPolicy Bypass -File mod/tools/stage_mod.ps1 -Import
-```
+打包完成后，在 `release/JieXushengMechaKnight/` 查看产物。使用游戏基础 PCK 和 Mod PCK 运行 `mod/tools/validate_mod_runtime.gd` 可检查资源覆盖与动作播放。
 
 ## SkinChanger 兼容说明
 

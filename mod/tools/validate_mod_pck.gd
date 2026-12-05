@@ -2,8 +2,12 @@ extends SceneTree
 
 # Usage: godot --headless --path <mvp project> --script res://mod/tools/validate_mod_pck.gd -- <mod pck path>
 # Checks staged file list, skeleton anim/bone/slot/event inventory and scene nodes.
-const EXPECTED_ANIMS := ["attack_cleave", "attack_flame", "charge", "die", "hurt",
-	"hurt_wound", "idle_loop", "idle_loop_wound", "wind_up"]
+const EXPECTED_FRAMES := {
+	"attack_cleave": 87, "attack_flame": 75, "charge": 43, "die": 81, "hurt": 35,
+	"hurt_wound": 41, "idle_loop": 72, "idle_loop_wound": 72, "wind_up": 92,
+}
+const EXPECTED_BONES := ["root", "head", "launch_flame_attach", "flame_thrower_attach"]
+const EXPECTED_SLOTS := ["actor", "engine_flame"]
 const EXPECTED_FILES := [
 	"res://animations/monsters/mecha_knight/mecha_knight_skel_data.tres",
 	"res://animations/monsters/mecha_knight/xusheng.spatlas",
@@ -48,21 +52,51 @@ func _initialize() -> void:
 		push_error("Staged spjson is not a Spine skeleton.")
 		quit(7)
 		return
-	var anims: Array = (parsed as Dictionary)["animations"].keys()
+	var skeleton: Dictionary = parsed
+	var animations: Dictionary = skeleton["animations"]
+	var anims := animations.keys()
 	anims.sort()
-	var expected := EXPECTED_ANIMS.duplicate()
+	var expected := EXPECTED_FRAMES.keys()
 	expected.sort()
 	if anims != expected:
 		push_error("Animation mismatch: %s" % str(anims))
 		quit(8)
 		return
+	var fps := int(skeleton.get("skeleton", {}).get("fps", 0))
+	if fps != 60:
+		push_error("Expected 60 FPS, got %d" % fps)
+		quit(8)
+		return
+	var bone_names: Array = skeleton["bones"].map(func(bone: Dictionary): return bone["name"])
+	var slot_names: Array = skeleton["slots"].map(func(slot: Dictionary): return slot["name"])
+	for bone in EXPECTED_BONES:
+		if bone not in bone_names:
+			push_error("Missing bone: " + bone)
+			quit(8)
+			return
+	for slot in EXPECTED_SLOTS:
+		if slot not in slot_names:
+			push_error("Missing slot: " + slot)
+			quit(8)
+			return
+	var total_frames := 0
+	for clip in anims:
+		var attachments: Array = animations[clip].get("slots", {}).get("actor", {}).get("attachment", [])
+		var count: int = EXPECTED_FRAMES[clip]
+		if attachments.size() != count + 1 or not is_equal_approx(float(attachments[-1]["time"]), float(count) / fps):
+			push_error("Frame count or duration mismatch: " + clip)
+			quit(8)
+			return
+		total_frames += count
+	var events: Dictionary = skeleton["events"]
 	for clip in EXPECTED_VOICE_EVENTS:
+		var event: String = EXPECTED_VOICE_EVENTS[clip]
 		var found := false
-		for key in (parsed as Dictionary)["animations"][clip].get("events", []):
-			if String(key.get("name", "")) == EXPECTED_VOICE_EVENTS[clip]:
+		for key in animations[clip].get("events", []):
+			if String(key.get("name", "")) == event:
 				found = true
-		if not found:
-			push_error("Missing voice event %s in %s" % [EXPECTED_VOICE_EVENTS[clip], clip])
+		if not found or not events.has(event):
+			push_error("Missing timeline event or declaration for %s in %s" % [event, clip])
 			quit(8)
 			return
 	var scene = load("res://scenes/creature_visuals/mecha_knight.tscn")
@@ -77,9 +111,10 @@ func _initialize() -> void:
 			quit(10)
 			return
 	var visuals := instance.get_node("%Visuals")
-	if visuals.get("skeleton_data_res") == null:
-		push_error("Visuals node has no skeleton_data_res.")
+	var data := visuals.get("skeleton_data_res") as SpineSkeletonDataResource
+	if data == null or not data.is_skeleton_data_loaded():
+		push_error("Visuals could not load the Spine skeleton and atlas.")
 		quit(11)
 		return
-	print("MOD_PCK_OK anims=%d files=%d" % [anims.size(), EXPECTED_FILES.size()])
+	print("MOD_PCK_OK anims=%d frames=%d files=%d" % [anims.size(), total_frames, EXPECTED_FILES.size()])
 	quit()
