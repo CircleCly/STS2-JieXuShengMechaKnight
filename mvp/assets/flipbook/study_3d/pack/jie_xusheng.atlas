@@ -1084,54 +1084,54 @@ wind_up_077
 wind_up_078
   rotate: false
   xy: 487,1546
-  size: 478,381
+  size: 477,381
   orig: 896,640
   offset: 225,93
   index: -1
 wind_up_079
   rotate: false
-  xy: 969,1546
-  size: 477,381
+  xy: 968,1546
+  size: 476,381
   orig: 896,640
   offset: 225,93
   index: -1
 wind_up_080
   rotate: false
-  xy: 1450,1546
-  size: 476,381
+  xy: 1448,1546
+  size: 474,381
   orig: 896,640
   offset: 225,93
   index: -1
 
 pages/wind_up_05.png
-size: 1913,1159
+size: 1945,1573
 format: RGBA8888
 filter: Linear,Linear
 repeat: none
 wind_up_081
   rotate: false
   xy: 4,4
-  size: 474,381
+  size: 473,381
   orig: 896,640
   offset: 225,93
   index: -1
 wind_up_082
   rotate: false
-  xy: 482,4
-  size: 474,381
+  xy: 481,4
+  size: 472,381
   orig: 896,640
   offset: 225,93
   index: -1
 wind_up_083
   rotate: false
-  xy: 960,4
-  size: 473,381
+  xy: 957,4
+  size: 472,381
   orig: 896,640
   offset: 225,93
   index: -1
 wind_up_084
   rotate: false
-  xy: 1437,4
+  xy: 1433,4
   size: 472,381
   orig: 896,640
   offset: 225,93
@@ -1139,617 +1139,624 @@ wind_up_084
 wind_up_085
   rotate: false
   xy: 4,389
-  size: 472,381
+  size: 499,378
   orig: 896,640
-  offset: 225,93
+  offset: 209,93
   index: -1
 wind_up_086
   rotate: false
-  xy: 480,389
-  size: 473,381
+  xy: 507,389
+  size: 534,371
   orig: 896,640
-  offset: 225,93
+  offset: 188,93
   index: -1
 wind_up_087
   rotate: false
-  xy: 957,389
-  size: 473,381
+  xy: 1045,389
+  size: 535,368
   orig: 896,640
-  offset: 225,93
+  offset: 192,93
   index: -1
 wind_up_088
   rotate: false
-  xy: 1434,389
-  size: 474,381
+  xy: 4,771
+  size: 514,372
   orig: 896,640
-  offset: 225,93
+  offset: 214,93
   index: -1
 wind_up_089
   rotate: false
-  xy: 4,774
-  size: 475,381
+  xy: 522,771
+  size: 487,374
   orig: 896,640
-  offset: 225,93
+  offset: 240,93
   index: -1
 wind_up_090
   rotate: false
-  xy: 483,774
-  size: 475,381
+  xy: 1013,771
+  size: 464,378
   orig: 896,640
-  offset: 225,93
+  offset: 261,91
   index: -1
 wind_up_091
   rotate: false
-  xy: 962,774
-  size: 475,381
+  xy: 1481,771
+  size: 460,394
   orig: 896,640
-  offset: 225,93
+  offset: 264,90
+  index: -1
+wind_up_092
+  rotate: false
+  xy: 4,1169
+  size: 460,400
+  orig: 896,640
+  offset: 264,89
   index: -1
 
 pages/attack_cleave_01.png
-size: 2014,1601
+size: 2026,1712
 format: RGBA8888
 filter: Linear,Linear
 repeat: none
 attack_cleave_001
   rotate: false
   xy: 4,4
-  size: 476,381
+  size: 460,400
   orig: 896,640
-  offset: 225,93
+  offset: 264,89
   index: -1
 attack_cleave_002
   rotate: false
-  xy: 484,4
-  size: 477,381
+  xy: 468,4
+  size: 460,397
   orig: 896,640
-  offset: 224,93
+  offset: 264,88
   index: -1
 attack_cleave_003
   rotate: false
-  xy: 965,4
-  size: 482,381
+  xy: 932,4
+  size: 459,386
   orig: 896,640
-  offset: 221,93
+  offset: 266,88
   index: -1
 attack_cleave_004
   rotate: false
-  xy: 1451,4
-  size: 489,381
+  xy: 1395,4
+  size: 472,387
   orig: 896,640
-  offset: 217,93
+  offset: 254,87
   index: -1
 attack_cleave_005
   rotate: false
-  xy: 4,389
-  size: 498,381
+  xy: 4,408
+  size: 487,390
   orig: 896,640
-  offset: 211,93
+  offset: 241,86
   index: -1
 attack_cleave_006
   rotate: false
-  xy: 506,389
-  size: 505,380
+  xy: 495,408
+  size: 500,394
   orig: 896,640
-  offset: 207,93
+  offset: 230,84
   index: -1
 attack_cleave_007
   rotate: false
-  xy: 1015,389
-  size: 513,380
+  xy: 999,408
+  size: 508,397
   orig: 896,640
-  offset: 201,93
+  offset: 223,83
   index: -1
 attack_cleave_008
   rotate: false
-  xy: 4,774
-  size: 521,379
+  xy: 1511,408
+  size: 511,397
   orig: 896,640
-  offset: 196,93
+  offset: 221,83
   index: -1
 attack_cleave_009
   rotate: false
-  xy: 529,774
-  size: 533,377
+  xy: 4,809
+  size: 514,388
   orig: 896,640
-  offset: 192,93
+  offset: 227,85
   index: -1
 attack_cleave_010
   rotate: false
-  xy: 1066,774
-  size: 545,372
+  xy: 522,809
+  size: 504,368
   orig: 896,640
-  offset: 187,93
+  offset: 245,91
   index: -1
 attack_cleave_011
   rotate: false
-  xy: 4,1157
-  size: 547,369
+  xy: 1030,809
+  size: 481,390
   orig: 896,640
-  offset: 186,93
+  offset: 268,93
   index: -1
 attack_cleave_012
   rotate: false
-  xy: 555,1157
-  size: 531,366
+  xy: 1515,809
+  size: 473,418
   orig: 896,640
-  offset: 203,93
+  offset: 275,93
   index: -1
 attack_cleave_013
   rotate: false
-  xy: 1090,1157
-  size: 487,388
+  xy: 4,1231
+  size: 469,440
   orig: 896,640
-  offset: 248,93
+  offset: 275,93
   index: -1
 attack_cleave_014
   rotate: false
-  xy: 1581,1157
-  size: 429,440
+  xy: 477,1231
+  size: 467,456
   orig: 896,640
-  offset: 308,93
+  offset: 274,93
   index: -1
-
-pages/attack_cleave_02.png
-size: 2029,1751
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
 attack_cleave_015
   rotate: false
-  xy: 4,4
-  size: 394,464
+  xy: 948,1231
+  size: 466,468
   orig: 896,640
-  offset: 345,93
+  offset: 273,93
   index: -1
 attack_cleave_016
   rotate: false
-  xy: 402,4
-  size: 397,470
+  xy: 1418,1231
+  size: 466,477
   orig: 896,640
-  offset: 344,93
-  index: -1
-attack_cleave_017
-  rotate: false
-  xy: 803,4
-  size: 400,467
-  orig: 896,640
-  offset: 342,94
-  index: -1
-attack_cleave_018
-  rotate: false
-  xy: 1207,4
-  size: 404,461
-  orig: 896,640
-  offset: 338,96
-  index: -1
-attack_cleave_019
-  rotate: false
-  xy: 1615,4
-  size: 410,457
-  orig: 896,640
-  offset: 333,98
-  index: -1
-attack_cleave_020
-  rotate: false
-  xy: 4,478
-  size: 414,456
-  orig: 896,640
-  offset: 328,99
-  index: -1
-attack_cleave_021
-  rotate: false
-  xy: 422,478
-  size: 420,456
-  orig: 896,640
-  offset: 322,100
-  index: -1
-attack_cleave_022
-  rotate: false
-  xy: 846,478
-  size: 426,453
-  orig: 896,640
-  offset: 317,103
-  index: -1
-attack_cleave_023
-  rotate: false
-  xy: 1276,478
-  size: 431,442
-  orig: 896,640
-  offset: 312,110
-  index: -1
-attack_cleave_024
-  rotate: false
-  xy: 4,938
-  size: 432,425
-  orig: 896,640
-  offset: 308,121
-  index: -1
-attack_cleave_025
-  rotate: false
-  xy: 440,938
-  size: 430,405
-  orig: 896,640
-  offset: 305,133
-  index: -1
-attack_cleave_026
-  rotate: false
-  xy: 874,938
-  size: 426,386
-  orig: 896,640
-  offset: 303,143
-  index: -1
-attack_cleave_027
-  rotate: false
-  xy: 1304,938
-  size: 423,376
-  orig: 896,640
-  offset: 302,147
-  index: -1
-attack_cleave_028
-  rotate: false
-  xy: 4,1367
-  size: 422,378
-  orig: 896,640
-  offset: 302,147
-  index: -1
-attack_cleave_029
-  rotate: false
-  xy: 430,1367
-  size: 421,380
-  orig: 896,640
-  offset: 302,147
-  index: -1
-attack_cleave_030
-  rotate: false
-  xy: 855,1367
-  size: 419,380
-  orig: 896,640
-  offset: 302,147
-  index: -1
-attack_cleave_031
-  rotate: false
-  xy: 1278,1367
-  size: 420,380
-  orig: 896,640
-  offset: 302,147
+  offset: 273,93
   index: -1
 
-pages/attack_cleave_03.png
-size: 2004,1743
+pages/attack_cleave_02.png
+size: 1945,1707
 format: RGBA8888
 filter: Linear,Linear
 repeat: none
-attack_cleave_032
+attack_cleave_017
   rotate: false
   xy: 4,4
-  size: 425,411
+  size: 467,480
   orig: 896,640
-  offset: 302,147
+  offset: 272,94
   index: -1
+attack_cleave_018
+  rotate: false
+  xy: 475,4
+  size: 470,476
+  orig: 896,640
+  offset: 270,97
+  index: -1
+attack_cleave_019
+  rotate: false
+  xy: 949,4
+  size: 472,468
+  orig: 896,640
+  offset: 268,100
+  index: -1
+attack_cleave_020
+  rotate: false
+  xy: 1425,4
+  size: 474,456
+  orig: 896,640
+  offset: 266,105
+  index: -1
+attack_cleave_021
+  rotate: false
+  xy: 4,488
+  size: 477,445
+  orig: 896,640
+  offset: 264,111
+  index: -1
+attack_cleave_022
+  rotate: false
+  xy: 485,488
+  size: 482,433
+  orig: 896,640
+  offset: 261,119
+  index: -1
+attack_cleave_023
+  rotate: false
+  xy: 971,488
+  size: 483,419
+  orig: 896,640
+  offset: 260,132
+  index: -1
+attack_cleave_024
+  rotate: false
+  xy: 1458,488
+  size: 483,402
+  orig: 896,640
+  offset: 258,149
+  index: -1
+attack_cleave_025
+  rotate: false
+  xy: 4,937
+  size: 478,384
+  orig: 896,640
+  offset: 258,168
+  index: -1
+attack_cleave_026
+  rotate: false
+  xy: 486,937
+  size: 472,376
+  orig: 896,640
+  offset: 257,187
+  index: -1
+attack_cleave_027
+  rotate: false
+  xy: 962,937
+  size: 469,372
+  orig: 896,640
+  offset: 256,203
+  index: -1
+attack_cleave_028
+  rotate: false
+  xy: 1435,937
+  size: 469,372
+  orig: 896,640
+  offset: 255,214
+  index: -1
+attack_cleave_029
+  rotate: false
+  xy: 4,1325
+  size: 469,375
+  orig: 896,640
+  offset: 254,220
+  index: -1
+attack_cleave_030
+  rotate: false
+  xy: 477,1325
+  size: 469,377
+  orig: 896,640
+  offset: 253,221
+  index: -1
+attack_cleave_031
+  rotate: false
+  xy: 950,1325
+  size: 469,377
+  orig: 896,640
+  offset: 252,220
+  index: -1
+attack_cleave_032
+  rotate: false
+  xy: 1423,1325
+  size: 472,378
+  orig: 896,640
+  offset: 250,216
+  index: -1
+
+pages/attack_cleave_03.png
+size: 1960,1673
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
 attack_cleave_033
   rotate: false
-  xy: 433,4
-  size: 429,443
+  xy: 4,4
+  size: 474,375
   orig: 896,640
-  offset: 302,147
+  offset: 248,211
   index: -1
 attack_cleave_034
   rotate: false
-  xy: 866,4
-  size: 438,466
+  xy: 482,4
+  size: 480,372
   orig: 896,640
-  offset: 298,147
+  offset: 246,205
   index: -1
 attack_cleave_035
   rotate: false
-  xy: 1308,4
-  size: 448,476
+  xy: 966,4
+  size: 488,369
   orig: 896,640
-  offset: 291,145
+  offset: 243,199
   index: -1
 attack_cleave_036
   rotate: false
-  xy: 4,484
-  size: 454,467
+  xy: 1458,4
+  size: 498,368
   orig: 896,640
-  offset: 287,140
+  offset: 240,189
   index: -1
 attack_cleave_037
   rotate: false
-  xy: 462,484
-  size: 458,437
+  xy: 4,383
+  size: 506,400
   orig: 896,640
-  offset: 284,131
+  offset: 237,175
   index: -1
 attack_cleave_038
   rotate: false
-  xy: 924,484
-  size: 514,402
+  xy: 514,383
+  size: 509,460
   orig: 896,640
-  offset: 224,119
+  offset: 236,153
   index: -1
 attack_cleave_039
   rotate: false
-  xy: 1442,484
-  size: 558,403
+  xy: 1027,383
+  size: 509,438
   orig: 896,640
-  offset: 175,108
+  offset: 237,133
   index: -1
 attack_cleave_040
   rotate: false
-  xy: 4,955
-  size: 579,396
+  xy: 4,847
+  size: 548,399
   orig: 896,640
-  offset: 152,102
+  offset: 197,117
   index: -1
 attack_cleave_041
   rotate: false
-  xy: 587,955
-  size: 574,389
+  xy: 556,847
+  size: 571,407
   orig: 896,640
-  offset: 154,98
+  offset: 149,104
   index: -1
 attack_cleave_042
   rotate: false
-  xy: 1165,955
-  size: 556,386
+  xy: 1131,847
+  size: 555,410
   orig: 896,640
-  offset: 168,94
+  offset: 156,81
   index: -1
 attack_cleave_043
   rotate: false
-  xy: 4,1355
-  size: 545,383
+  xy: 4,1261
+  size: 543,408
   orig: 896,640
-  offset: 177,93
+  offset: 167,70
   index: -1
 attack_cleave_044
   rotate: false
-  xy: 553,1355
-  size: 543,383
+  xy: 551,1261
+  size: 541,405
   orig: 896,640
-  offset: 178,93
+  offset: 167,70
   index: -1
 attack_cleave_045
   rotate: false
-  xy: 1100,1355
-  size: 542,384
+  xy: 1096,1261
+  size: 537,399
   orig: 896,640
-  offset: 179,93
+  offset: 168,73
   index: -1
 
 pages/attack_cleave_04.png
-size: 1635,1968
+size: 1635,1925
 format: RGBA8888
 filter: Linear,Linear
 repeat: none
 attack_cleave_046
   rotate: false
   xy: 4,4
-  size: 540,386
+  size: 533,395
   orig: 896,640
-  offset: 180,93
+  offset: 169,75
   index: -1
 attack_cleave_047
   rotate: false
-  xy: 548,4
-  size: 540,387
+  xy: 541,4
+  size: 531,392
   orig: 896,640
-  offset: 180,93
+  offset: 170,78
   index: -1
 attack_cleave_048
   rotate: false
-  xy: 1092,4
-  size: 539,388
+  xy: 1076,4
+  size: 533,392
   orig: 896,640
-  offset: 181,93
+  offset: 171,80
   index: -1
 attack_cleave_049
   rotate: false
-  xy: 4,396
-  size: 539,390
+  xy: 4,403
+  size: 538,391
   orig: 896,640
-  offset: 181,93
+  offset: 172,83
   index: -1
 attack_cleave_050
   rotate: false
-  xy: 547,396
-  size: 537,391
+  xy: 546,403
+  size: 540,389
   orig: 896,640
-  offset: 182,93
+  offset: 175,86
   index: -1
 attack_cleave_051
   rotate: false
-  xy: 1088,396
-  size: 536,392
+  xy: 1090,403
+  size: 541,387
   orig: 896,640
-  offset: 183,93
+  offset: 177,88
   index: -1
 attack_cleave_052
   rotate: false
-  xy: 4,792
-  size: 534,392
+  xy: 4,798
+  size: 540,382
   orig: 896,640
-  offset: 185,93
+  offset: 179,90
   index: -1
 attack_cleave_053
   rotate: false
-  xy: 542,792
-  size: 531,391
+  xy: 548,798
+  size: 538,376
   orig: 896,640
-  offset: 187,93
+  offset: 182,93
   index: -1
 attack_cleave_054
   rotate: false
-  xy: 1077,792
-  size: 528,390
+  xy: 1090,798
+  size: 533,373
   orig: 896,640
-  offset: 189,93
+  offset: 186,93
   index: -1
 attack_cleave_055
   rotate: false
-  xy: 4,1188
-  size: 526,388
+  xy: 4,1184
+  size: 529,370
   orig: 896,640
-  offset: 191,93
+  offset: 189,93
   index: -1
 attack_cleave_056
   rotate: false
-  xy: 534,1188
-  size: 522,386
+  xy: 537,1184
+  size: 525,367
   orig: 896,640
-  offset: 193,93
+  offset: 192,93
   index: -1
 attack_cleave_057
   rotate: false
-  xy: 1060,1188
-  size: 518,385
+  xy: 1066,1184
+  size: 520,364
   orig: 896,640
-  offset: 197,93
+  offset: 196,93
   index: -1
 attack_cleave_058
   rotate: false
-  xy: 4,1580
-  size: 516,384
+  xy: 4,1558
+  size: 517,363
   orig: 896,640
   offset: 199,93
   index: -1
 attack_cleave_059
   rotate: false
-  xy: 524,1580
-  size: 513,383
+  xy: 525,1558
+  size: 514,362
   orig: 896,640
   offset: 202,93
   index: -1
 attack_cleave_060
   rotate: false
-  xy: 1041,1580
-  size: 512,383
+  xy: 1043,1558
+  size: 513,362
   orig: 896,640
-  offset: 204,93
+  offset: 203,93
   index: -1
 
 pages/attack_cleave_05.png
-size: 2040,1928
+size: 2040,1909
 format: RGBA8888
 filter: Linear,Linear
 repeat: none
 attack_cleave_061
   rotate: false
   xy: 4,4
-  size: 512,383
+  size: 513,363
   orig: 896,640
   offset: 204,93
   index: -1
 attack_cleave_062
   rotate: false
-  xy: 520,4
-  size: 513,382
+  xy: 521,4
+  size: 513,366
   orig: 896,640
   offset: 204,93
   index: -1
 attack_cleave_063
   rotate: false
-  xy: 1037,4
-  size: 515,381
+  xy: 1038,4
+  size: 514,368
   orig: 896,640
-  offset: 203,93
+  offset: 204,93
   index: -1
 attack_cleave_064
   rotate: false
-  xy: 4,391
-  size: 516,380
+  xy: 4,376
+  size: 514,371
   orig: 896,640
   offset: 203,93
   index: -1
 attack_cleave_065
   rotate: false
-  xy: 524,391
-  size: 517,378
+  xy: 522,376
+  size: 516,373
   orig: 896,640
-  offset: 201,93
+  offset: 202,93
   index: -1
 attack_cleave_066
   rotate: false
-  xy: 1045,391
-  size: 518,377
+  xy: 1042,376
+  size: 516,376
   orig: 896,640
-  offset: 200,93
+  offset: 201,93
   index: -1
 attack_cleave_067
   rotate: false
-  xy: 4,775
-  size: 517,377
+  xy: 4,756
+  size: 516,377
   orig: 896,640
   offset: 200,93
   index: -1
 attack_cleave_068
   rotate: false
-  xy: 525,775
-  size: 517,378
+  xy: 524,756
+  size: 516,378
   orig: 896,640
   offset: 199,93
   index: -1
 attack_cleave_069
   rotate: false
-  xy: 1046,775
+  xy: 1044,756
   size: 515,379
   orig: 896,640
   offset: 199,93
   index: -1
 attack_cleave_070
   rotate: false
-  xy: 4,1158
+  xy: 4,1139
   size: 513,379
   orig: 896,640
   offset: 200,93
   index: -1
 attack_cleave_071
   rotate: false
-  xy: 521,1158
+  xy: 521,1139
   size: 508,380
   orig: 896,640
   offset: 202,93
   index: -1
 attack_cleave_072
   rotate: false
-  xy: 1033,1158
+  xy: 1033,1139
   size: 503,380
   orig: 896,640
   offset: 204,93
   index: -1
 attack_cleave_073
   rotate: false
-  xy: 1540,1158
+  xy: 1540,1139
   size: 496,380
   orig: 896,640
   offset: 208,93
   index: -1
 attack_cleave_074
   rotate: false
-  xy: 4,1542
+  xy: 4,1523
   size: 490,381
   orig: 896,640
   offset: 211,93
   index: -1
 attack_cleave_075
   rotate: false
-  xy: 498,1542
+  xy: 498,1523
   size: 483,381
   orig: 896,640
   offset: 215,93
   index: -1
 attack_cleave_076
   rotate: false
-  xy: 985,1542
-  size: 477,381
+  xy: 985,1523
+  size: 476,381
   orig: 896,640
   offset: 219,93
   index: -1
 attack_cleave_077
   rotate: false
-  xy: 1466,1542
+  xy: 1465,1523
   size: 472,382
   orig: 896,640
   offset: 222,93
@@ -1820,6 +1827,13 @@ attack_cleave_086
   rotate: false
   xy: 4,776
   size: 475,381
+  orig: 896,640
+  offset: 225,93
+  index: -1
+attack_cleave_087
+  rotate: false
+  xy: 483,776
+  size: 476,381
   orig: 896,640
   offset: 225,93
   index: -1
@@ -3074,34 +3088,34 @@ hurt_wound_019
   index: -1
 
 pages/hurt_wound_02.png
-size: 2040,1656
+size: 2026,1658
 format: RGBA8888
 filter: Linear,Linear
 repeat: none
 hurt_wound_020
   rotate: false
   xy: 4,4
-  size: 486,398
+  size: 486,399
   orig: 896,640
   offset: 127,93
   index: -1
 hurt_wound_021
   rotate: false
   xy: 494,4
-  size: 490,399
+  size: 491,400
   orig: 896,640
   offset: 129,93
   index: -1
 hurt_wound_022
   rotate: false
-  xy: 988,4
-  size: 493,401
+  xy: 989,4
+  size: 495,400
   orig: 896,640
-  offset: 132,93
+  offset: 131,93
   index: -1
 hurt_wound_023
   rotate: false
-  xy: 1485,4
+  xy: 1488,4
   size: 498,402
   orig: 896,640
   offset: 134,93
@@ -3116,1119 +3130,1113 @@ hurt_wound_024
 hurt_wound_025
   rotate: false
   xy: 508,410
-  size: 502,406
+  size: 501,406
   orig: 896,640
   offset: 140,93
   index: -1
 hurt_wound_026
   rotate: false
-  xy: 1014,410
-  size: 504,408
+  xy: 1013,410
+  size: 502,408
   orig: 896,640
   offset: 143,93
   index: -1
 hurt_wound_027
   rotate: false
-  xy: 1522,410
-  size: 504,410
+  xy: 1519,410
+  size: 503,410
   orig: 896,640
-  offset: 147,93
+  offset: 146,93
   index: -1
 hurt_wound_028
   rotate: false
   xy: 4,824
-  size: 505,411
+  size: 501,411
   orig: 896,640
   offset: 150,93
   index: -1
 hurt_wound_029
   rotate: false
-  xy: 513,824
-  size: 506,411
+  xy: 509,824
+  size: 501,412
   orig: 896,640
-  offset: 154,93
+  offset: 153,93
   index: -1
 hurt_wound_030
   rotate: false
-  xy: 1023,824
-  size: 504,412
+  xy: 1014,824
+  size: 501,413
   orig: 896,640
-  offset: 158,93
+  offset: 156,93
   index: -1
 hurt_wound_031
   rotate: false
-  xy: 1531,824
-  size: 505,412
+  xy: 1519,824
+  size: 499,413
   orig: 896,640
   offset: 160,93
   index: -1
 hurt_wound_032
   rotate: false
-  xy: 4,1240
-  size: 504,412
+  xy: 4,1241
+  size: 499,413
   orig: 896,640
   offset: 163,93
   index: -1
 hurt_wound_033
   rotate: false
-  xy: 512,1240
-  size: 504,412
+  xy: 507,1241
+  size: 500,412
   orig: 896,640
-  offset: 164,93
+  offset: 166,93
   index: -1
 hurt_wound_034
   rotate: false
-  xy: 1020,1240
-  size: 504,410
+  xy: 1011,1241
+  size: 499,410
   orig: 896,640
-  offset: 165,93
+  offset: 170,93
   index: -1
 hurt_wound_035
   rotate: false
-  xy: 1528,1240
-  size: 504,408
+  xy: 1514,1241
+  size: 500,407
   orig: 896,640
-  offset: 164,93
+  offset: 174,93
   index: -1
 
 pages/hurt_wound_03.png
-size: 2045,816
+size: 1961,816
 format: RGBA8888
 filter: Linear,Linear
 repeat: none
 hurt_wound_036
   rotate: false
   xy: 4,4
-  size: 504,406
+  size: 501,404
   orig: 896,640
-  offset: 164,93
+  offset: 182,93
   index: -1
 hurt_wound_037
   rotate: false
-  xy: 512,4
-  size: 506,404
+  xy: 509,4
+  size: 495,398
   orig: 896,640
-  offset: 162,93
+  offset: 199,93
   index: -1
 hurt_wound_038
   rotate: false
-  xy: 1022,4
-  size: 507,401
+  xy: 1008,4
+  size: 481,392
   orig: 896,640
-  offset: 160,93
+  offset: 224,92
   index: -1
 hurt_wound_039
   rotate: false
-  xy: 1533,4
-  size: 508,400
+  xy: 1493,4
+  size: 464,387
   orig: 896,640
-  offset: 159,93
+  offset: 251,91
   index: -1
 hurt_wound_040
   rotate: false
-  xy: 4,414
-  size: 509,398
+  xy: 4,412
+  size: 457,392
   orig: 896,640
-  offset: 158,93
+  offset: 264,90
   index: -1
 hurt_wound_041
   rotate: false
-  xy: 517,414
-  size: 508,397
+  xy: 465,412
+  size: 460,400
   orig: 896,640
-  offset: 158,93
+  offset: 264,89
   index: -1
 
 pages/die_01.png
-size: 2030,1966
+size: 2035,1960
 format: RGBA8888
 filter: Linear,Linear
 repeat: none
 die_001
   rotate: false
   xy: 4,4
-  size: 508,397
+  size: 460,400
   orig: 896,640
-  offset: 158,93
+  offset: 264,89
   index: -1
 die_002
   rotate: false
-  xy: 516,4
-  size: 509,399
+  xy: 468,4
+  size: 458,385
   orig: 896,640
-  offset: 158,93
+  offset: 263,90
   index: -1
 die_003
   rotate: false
-  xy: 1029,4
-  size: 507,404
+  xy: 930,4
+  size: 485,393
   orig: 896,640
-  offset: 159,93
+  offset: 227,91
   index: -1
 die_004
   rotate: false
-  xy: 4,412
-  size: 505,409
+  xy: 1419,4
+  size: 512,403
   orig: 896,640
-  offset: 161,93
+  offset: 188,92
   index: -1
 die_005
   rotate: false
-  xy: 513,412
-  size: 503,413
+  xy: 4,411
+  size: 518,412
   orig: 896,640
-  offset: 163,93
+  offset: 168,93
   index: -1
 die_006
   rotate: false
-  xy: 1020,412
-  size: 502,416
+  xy: 526,411
+  size: 506,417
   orig: 896,640
-  offset: 163,93
+  offset: 167,93
   index: -1
 die_007
   rotate: false
-  xy: 1526,412
-  size: 500,415
+  xy: 1036,411
+  size: 497,415
   orig: 896,640
-  offset: 163,93
+  offset: 166,93
   index: -1
 die_008
   rotate: false
-  xy: 4,832
-  size: 500,411
+  xy: 1537,411
+  size: 494,410
   orig: 896,640
-  offset: 161,93
+  offset: 162,93
   index: -1
 die_009
   rotate: false
-  xy: 508,832
-  size: 500,405
+  xy: 4,832
+  size: 494,404
   orig: 896,640
-  offset: 156,95
+  offset: 155,92
   index: -1
 die_010
   rotate: false
-  xy: 1012,832
-  size: 502,396
+  xy: 502,832
+  size: 495,402
   orig: 896,640
-  offset: 148,97
+  offset: 147,87
   index: -1
 die_011
   rotate: false
-  xy: 1518,832
-  size: 503,389
+  xy: 1001,832
+  size: 496,399
   orig: 896,640
-  offset: 139,97
+  offset: 138,82
   index: -1
 die_012
   rotate: false
-  xy: 4,1247
-  size: 503,379
+  xy: 1501,832
+  size: 498,397
   orig: 896,640
-  offset: 130,97
+  offset: 128,75
   index: -1
 die_013
   rotate: false
-  xy: 511,1247
-  size: 504,370
+  xy: 4,1240
+  size: 499,395
   orig: 896,640
-  offset: 120,97
+  offset: 119,68
   index: -1
 die_014
   rotate: false
-  xy: 1019,1247
-  size: 502,359
+  xy: 507,1240
+  size: 499,392
   orig: 896,640
-  offset: 111,96
+  offset: 110,60
   index: -1
 die_015
   rotate: false
-  xy: 1525,1247
-  size: 499,346
+  xy: 1010,1240
+  size: 498,345
   orig: 896,640
-  offset: 103,96
+  offset: 102,96
   index: -1
 die_016
   rotate: false
-  xy: 4,1630
-  size: 498,332
+  xy: 1512,1240
+  size: 497,332
   orig: 896,640
   offset: 96,96
   index: -1
 die_017
   rotate: false
-  xy: 506,1630
+  xy: 4,1639
   size: 497,317
   orig: 896,640
   offset: 91,97
   index: -1
 die_018
   rotate: false
-  xy: 1007,1630
-  size: 494,302
+  xy: 505,1639
+  size: 494,303
   orig: 896,640
   offset: 89,97
   index: -1
 die_019
   rotate: false
-  xy: 1505,1630
+  xy: 1003,1639
   size: 491,288
   orig: 896,640
   offset: 87,98
   index: -1
-
-pages/die_02.png
-size: 2028,1869
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
 die_020
   rotate: false
-  xy: 4,4
-  size: 487,273
+  xy: 1498,1639
+  size: 487,274
   orig: 896,640
   offset: 85,98
   index: -1
+
+pages/die_02.png
+size: 2028,1824
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
 die_021
   rotate: false
-  xy: 495,4
-  size: 482,259
+  xy: 4,4
+  size: 483,260
   orig: 896,640
   offset: 84,99
   index: -1
 die_022
   rotate: false
-  xy: 981,4
-  size: 480,245
+  xy: 491,4
+  size: 479,246
   orig: 896,640
-  offset: 84,100
+  offset: 85,100
   index: -1
 die_023
   rotate: false
-  xy: 1465,4
-  size: 484,232
+  xy: 974,4
+  size: 484,234
   orig: 896,640
   offset: 85,100
   index: -1
 die_024
   rotate: false
-  xy: 4,281
+  xy: 1462,4
   size: 487,224
   orig: 896,640
   offset: 86,97
   index: -1
 die_025
   rotate: false
-  xy: 495,281
+  xy: 4,268
   size: 491,214
   orig: 896,640
   offset: 87,95
   index: -1
 die_026
   rotate: false
-  xy: 990,281
+  xy: 499,268
   size: 491,205
   orig: 896,640
   offset: 89,94
   index: -1
 die_027
   rotate: false
-  xy: 1485,281
-  size: 492,196
+  xy: 994,268
+  size: 492,195
   orig: 896,640
   offset: 91,93
   index: -1
 die_028
   rotate: false
-  xy: 4,509
+  xy: 1490,268
   size: 491,186
   orig: 896,640
   offset: 94,93
   index: -1
 die_029
   rotate: false
-  xy: 499,509
+  xy: 4,486
   size: 491,177
   orig: 896,640
   offset: 96,94
   index: -1
 die_030
   rotate: false
-  xy: 994,509
+  xy: 499,486
   size: 490,171
   orig: 896,640
   offset: 98,94
   index: -1
 die_031
   rotate: false
-  xy: 1488,509
+  xy: 993,486
   size: 490,165
   orig: 896,640
   offset: 100,95
   index: -1
 die_032
   rotate: false
-  xy: 4,699
+  xy: 1487,486
   size: 490,160
   orig: 896,640
   offset: 102,95
   index: -1
 die_033
   rotate: false
-  xy: 498,699
+  xy: 4,667
   size: 491,156
   orig: 896,640
   offset: 103,95
   index: -1
 die_034
   rotate: false
-  xy: 993,699
+  xy: 499,667
   size: 492,152
   orig: 896,640
   offset: 103,95
   index: -1
 die_035
   rotate: false
-  xy: 1489,699
+  xy: 995,667
   size: 493,148
   orig: 896,640
   offset: 104,95
   index: -1
 die_036
   rotate: false
-  xy: 4,863
+  xy: 1492,667
   size: 495,144
   orig: 896,640
   offset: 104,95
   index: -1
 die_037
   rotate: false
-  xy: 503,863
-  size: 496,141
+  xy: 4,827
+  size: 496,140
   orig: 896,640
   offset: 104,95
   index: -1
 die_038
   rotate: false
-  xy: 1003,863
+  xy: 504,827
   size: 498,138
   orig: 896,640
   offset: 104,95
   index: -1
 die_039
   rotate: false
-  xy: 1505,863
+  xy: 1006,827
   size: 500,134
   orig: 896,640
   offset: 103,95
   index: -1
 die_040
   rotate: false
-  xy: 4,1011
+  xy: 1510,827
   size: 500,133
   orig: 896,640
   offset: 104,94
   index: -1
 die_041
   rotate: false
-  xy: 508,1011
+  xy: 4,971
   size: 502,130
   orig: 896,640
   offset: 103,94
   index: -1
 die_042
   rotate: false
-  xy: 1014,1011
+  xy: 510,971
   size: 502,127
   orig: 896,640
   offset: 103,94
   index: -1
 die_043
   rotate: false
-  xy: 1520,1011
+  xy: 1016,971
   size: 502,124
   orig: 896,640
   offset: 103,94
   index: -1
 die_044
   rotate: false
-  xy: 4,1148
+  xy: 1522,971
   size: 502,122
   orig: 896,640
   offset: 103,94
   index: -1
 die_045
   rotate: false
-  xy: 510,1148
+  xy: 4,1105
   size: 502,120
   orig: 896,640
   offset: 103,94
   index: -1
 die_046
   rotate: false
-  xy: 1016,1148
+  xy: 510,1105
   size: 502,118
   orig: 896,640
   offset: 103,94
   index: -1
 die_047
   rotate: false
-  xy: 1522,1148
+  xy: 1016,1105
   size: 502,117
   orig: 896,640
   offset: 103,94
   index: -1
 die_048
   rotate: false
-  xy: 4,1274
+  xy: 1522,1105
   size: 502,116
   orig: 896,640
   offset: 103,94
   index: -1
 die_049
   rotate: false
-  xy: 510,1274
+  xy: 4,1229
   size: 502,116
   orig: 896,640
   offset: 103,94
   index: -1
 die_050
   rotate: false
-  xy: 1016,1274
+  xy: 510,1229
   size: 502,115
   orig: 896,640
   offset: 103,94
   index: -1
 die_051
   rotate: false
-  xy: 1522,1274
+  xy: 1016,1229
   size: 502,115
   orig: 896,640
   offset: 103,94
   index: -1
 die_052
   rotate: false
-  xy: 4,1394
+  xy: 1522,1229
   size: 502,115
   orig: 896,640
   offset: 103,94
   index: -1
 die_053
   rotate: false
-  xy: 510,1394
+  xy: 4,1349
   size: 502,115
   orig: 896,640
   offset: 103,94
   index: -1
 die_054
   rotate: false
-  xy: 1016,1394
+  xy: 510,1349
   size: 502,115
   orig: 896,640
   offset: 103,94
   index: -1
 die_055
   rotate: false
-  xy: 1522,1394
+  xy: 1016,1349
   size: 502,115
   orig: 896,640
   offset: 103,94
   index: -1
 die_056
   rotate: false
-  xy: 4,1513
+  xy: 1522,1349
   size: 502,115
   orig: 896,640
   offset: 103,94
   index: -1
 die_057
   rotate: false
-  xy: 510,1513
+  xy: 4,1468
   size: 502,115
   orig: 896,640
   offset: 103,94
   index: -1
 die_058
   rotate: false
-  xy: 1016,1513
+  xy: 510,1468
   size: 502,115
   orig: 896,640
   offset: 103,94
   index: -1
 die_059
   rotate: false
-  xy: 1522,1513
+  xy: 1016,1468
   size: 502,115
   orig: 896,640
   offset: 103,94
   index: -1
 die_060
   rotate: false
-  xy: 4,1632
+  xy: 1522,1468
   size: 502,115
   orig: 896,640
   offset: 103,94
   index: -1
 die_061
   rotate: false
-  xy: 510,1632
+  xy: 4,1587
   size: 502,115
   orig: 896,640
   offset: 103,94
   index: -1
 die_062
   rotate: false
-  xy: 1016,1632
+  xy: 510,1587
   size: 502,115
   orig: 896,640
   offset: 103,94
   index: -1
 die_063
   rotate: false
-  xy: 1522,1632
+  xy: 1016,1587
   size: 502,114
   orig: 896,640
   offset: 103,94
   index: -1
 die_064
   rotate: false
-  xy: 4,1751
+  xy: 1522,1587
   size: 502,114
   orig: 896,640
   offset: 103,94
   index: -1
 die_065
   rotate: false
-  xy: 510,1751
+  xy: 4,1706
   size: 502,114
   orig: 896,640
   offset: 103,94
   index: -1
 
 pages/idle_loop_wound_01.png
-size: 1558,2012
+size: 1896,2014
 format: RGBA8888
 filter: Linear,Linear
 repeat: none
 idle_loop_wound_001
   rotate: false
   xy: 4,4
-  size: 508,397
+  size: 460,400
   orig: 896,640
-  offset: 158,93
+  offset: 264,89
   index: -1
 idle_loop_wound_002
   rotate: false
-  xy: 516,4
-  size: 508,397
+  xy: 468,4
+  size: 460,400
   orig: 896,640
-  offset: 158,93
+  offset: 264,89
   index: -1
 idle_loop_wound_003
   rotate: false
-  xy: 1028,4
-  size: 509,397
+  xy: 932,4
+  size: 460,401
   orig: 896,640
-  offset: 158,93
+  offset: 264,89
   index: -1
 idle_loop_wound_004
   rotate: false
-  xy: 4,405
-  size: 509,397
+  xy: 1396,4
+  size: 460,401
   orig: 896,640
-  offset: 158,93
+  offset: 264,89
   index: -1
 idle_loop_wound_005
   rotate: false
-  xy: 517,405
-  size: 509,397
+  xy: 4,409
+  size: 460,400
   orig: 896,640
-  offset: 158,93
+  offset: 264,89
   index: -1
 idle_loop_wound_006
   rotate: false
-  xy: 1030,405
-  size: 510,397
+  xy: 468,409
+  size: 461,399
   orig: 896,640
-  offset: 158,93
+  offset: 263,89
   index: -1
 idle_loop_wound_007
   rotate: false
-  xy: 4,806
-  size: 510,398
+  xy: 933,409
+  size: 462,399
   orig: 896,640
-  offset: 158,93
+  offset: 263,89
   index: -1
 idle_loop_wound_008
   rotate: false
-  xy: 518,806
-  size: 511,398
+  xy: 1399,409
+  size: 462,399
   orig: 896,640
-  offset: 158,93
+  offset: 263,88
   index: -1
 idle_loop_wound_009
   rotate: false
-  xy: 1033,806
-  size: 511,398
+  xy: 4,813
+  size: 463,399
   orig: 896,640
-  offset: 158,93
+  offset: 262,88
   index: -1
 idle_loop_wound_010
   rotate: false
-  xy: 4,1208
-  size: 512,398
+  xy: 471,813
+  size: 463,397
   orig: 896,640
-  offset: 158,93
+  offset: 262,89
   index: -1
 idle_loop_wound_011
   rotate: false
-  xy: 520,1208
-  size: 512,398
+  xy: 938,813
+  size: 464,398
   orig: 896,640
-  offset: 158,93
+  offset: 262,88
   index: -1
 idle_loop_wound_012
   rotate: false
-  xy: 1036,1208
-  size: 513,398
+  xy: 1406,813
+  size: 465,397
   orig: 896,640
-  offset: 158,93
+  offset: 261,88
   index: -1
 idle_loop_wound_013
   rotate: false
-  xy: 4,1610
-  size: 513,398
+  xy: 4,1216
+  size: 465,396
   orig: 896,640
-  offset: 158,93
+  offset: 261,88
   index: -1
 idle_loop_wound_014
   rotate: false
-  xy: 521,1610
-  size: 514,398
+  xy: 473,1216
+  size: 467,396
   orig: 896,640
-  offset: 158,93
+  offset: 260,88
   index: -1
 idle_loop_wound_015
   rotate: false
-  xy: 1039,1610
-  size: 515,398
+  xy: 944,1216
+  size: 467,396
   orig: 896,640
-  offset: 158,93
+  offset: 260,87
   index: -1
-
-pages/idle_loop_wound_02.png
-size: 1567,2019
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
 idle_loop_wound_016
   rotate: false
-  xy: 4,4
-  size: 514,398
+  xy: 1415,1216
+  size: 468,395
   orig: 896,640
-  offset: 158,93
+  offset: 260,87
   index: -1
 idle_loop_wound_017
   rotate: false
-  xy: 522,4
-  size: 515,398
+  xy: 4,1616
+  size: 468,394
   orig: 896,640
-  offset: 158,93
+  offset: 260,87
   index: -1
 idle_loop_wound_018
   rotate: false
-  xy: 1041,4
-  size: 516,399
+  xy: 476,1616
+  size: 469,393
   orig: 896,640
-  offset: 158,93
+  offset: 259,87
   index: -1
 idle_loop_wound_019
   rotate: false
-  xy: 4,407
-  size: 516,398
+  xy: 949,1616
+  size: 469,393
   orig: 896,640
-  offset: 158,93
+  offset: 259,87
   index: -1
 idle_loop_wound_020
   rotate: false
-  xy: 524,407
-  size: 517,399
+  xy: 1422,1616
+  size: 470,393
   orig: 896,640
-  offset: 158,93
+  offset: 259,86
   index: -1
+
+pages/idle_loop_wound_02.png
+size: 1900,2011
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
 idle_loop_wound_021
   rotate: false
-  xy: 1045,407
-  size: 517,399
+  xy: 4,4
+  size: 470,393
   orig: 896,640
-  offset: 158,93
+  offset: 259,86
   index: -1
 idle_loop_wound_022
   rotate: false
-  xy: 4,810
-  size: 517,399
+  xy: 478,4
+  size: 470,394
   orig: 896,640
-  offset: 158,93
+  offset: 259,85
   index: -1
 idle_loop_wound_023
   rotate: false
-  xy: 525,810
-  size: 517,399
+  xy: 952,4
+  size: 470,394
   orig: 896,640
-  offset: 158,93
+  offset: 259,85
   index: -1
 idle_loop_wound_024
   rotate: false
-  xy: 1046,810
-  size: 517,399
+  xy: 1426,4
+  size: 470,394
   orig: 896,640
-  offset: 158,93
+  offset: 259,85
   index: -1
 idle_loop_wound_025
   rotate: false
-  xy: 4,1213
-  size: 517,399
+  xy: 4,402
+  size: 469,394
   orig: 896,640
-  offset: 158,93
+  offset: 260,85
   index: -1
 idle_loop_wound_026
   rotate: false
-  xy: 525,1213
-  size: 516,399
+  xy: 477,402
+  size: 468,395
   orig: 896,640
-  offset: 158,93
+  offset: 261,84
   index: -1
 idle_loop_wound_027
   rotate: false
-  xy: 1045,1213
-  size: 516,399
+  xy: 949,402
+  size: 468,395
   orig: 896,640
-  offset: 158,93
+  offset: 261,84
   index: -1
 idle_loop_wound_028
   rotate: false
-  xy: 4,1616
-  size: 516,399
+  xy: 1421,402
+  size: 468,397
   orig: 896,640
-  offset: 158,93
+  offset: 261,83
   index: -1
 idle_loop_wound_029
   rotate: false
-  xy: 524,1616
-  size: 515,399
+  xy: 4,803
+  size: 467,396
   orig: 896,640
-  offset: 158,93
+  offset: 262,83
   index: -1
 idle_loop_wound_030
   rotate: false
-  xy: 1043,1616
-  size: 514,399
+  xy: 475,803
+  size: 467,397
   orig: 896,640
-  offset: 158,93
+  offset: 262,83
   index: -1
-
-pages/idle_loop_wound_03.png
-size: 1558,2018
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
 idle_loop_wound_031
   rotate: false
-  xy: 4,4
-  size: 514,399
+  xy: 946,803
+  size: 467,398
   orig: 896,640
-  offset: 158,93
+  offset: 262,82
   index: -1
 idle_loop_wound_032
   rotate: false
-  xy: 522,4
-  size: 514,399
+  xy: 1417,803
+  size: 466,398
   orig: 896,640
-  offset: 158,93
+  offset: 262,82
   index: -1
 idle_loop_wound_033
   rotate: false
-  xy: 1040,4
-  size: 514,399
+  xy: 4,1205
+  size: 467,398
   orig: 896,640
-  offset: 158,93
+  offset: 261,82
   index: -1
 idle_loop_wound_034
   rotate: false
-  xy: 4,407
-  size: 513,399
+  xy: 475,1205
+  size: 468,398
   orig: 896,640
-  offset: 158,93
+  offset: 260,82
   index: -1
 idle_loop_wound_035
   rotate: false
-  xy: 521,407
-  size: 512,399
+  xy: 947,1205
+  size: 468,399
   orig: 896,640
-  offset: 158,93
+  offset: 260,81
   index: -1
 idle_loop_wound_036
   rotate: false
-  xy: 1037,407
-  size: 512,399
+  xy: 1419,1205
+  size: 468,399
   orig: 896,640
-  offset: 158,93
+  offset: 260,81
   index: -1
 idle_loop_wound_037
   rotate: false
-  xy: 4,810
-  size: 511,399
+  xy: 4,1608
+  size: 468,399
   orig: 896,640
-  offset: 158,93
+  offset: 260,81
   index: -1
 idle_loop_wound_038
   rotate: false
-  xy: 519,810
-  size: 511,399
+  xy: 476,1608
+  size: 468,399
   orig: 896,640
-  offset: 158,93
+  offset: 260,81
   index: -1
 idle_loop_wound_039
   rotate: false
-  xy: 1034,810
-  size: 511,399
+  xy: 948,1608
+  size: 468,399
   orig: 896,640
-  offset: 158,93
+  offset: 260,81
   index: -1
 idle_loop_wound_040
   rotate: false
-  xy: 4,1213
-  size: 510,399
+  xy: 1420,1608
+  size: 468,398
   orig: 896,640
-  offset: 158,93
+  offset: 260,81
   index: -1
+
+pages/idle_loop_wound_03.png
+size: 1891,2005
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
 idle_loop_wound_041
   rotate: false
-  xy: 518,1213
-  size: 510,399
+  xy: 4,4
+  size: 468,398
   orig: 896,640
-  offset: 158,93
+  offset: 260,81
   index: -1
 idle_loop_wound_042
   rotate: false
-  xy: 1032,1213
-  size: 509,398
+  xy: 476,4
+  size: 468,398
   orig: 896,640
-  offset: 158,93
+  offset: 260,81
   index: -1
 idle_loop_wound_043
   rotate: false
-  xy: 4,1616
-  size: 509,398
+  xy: 948,4
+  size: 468,397
   orig: 896,640
-  offset: 158,93
+  offset: 260,81
   index: -1
 idle_loop_wound_044
   rotate: false
-  xy: 517,1616
-  size: 508,398
+  xy: 1420,4
+  size: 467,397
   orig: 896,640
-  offset: 158,93
+  offset: 261,81
   index: -1
 idle_loop_wound_045
   rotate: false
-  xy: 1029,1616
-  size: 508,398
+  xy: 4,406
+  size: 466,395
   orig: 896,640
-  offset: 158,93
+  offset: 262,82
   index: -1
-
-pages/idle_loop_wound_04.png
-size: 2047,2011
-format: RGBA8888
-filter: Linear,Linear
-repeat: none
 idle_loop_wound_046
   rotate: false
-  xy: 4,4
-  size: 507,398
+  xy: 474,406
+  size: 465,395
   orig: 896,640
-  offset: 158,93
+  offset: 263,82
   index: -1
 idle_loop_wound_047
   rotate: false
-  xy: 515,4
-  size: 507,398
+  xy: 943,406
+  size: 465,393
   orig: 896,640
-  offset: 158,93
+  offset: 263,83
   index: -1
 idle_loop_wound_048
   rotate: false
-  xy: 1026,4
-  size: 507,398
+  xy: 1412,406
+  size: 464,392
   orig: 896,640
-  offset: 158,93
+  offset: 263,83
   index: -1
 idle_loop_wound_049
   rotate: false
-  xy: 1537,4
-  size: 506,398
+  xy: 4,805
+  size: 464,392
   orig: 896,640
-  offset: 158,93
+  offset: 263,83
   index: -1
 idle_loop_wound_050
   rotate: false
-  xy: 4,406
-  size: 506,398
+  xy: 472,805
+  size: 465,392
   orig: 896,640
-  offset: 158,93
+  offset: 262,84
   index: -1
 idle_loop_wound_051
   rotate: false
-  xy: 514,406
-  size: 506,397
+  xy: 941,805
+  size: 464,393
   orig: 896,640
-  offset: 158,93
+  offset: 262,84
   index: -1
 idle_loop_wound_052
   rotate: false
-  xy: 1024,406
-  size: 506,397
+  xy: 1409,805
+  size: 464,394
   orig: 896,640
-  offset: 158,93
+  offset: 262,84
   index: -1
 idle_loop_wound_053
   rotate: false
-  xy: 1534,406
-  size: 506,398
+  xy: 4,1203
+  size: 464,394
   orig: 896,640
-  offset: 158,93
+  offset: 262,85
   index: -1
 idle_loop_wound_054
   rotate: false
-  xy: 4,808
-  size: 506,397
+  xy: 472,1203
+  size: 465,395
   orig: 896,640
-  offset: 158,93
+  offset: 261,85
   index: -1
 idle_loop_wound_055
   rotate: false
-  xy: 514,808
-  size: 505,397
+  xy: 941,1203
+  size: 464,395
   orig: 896,640
-  offset: 158,93
+  offset: 261,86
   index: -1
 idle_loop_wound_056
   rotate: false
-  xy: 1023,808
-  size: 505,397
+  xy: 1409,1203
+  size: 464,396
   orig: 896,640
-  offset: 158,93
+  offset: 261,86
   index: -1
 idle_loop_wound_057
   rotate: false
-  xy: 1532,808
-  size: 505,397
+  xy: 4,1603
+  size: 464,396
   orig: 896,640
-  offset: 158,93
+  offset: 261,86
   index: -1
 idle_loop_wound_058
   rotate: false
-  xy: 4,1209
-  size: 505,397
+  xy: 472,1603
+  size: 464,396
   orig: 896,640
-  offset: 158,93
+  offset: 261,87
   index: -1
 idle_loop_wound_059
   rotate: false
-  xy: 513,1209
-  size: 505,396
+  xy: 940,1603
+  size: 464,397
   orig: 896,640
-  offset: 158,93
+  offset: 261,87
   index: -1
 idle_loop_wound_060
   rotate: false
-  xy: 1022,1209
-  size: 505,396
+  xy: 1408,1603
+  size: 462,398
   orig: 896,640
-  offset: 158,93
-  index: -1
-idle_loop_wound_061
-  rotate: false
-  xy: 1531,1209
-  size: 506,396
-  orig: 896,640
-  offset: 158,93
-  index: -1
-idle_loop_wound_062
-  rotate: false
-  xy: 4,1610
-  size: 506,396
-  orig: 896,640
-  offset: 158,93
-  index: -1
-idle_loop_wound_063
-  rotate: false
-  xy: 514,1610
-  size: 506,396
-  orig: 896,640
-  offset: 158,93
-  index: -1
-idle_loop_wound_064
-  rotate: false
-  xy: 1024,1610
-  size: 506,396
-  orig: 896,640
-  offset: 158,93
-  index: -1
-idle_loop_wound_065
-  rotate: false
-  xy: 1534,1610
-  size: 507,397
-  orig: 896,640
-  offset: 158,93
+  offset: 262,87
   index: -1
 
-pages/idle_loop_wound_05.png
-size: 1540,806
+pages/idle_loop_wound_04.png
+size: 1866,1216
 format: RGBA8888
 filter: Linear,Linear
 repeat: none
-idle_loop_wound_066
+idle_loop_wound_061
   rotate: false
   xy: 4,4
-  size: 507,397
+  size: 462,398
   orig: 896,640
-  offset: 158,93
+  offset: 262,87
+  index: -1
+idle_loop_wound_062
+  rotate: false
+  xy: 470,4
+  size: 462,399
+  orig: 896,640
+  offset: 262,88
+  index: -1
+idle_loop_wound_063
+  rotate: false
+  xy: 936,4
+  size: 461,399
+  orig: 896,640
+  offset: 263,88
+  index: -1
+idle_loop_wound_064
+  rotate: false
+  xy: 1401,4
+  size: 461,399
+  orig: 896,640
+  offset: 263,88
+  index: -1
+idle_loop_wound_065
+  rotate: false
+  xy: 4,407
+  size: 461,400
+  orig: 896,640
+  offset: 263,88
+  index: -1
+idle_loop_wound_066
+  rotate: false
+  xy: 469,407
+  size: 461,399
+  orig: 896,640
+  offset: 263,89
   index: -1
 idle_loop_wound_067
   rotate: false
-  xy: 515,4
-  size: 507,397
+  xy: 934,407
+  size: 461,400
   orig: 896,640
-  offset: 158,93
+  offset: 263,89
   index: -1
 idle_loop_wound_068
   rotate: false
-  xy: 1026,4
-  size: 508,397
+  xy: 1399,407
+  size: 460,400
   orig: 896,640
-  offset: 158,93
+  offset: 264,89
   index: -1
 idle_loop_wound_069
   rotate: false
-  xy: 4,405
-  size: 508,397
+  xy: 4,811
+  size: 460,401
   orig: 896,640
-  offset: 158,93
+  offset: 264,89
   index: -1
 idle_loop_wound_070
   rotate: false
-  xy: 516,405
-  size: 508,397
+  xy: 468,811
+  size: 460,401
   orig: 896,640
-  offset: 158,93
+  offset: 264,89
   index: -1
 idle_loop_wound_071
   rotate: false
-  xy: 1028,405
-  size: 508,397
+  xy: 932,811
+  size: 460,400
   orig: 896,640
-  offset: 158,93
+  offset: 264,89
   index: -1

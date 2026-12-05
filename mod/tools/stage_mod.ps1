@@ -3,7 +3,7 @@ param(
     [switch]$Import,
     [string]$RepoRoot = (Split-Path (Split-Path $PSScriptRoot -Parent) -Parent),
     [string]$Godot = 'E:\Projects\STS NSFW\tools\godot-spine-4.2-4.5.1\editor\Godot_v4.5.1-stable_win64.exe',
-    [string]$BuilderProject = 'E:\Projects\STS NSFW\tools\pck_builder',
+    [string]$BuilderProject = '',
     [string]$LiveDir = 'E:\SteamLibrary\steamapps\common\Slay the Spire 2\mods\JieXushengMechaKnight'
 )
 
@@ -114,6 +114,8 @@ Copy-Item -LiteralPath (Join-Path $mod 'override\scenes\creature_visuals\mecha_k
     -Destination $stageScene
 Copy-Item -LiteralPath (Join-Path $mod 'override\animations\monsters\mecha_knight\xusheng_voice.gd') `
     -Destination $stageMonster -Force
+Copy-Item -LiteralPath (Join-Path $mod 'override\animations\monsters\mecha_knight\xusheng_charge.gd') `
+    -Destination $stageMonster -Force
 Copy-Item -LiteralPath (Join-Path $mod 'override\animations\monsters\mecha_knight\xusheng_speech.gd') `
     -Destination $stageMonster -Force
 Copy-Item -LiteralPath (Join-Path $mod 'override\animations\monsters\mecha_knight\speech_bubble_fly_in.gd') `
@@ -153,7 +155,11 @@ $dllSource = Join-Path $RepoRoot 'JieXushengMechaKnight.Mod\bin\Release\net9.0\J
 if (-not (Test-Path -LiteralPath $dllSource)) { throw "Mod DLL not found: $dllSource" }
 Copy-Item -LiteralPath $dllSource -Destination $release -Force
 
-Invoke-Godot 'Build PCK' $BuilderProject @('--script', 'res://build_pack.gd', '--', $stage, $outputPck)
+if ($BuilderProject) {
+    Invoke-Godot 'Build PCK' $BuilderProject @('--script', 'res://build_pack.gd', '--', $stage, $outputPck)
+} else {
+    Invoke-Godot 'Build PCK' $mvp @('--script', (Join-Path $mod 'tools\build_mod_pck.gd'), '--', $stage, $outputPck)
+}
 Invoke-Godot 'Validate PCK' $mvp @('--script', (Join-Path $mod 'tools\validate_mod_pck.gd'), '--', $outputPck)
 
 if ($Install) {

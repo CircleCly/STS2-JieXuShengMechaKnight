@@ -40,6 +40,8 @@ class Pose:
     knee_r: tuple | None = None
     cloth: tuple = (0, 0, 0, 0, .12, .12)
     settle_cloth: float = 0
+    rage: float = 0
+    rage_sway: float = 0
 
 
 GUARD = Pose()
@@ -50,6 +52,13 @@ WOUNDED = replace(
     elbow_l=(.72, -.24, 1.06), elbow_r=(-.91, -.45, 1.09),
     feet_l=(.295, .116, .158, 0, 0, -4), feet_r=(-.371, -.242, .158, 0, 0, -3),
     cloth=(.10, .04, .14, .03, .17, .31), settle_cloth=.13,
+)
+CHARGED = replace(
+    WOUNDED, pelvis=(.015, -.008, .754), pelvis_rotation=(12, -7, -11),
+    spine=(7, -3, -3), chest=(4, -2, 6), head=(-12, 2, -8),
+    sword=(-.059, -.341, 1.136, -43, -.14, .11), follow=(1, 0, 0),
+    elbow_l=(.75, -.21, 1.21), elbow_r=(-.76, -.32, 1.19),
+    cloth=(.32, .37, .48, .33, .44, .51), settle_cloth=0, rage=.76,
 )
 
 
@@ -94,12 +103,22 @@ def drink_poses():
         84: replace(GUARD, cup=(.325, .153, 1.218, 0, -3), hand_l=(.392, -.05, 1.047),
                     elbow_l=(.70, .03, 1.16), follow=(0, 1, 0), show_cup=1,
                     cloth=(-.08, -.01, -.04, -.05, .24, .12)),
-        89: replace(GUARD, hand_l=(.438, .015, 1.038), cloth=(-.02, 0, -.03, -.02, .12, .12)),
-        92: GUARD,
+        87: replace(CHARGED, pelvis=(.011, .012, .835), pelvis_rotation=(6, -3, -9),
+                    sword=(-.211, -.281, 1.091, -87, -.12, .12), hand_l=(.30, -.15, 1.061),
+                    follow=(.30, 0, 0), cloth=(.17, .25, .26, .19, .29, .35), rage=.22, rage_sway=-.3),
+        92: CHARGED,
     }
 
 
 def cleave_poses():
+    def raised(pose, height):
+        positions = ("pelvis", "sword", "elbow_l", "elbow_r", "feet_l", "feet_r", "hand_l", "hand_r")
+        values = {}
+        for name in positions:
+            x, y, z, *other = getattr(pose, name)
+            values[name] = (x, y, z + height, *other)
+        return replace(pose, **values)
+
     charge = replace(GUARD, pelvis=(.014, .024, .86), pelvis_rotation=(6, -3, 4),
                      spine=(5, -2, 3), chest=(1, 1, -2), head=(-10, 2, -3),
                      elbow_l=(.76, -.20, 1.30), elbow_r=(-.80, -.38, 1.30),
@@ -109,44 +128,58 @@ def cleave_poses():
                   elbow_l=(.76, -.38, 1.98), elbow_r=(-.72, -.52, 1.90),
                   feet_l=(.29, .14, .445, -22, 0, -12), feet_r=(-.34, -.34, .633, -18, 0, 6),
                   cloth=(.69, .92, .90, .86, .43, .52))
-    land = replace(charge, pelvis=(.01, -.135, .793), pelvis_rotation=(14, 4, -7),
-                   spine=(8, 4, 0), chest=(6, 0, 5), head=(-13, -6, 1),
-                   sword=(-.052, -.552, 1.011, -124, -.09, .14),
-                   elbow_l=(.81, -.46, 1.263), elbow_r=(-.60, -.39, 1.158),
-                   feet_l=GUARD.feet_l, feet_r=(-.334, -.395, .158, 0, 0, 0),
-                   cloth=(.57, .49, .53, .47, .44, .54))
+    land = replace(charge, pelvis=(.006, -.144, .664), pelvis_rotation=(24, 4, -10),
+                   spine=(12, 4, 0), chest=(8, 0, 6), head=(-16, -4, 2),
+                   sword=(-.073, -.624, .808, -128, -.08, .12),
+                   elbow_l=(.78, -.48, 1.13), elbow_r=(-.69, -.46, 1.06),
+                   feet_l=GUARD.feet_l, feet_r=(-.346, -.446, .158, 0, 0, 0),
+                   cloth=(.88, .91, .82, .72, .47, .56), rage=1, rage_sway=.85)
     return {
-        1: GUARD,
-        8: replace(GUARD, pelvis=(.015, .047, .898), spine=(2, -4, -5), chest=(1, -1, -5),
-                   head=(-2, 1, 2), sword=(-.341, -.234, 1.086, -114, -.12, .18),
-                   hand_l=(.345, -.206, 1.098), cloth=(.16, .18, .27, .15, .18, .28)),
-        11: replace(charge, pelvis=(.018, .05, .865), sword=(-.253, -.315, 1.160, -92, -.13, .18),
-                    follow=(.27, 0, 0), hand_l=(.258, -.272, 1.102),
-                    cloth=(.18, .20, .28, .16, .32, .38)),
-        15: replace(charge, pelvis=(.017, .051, .822), sword=(-.071, -.366, 1.31, -11, -.14, .18),
-                    follow=(.81, 0, 0), hand_l=(.158, -.341, 1.18)),
-        22: replace(charge, pelvis=(.023, -.016, .967), spine=(-4, 2, -6), head=(-3, 2, -7),
-                    sword=(.068, -.231, 1.898, 54, .14, .23),
-                    elbow_l=(.74, -.30, 1.78), elbow_r=(-.70, -.36, 1.74),
-                    feet_l=(.27, .106, .202, -13, 0, -5), feet_r=(-.30, -.27, .27, -10, 2, 3),
-                    cloth=(.53, .73, .61, .48, .55, .68)),
-        27: replace(air, pelvis=(.055, -.087, 1.118), sword=(.093, -.152, 2.095, 80, .09, .28)),
-        30: replace(air, sword=(.092, -.164, 2.132, 87, .13, .29)),
-        33: replace(air, pelvis=(.049, -.163, 1.153), chest=(2, 0, -3),
-                    sword=(.032, -.365, 1.999, 43, .22, .43)),
-        36: replace(air, pelvis=(.020, -.190, 1.101), chest=(9, -2, 0), head=(-2, 0, -6),
-                    elbow_l=(.71, -.36, 1.75), elbow_r=(-.70, -.43, 1.63),
-                    sword=(-.044, -.511, 1.662, -14, .14, .38),
-                    feet_l=(.288, .13, .402, -16, 0, -2), feet_r=(-.342, -.431, .40, -12, 0, 4)),
-        39: replace(land, pelvis=(.005, -.161, .934), sword=(-.056, -.613, 1.258, -73, -.02, .20),
-                    feet_l=(.283, .128, .229, -12, 0, 0), feet_r=(-.334, -.405, .226, -5, 0, 0),
-                    cloth=(.74, .86, .82, .69, .64, .77)),
+        1: CHARGED,
+        8: replace(CHARGED, pelvis=(.025, .034, .725), spine=(9, -4, -4), chest=(5, -1, 4),
+                   head=(-10, 2, -6), sword=(-.063, -.353, 1.064, -68, -.14, .13),
+                   cloth=(.44, .43, .59, .41, .50, .56), rage=.98, rage_sway=.67),
+        11: replace(charge, pelvis=(.018, .047, .789), sword=(-.054, -.350, 1.195, -49, -.12, .17),
+                    hand_l=(.214, -.272, 1.116), feet_r=(-.335, -.211, .158, 0, 0, -2),
+                    cloth=(.43, .45, .58, .37, .43, .52), rage=.91, rage_sway=.38),
+        15: replace(charge, pelvis=(.017, .051, .822), sword=(-.041, -.337, 1.334, -11, -.14, .18),
+                    hand_l=(.158, -.341, 1.18), rage=.85, rage_sway=-.12),
+        22: raised(replace(charge, pelvis=(.023, -.016, .967), spine=(-4, 2, -6), head=(-3, 2, -7),
+                           sword=(.068, -.231, 1.898, 61, .14, .23),
+                           elbow_l=(.74, -.30, 1.78), elbow_r=(-.70, -.36, 1.74),
+                           feet_l=(.27, .106, .202, -13, 0, -5), feet_r=(-.30, -.27, .27, -10, 2, 3),
+                           cloth=(.53, .73, .61, .48, .55, .68), rage=.81, rage_sway=-.42), .085),
+        27: raised(replace(air, pelvis=(.055, -.087, 1.118), sword=(.093, -.152, 2.095, 88, .09, .28),
+                           rage=.83, rage_sway=.35), .295),
+        30: raised(replace(air, sword=(.092, -.164, 2.132, 94, .13, .29),
+                           rage=.86, rage_sway=.56), .394),
+        34: raised(replace(air, pelvis=(.055, -.133, 1.168), chest=(-2, 0, -6),
+                           sword=(.074, -.279, 2.075, 92, .16, .34),
+                           rage=.91, rage_sway=-.16), .306),
+        37: replace(air, pelvis=(.038, -.168, 1.283), chest=(6, -1, -2), head=(-3, 0, -7),
+                    elbow_l=(.73, -.36, 1.90), elbow_r=(-.72, -.43, 1.76),
+                    sword=(.020, -.435, 1.837, 37, .16, .41),
+                    feet_l=(.286, .151, .588, -19, 0, -5), feet_r=(-.334, -.397, .571, -18, 0, 7),
+                    cloth=(.81, .93, .87, .74, .58, .68), rage=.95, rage_sway=-.54),
+        39: replace(air, pelvis=(.021, -.188, 1.089), chest=(10, -1, 0), head=(-4, 1, -6),
+                    elbow_l=(.73, -.36, 1.74), elbow_r=(-.73, -.45, 1.61),
+                    sword=(.002, -.484, 1.550, -36, .12, .30),
+                    feet_l=(.280, .129, .359, -17, 0, -4), feet_r=(-.340, -.430, .329, -15, 0, 4),
+                    cloth=(.83, .92, .91, .74, .62, .74), rage=.97, rage_sway=.39),
+        41: replace(land, pelvis=(.009, -.162, .847), pelvis_rotation=(19, 3, -9),
+                    sword=(-.069, -.620, 1.036, -99, -.015, .19),
+                    feet_l=(.275, .112, .218, -9, 0, -2), feet_r=(-.345, -.441, .196, -5, 0, 0),
+                    cloth=(.86, .94, .94, .77, .54, .65), rage=.99, rage_sway=.62),
         43: land,
-        51: replace(land, pelvis=(.01, -.129, .81), spine=(6, 3, -1), head=(-10, -5, 1),
-                    sword=(-.035, -.526, 1.042, -126, -.08, .12),
-                    cloth=(.38, .52, .38, .52, .48, .60)),
-        58: replace(land, pelvis=(.006, -.099, .842), chest=(3, 0, 3),
-                    sword=(.05, -.434, 1.13, -123, -.08, .10), cloth=(.24, .41, .51, .48, .34, .53)),
+        47: replace(land, pelvis=(.008, -.144, .697), pelvis_rotation=(22, 4, -9),
+                    sword=(-.065, -.592, .845, -126, -.09, .12),
+                    cloth=(.58, .40, .54, .38, .48, .61), rage=.94, rage_sway=-.52),
+        51: replace(land, pelvis=(.010, -.129, .757), pelvis_rotation=(16, 4, -7), spine=(7, 3, 0),
+                    chest=(6, 0, 5), head=(-12, -4, 1), sword=(-.052, -.547, .955, -125, -.08, .12),
+                    cloth=(.42, .52, .42, .50, .45, .54), rage=.81, rage_sway=.23),
+        58: replace(land, pelvis=(.006, -.099, .828), pelvis_rotation=(11, 3, -6), spine=(6, 3, 0),
+                    chest=(3, 0, 3), sword=(.042, -.431, 1.112, -123, -.08, .10),
+                    cloth=(.24, .41, .51, .48, .34, .53), rage=.38, rage_sway=-.15),
         69: replace(GUARD, pelvis=(.031, -.035, .910), chest=(1, 0, 2), head=(-1, 0, -3),
                     sword=(-.32, -.224, 1.02, -124, -.07, .06), hand_l=(.382, -.149, 1.035),
                     feet_l=(.270, .093, .158, 0, 0, 0), feet_r=(-.336, -.296, .25, -4, 0, 0),
@@ -294,22 +327,26 @@ def wounded_hit_poses():
                     sword=(-.527, -.402, .693, -108, -.11, .08),
                     hand_l=(.126, -.302, 1.119), cloth=(.44, .24, .51, .24, .46, .34)),
         34: replace(WOUNDED, pelvis=(-.041, -.058, .801), chest=(8, -2, -3), head=(8, 6, -7),
-                    sword=(-.484, -.288, .762, -117, -.08, .06),
-                    hand_l=(.303, -.181, .982), cloth=(.23, .13, .21, .12, .34, .27)),
-        41: WOUNDED,
+                    sword=(-.322, -.296, .921, -100, -.08, .08), follow=(.32, 0, 0),
+                    hand_l=(.270, -.161, 1.062), cloth=(.23, .13, .21, .12, .34, .27),
+                    rage=.24, rage_sway=-.4),
+        41: CHARGED,
     }
 
 
-def wounded_idle_poses():
+def charged_idle_poses():
     return {
-        1: WOUNDED,
-        22: replace(WOUNDED, pelvis=(-.028, -.038, .821), chest=(5.1, -2.4, -3.2), head=(2.3, 6, -7.1),
-                    cloth=(.34, .20, .30, .16, .17, .31)),
-        43: replace(WOUNDED, pelvis=(-.028, -.038, .814), chest=(6.7, -1.8, -3), head=(5.8, 6.2, -6.7),
-                    cloth=(.10, .02, .09, -.06, .17, .31)),
-        58: replace(WOUNDED, chest=(6.3, -2.2, -2.7), head=(5, 5.8, -6.9),
-                    cloth=(.02, -.05, .05, -.08, .17, .31)),
-        72: WOUNDED,
+        1: CHARGED,
+        20: replace(CHARGED, pelvis=(.017, -.018, .735), chest=(5.6, -2.8, 6.5), head=(-10.5, 2.8, -9),
+                    sword=(-.066, -.348, 1.114, -46, -.12, .11),
+                    cloth=(.46, .45, .59, .45, .47, .55), rage=.83, rage_sway=-.72),
+        39: replace(CHARGED, pelvis=(.020, -.022, .717), spine=(9, -4, -3), head=(-9, 3, -9),
+                    sword=(-.071, -.354, 1.097, -49, -.11, .095),
+                    cloth=(.52, .49, .63, .42, .50, .57), rage=.98, rage_sway=.75),
+        57: replace(CHARGED, pelvis=(.016, -.015, .738), head=(-11, 2, -8.5),
+                    sword=(-.062, -.347, 1.120, -45, -.13, .10),
+                    cloth=(.36, .41, .47, .37, .47, .52), rage=.85, rage_sway=-.33),
+        72: CHARGED,
     }
 
 
@@ -333,10 +370,11 @@ def die_poses():
                      knee_l=(.68, -.12, .12), knee_r=(-.19, .38, .126),
                      cloth=(0, 0, 0, 0, .36, .26), settle_cloth=1)
     return {
-        1: WOUNDED,
+        1: CHARGED,
         7: replace(WOUNDED, pelvis=(-.057, -.057, .783), pelvis_rotation=(8, -11, -11),
-                   spine=(12, -7, -4), head=(9, 10, -8), sword=(-.525, -.287, .723, -117, -.10, .08),
-                   hand_l=(.271, -.229, .804), cloth=(.24, .12, .32, .23, .25, .36)),
+                   spine=(12, -7, -4), head=(9, 10, -8), sword=(-.525, -.265, .851, -117, -.10, .08),
+                   hand_l=(.271, -.229, .804), cloth=(.24, .12, .32, .23, .25, .36),
+                   rage=.33, rage_sway=-.44),
         17: kneel,
         25: replace(kneel, pelvis=(-.111, -.214, .349), pelvis_rotation=(42, -12, -25),
                     spine=(17, -4, -4), head=(-12, 10, 0),
@@ -372,7 +410,7 @@ POSES = {
     "hurt": hurt_poses,
     "hurt_wound": wounded_hit_poses,
     "die": die_poses,
-    "idle_loop_wound": wounded_idle_poses,
+    "idle_loop_wound": charged_idle_poses,
 }
 
 
@@ -444,8 +482,9 @@ def key_pose(rig, frame, pose, hand_rest, rotations):
     ):
         key_constraint(name, constraint, influence)
     props = ("Cape wind", "Cape lift", "Ribbon wind", "Ribbon lift", "Sleeve L", "Sleeve R", "Show cup",
-             "Settle cloth", "Relax hand L", "Relax hand R")
-    values = (*pose.cloth, pose.show_cup, pose.settle_cloth, 1 - max(pose.follow[:2]), 1 - pose.primary_grip)
+             "Settle cloth", "Relax hand L", "Relax hand R", "Rage strength", "Rage sway")
+    values = (*pose.cloth, pose.show_cup, pose.settle_cloth, 1 - max(pose.follow[:2]), 1 - pose.primary_grip,
+              pose.rage, pose.rage_sway)
     for name, value in zip(props, values, strict=True):
         rig[name] = float(value)
         rig.keyframe_insert(f'["{name}"]', frame=frame, group="Cloth and cup")

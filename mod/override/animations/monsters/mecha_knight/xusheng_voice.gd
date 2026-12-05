@@ -21,11 +21,16 @@ var _next_player := 0
 
 func _ready() -> void:
 	for event_name in VOICE_FILES:
-		var stream: AudioStream = load(VOICE_DIR + String(VOICE_FILES[event_name]))
+		var path := VOICE_DIR + String(VOICE_FILES[event_name])
+		if not ResourceLoader.exists(path):
+			continue
+		var stream := load(path) as AudioStream
 		if stream == null:
 			push_warning("Xusheng voice missing: %s" % VOICE_FILES[event_name])
 			continue
 		_streams[event_name] = stream
+	if _streams.is_empty():
+		return
 	for i in range(2):
 		var player := AudioStreamPlayer.new()
 		if AudioServer.get_bus_index(&"SFX") != -1:
